@@ -1,0 +1,158 @@
+{
+  "n_repos_scanned": 30,
+  "n_service_import_repos": 13,
+  "n_service_invoked_repos": 13,
+  "n_import_only_repos": 0,
+  "invoked_share_of_detected": 1.0,
+  "per_repo": [
+    {
+      "repo": "SamuelSchmidgall/AgentLaboratory",
+      "imports": [
+        "google_genai",
+        "openai"
+      ],
+      "invoked": [
+        "google_genai",
+        "openai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "WPeace-HcH/WPeChatGPT",
+      "imports": [
+        "google_genai",
+        "openai"
+      ],
+      "invoked": [
+        "google_genai",
+        "openai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "algorithmicsuperintelligence/optillm",
+      "imports": [
+        "openai"
+      ],
+      "invoked": [
+        "openai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "gururise/AlpacaDataCleaned",
+      "imports": [
+        "openai"
+      ],
+      "invoked": [
+        "openai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "huggingface/text-generation-inference",
+      "imports": [
+        "openai"
+      ],
+      "invoked": [
+        "openai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "jgravelle/jcodemunch-mcp",
+      "imports": [
+        "anthropic",
+        "google_genai"
+      ],
+      "invoked": [
+        "anthropic",
+        "google_genai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "jingyaogong/minimind",
+      "imports": [
+        "openai"
+      ],
+      "invoked": [
+        "openai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "melih-unsal/DemoGPT",
+      "imports": [
+        "openai"
+      ],
+      "invoked": [
+        "openai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "microsoft/markitdown",
+      "imports": [
+        "openai"
+      ],
+      "invoked": [
+        "openai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "opendatalab/OmniDocBench",
+      "imports": [
+        "mistral",
+        "openai"
+      ],
+      "invoked": [
+        "mistral",
+        "openai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "patched-codes/patchwork",
+      "imports": [
+        "anthropic",
+        "google_genai",
+        "openai"
+      ],
+      "invoked": [
+        "anthropic",
+        "google_genai",
+        "openai"
+      ],
+      "import_only": []
+    },
+    {
+      "repo": "trycua/cua",
+      "imports": [
+        "anthropic",
+        "google_genai",
+        "openai"
+      ],
+      "invoked": [
+        "anthropic",
+        "google_genai"
+      ],
+      "import_only": [
+        "openai"
+      ]
+    },
+    {
+      "repo": "zakirkun/guardian-cli",
+      "imports": [
+        "anthropic",
+        "openai"
+      ],
+      "invoked": [
+        "anthropic",
+        "openai"
+      ],
+      "import_only": []
+    }
+  ]
+}

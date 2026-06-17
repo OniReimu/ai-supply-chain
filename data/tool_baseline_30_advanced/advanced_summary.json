@@ -1,0 +1,53 @@
+{
+  "n_repos": 30,
+  "tool_run_ok": {
+    "syft": 30,
+    "trivy": 30,
+    "cdxgen": 30
+  },
+  "syft_fallback_to_default_count": 0,
+  "ai_identity_detected_repos_advanced": 0,
+  "tool_advanced_flags": true,
+  "advanced_flags": {
+    "syft": "--override-default-catalogers all",
+    "trivy": "--scanners vuln,misconfig,secret,license --list-all-pkgs",
+    "cdxgen": "--deep (auto language)",
+    "pip-audit": "n/a (manifest-only; see online-mode sensitivity)"
+  },
+  "versions": {
+    "syft": "{\n \"application\": \"syft\",\n \"version\": \"1.20.0\",\n \"gitCommit\": \"46522bcc5dff8b65b61a7cda1393abe515802306\",\n \"gitDescription\": \"v1.20.0\",\n \"buildDate\": \"2025-02-21T20:44:47Z\",\n \"goVersion\": \"go1.24.0\",\n \"compiler\": \"gc\",\n \"platform\": \"darwin/arm64\"\n}\n",
+    "trivy": "{\"Version\":\"0.69.3\",\"VulnerabilityDB\":{\"Version\":2,\"NextUpdate\":\"2026-03-20T12:35:06.232779285Z\",\"UpdatedAt\":\"2026-03-19T12:35:06.232779536Z\",\"DownloadedAt\":\"2026-03-23T22:47:41.877735Z\"}}\n"
+  },
+  "emitted_types_union": {
+    "syft": {
+      "github-action": 332,
+      "python": 1485,
+      "npm": 2821,
+      "github-action-workflow": 64,
+      "rust-crate": 618,
+      "java-archive": 1,
+      "swift": 17
+    },
+    "trivy": {
+      "config": 1792,
+      "lang-pkgs": 568,
+      "license": 23
+    },
+    "cdxgen": {
+      "application": 170,
+      "library": 5162,
+      "framework": 179
+    }
+  },
+  "identity_category_hits": {
+    "syft": [],
+    "trivy": [],
+    "cdxgen": [],
+    "cdxgen_normalized": {}
+  },
+  "ground_truth_identity_repos": {
+    "model": 5,
+    "service": 6,
+    "dataset": 8
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "ai_identity_collapse_summary": {
+    "cdxgen": {
+      "ai_identity_total_detections": 0,
+      "ai_identity_total_ground_truth": 53,
+      "collapse_confirmed": true
+    },
+    "pip_audit": {
+      "ai_identity_total_detections": 0,
+      "ai_identity_total_ground_truth": 53,
+      "collapse_confirmed": true
+    },
+    "syft": {
+      "ai_identity_total_detections": 0,
+      "ai_identity_total_ground_truth": 53,
+      "collapse_confirmed": true
+    },
+    "trivy": {
+      "ai_identity_total_detections": 0,
+      "ai_identity_total_ground_truth": 53,
+      "collapse_confirmed": true
+    }
+  },
+  "by_class": {
+    "dataset": {
+      "cdxgen": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.1936076829974049,
+        "wilson_lo": 0.0
+      },
+      "ground_truth_repos": 16,
+      "pip_audit": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.1936076829974049,
+        "wilson_lo": 0.0
+      },
+      "syft": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.1936076829974049,
+        "wilson_lo": 0.0
+      },
+      "trivy": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.1936076829974049,
+        "wilson_lo": 0.0
+      }
+    },
+    "evaluation": {
+      "cdxgen": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.22809537513180025,
+        "wilson_lo": 0.0
+      },
+      "ground_truth_repos": 13,
+      "pip_audit": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.22809537513180025,
+        "wilson_lo": 0.0
+      },
+      "syft": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.22809537513180025,
+        "wilson_lo": 0.0
+      },
+      "trivy": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.22809537513180025,
+        "wilson_lo": 0.0
+      }
+    },
+    "model": {
+      "cdxgen": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.1936076829974049,
+        "wilson_lo": 0.0
+      },
+      "ground_truth_repos": 16,
+      "pip_audit": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.1936076829974049,
+        "wilson_lo": 0.0
+      },
+      "syft": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.1936076829974049,
+        "wilson_lo": 0.0
+      },
+      "trivy": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.1936076829974049,
+        "wilson_lo": 0.0
+      }
+    },
+    "package": {
+      "cdxgen": {
+        "any_detection_rate_wilson_hi": 0.8910643392459682,
+        "any_detection_rate_wilson_lo": 0.7445199515664943,
+        "detected_repos": 83,
+        "fp": 6,
+        "recall": 0.9058823529411765,
+        "tp": 77,
+        "wilson_hi": 0.9515349389566441,
+        "wilson_lo": 0.8251294795351005
+      },
+      "ground_truth_repos": 85,
+      "pip_audit": {
+        "any_detection_rate_wilson_hi": 0.3215438310092749,
+        "any_detection_rate_wilson_lo": 0.15843265832598313,
+        "detected_repos": 23,
+        "fp": 0,
+        "recall": 0.27058823529411763,
+        "tp": 23,
+        "wilson_hi": 0.3734195973957731,
+        "wilson_lo": 0.18759616606541468
+      },
+      "syft": {
+        "any_detection_rate_wilson_hi": 0.596168470364507,
+        "any_detection_rate_wilson_lo": 0.40383152963549296,
+        "detected_repos": 50,
+        "fp": 2,
+        "recall": 0.5647058823529412,
+        "tp": 48,
+        "wilson_hi": 0.6650422264647159,
+        "wilson_lo": 0.45877384025135937
+      },
+      "trivy": {
+        "any_detection_rate_wilson_hi": 0.6998312605888496,
+        "any_detection_rate_wilson_lo": 0.5120301696819712,
+        "detected_repos": 61,
+        "fp": 0,
+        "recall": 0.7176470588235294,
+        "tp": 61,
+        "wilson_hi": 0.8023114659401513,
+        "wilson_lo": 0.6141607584684654
+      }
+    },
+    "runtime": {
+      "cdxgen": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.10717919976468034,
+        "wilson_lo": 0.0
+      },
+      "ground_truth_repos": 32,
+      "pip_audit": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.10717919976468034,
+        "wilson_lo": 0.0
+      },
+      "syft": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.10717919976468034,
+        "wilson_lo": 0.0
+      },
+      "trivy": {
+        "any_detection_rate_wilson_hi": 0.4779024478238856,
+        "any_detection_rate_wilson_lo": 0.2909759918806736,
+        "detected_repos": 38,
+        "fp": 8,
+        "recall": 0.9375,
+        "tp": 30,
+        "wilson_hi": 0.982689433124541,
+        "wilson_lo": 0.7985287670813637
+      }
+    },
+    "service": {
+      "cdxgen": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.15463902098714374,
+        "wilson_lo": 0.0
+      },
+      "ground_truth_repos": 21,
+      "pip_audit": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.15463902098714374,
+        "wilson_lo": 0.0
+      },
+      "syft": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.15463902098714374,
+        "wilson_lo": 0.0
+      },
+      "trivy": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.15463902098714374,
+        "wilson_lo": 0.0
+      }
+    },
+    "workflow": {
+      "cdxgen": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.07707356420776004,
+        "wilson_lo": 0.0
+      },
+      "ground_truth_repos": 46,
+      "pip_audit": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.07707356420776004,
+        "wilson_lo": 0.0
+      },
+      "syft": {
+        "any_detection_rate_wilson_hi": 0.5573513975172198,
+        "any_detection_rate_wilson_lo": 0.3656080823843,
+        "detected_repos": 46,
+        "fp": 3,
+        "recall": 0.9347826086956522,
+        "tp": 43,
+        "wilson_hi": 0.9775721387454057,
+        "wilson_lo": 0.824972588030455
+      },
+      "trivy": {
+        "any_detection_rate_wilson_hi": 0.03699349876899627,
+        "any_detection_rate_wilson_lo": 0.0,
+        "detected_repos": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "tp": 0,
+        "wilson_hi": 0.07707356420776004,
+        "wilson_lo": 0.0
+      }
+    }
+  },
+  "n": 100,
+  "sample30_ext_reference": {
+    "by_class": {
+      "dataset": {
+        "cdxgen_detected_repos": 0,
+        "cdxgen_recall": 0.0,
+        "cdxgen_tp_repos": 0,
+        "ground_truth_repos": 8,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "pip_audit_tp_repos": 0,
+        "syft_detected_repos": 0,
+        "syft_recall": 0.0,
+        "syft_tp_repos": 0,
+        "trivy_detected_repos": 0,
+        "trivy_recall": 0.0,
+        "trivy_tp_repos": 0
+      },
+      "evaluation": {
+        "cdxgen_detected_repos": 0,
+        "cdxgen_recall": 0.0,
+        "cdxgen_tp_repos": 0,
+        "ground_truth_repos": 6,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "pip_audit_tp_repos": 0,
+        "syft_detected_repos": 0,
+        "syft_recall": 0.0,
+        "syft_tp_repos": 0,
+        "trivy_detected_repos": 0,
+        "trivy_recall": 0.0,
+        "trivy_tp_repos": 0
+      },
+      "model": {
+        "cdxgen_detected_repos": 0,
+        "cdxgen_recall": 0.0,
+        "cdxgen_tp_repos": 0,
+        "ground_truth_repos": 5,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "pip_audit_tp_repos": 0,
+        "syft_detected_repos": 0,
+        "syft_recall": 0.0,
+        "syft_tp_repos": 0,
+        "trivy_detected_repos": 0,
+        "trivy_recall": 0.0,
+        "trivy_tp_repos": 0
+      },
+      "package": {
+        "cdxgen_detected_repos": 29,
+        "cdxgen_recall": 0.9666666666666667,
+        "cdxgen_tp_repos": 29,
+        "ground_truth_repos": 30,
+        "pip_audit_detected_repos": 9,
+        "pip_audit_recall": 0.3,
+        "pip_audit_tp_repos": 9,
+        "syft_detected_repos": 20,
+        "syft_recall": 0.6666666666666666,
+        "syft_tp_repos": 20,
+        "trivy_detected_repos": 19,
+        "trivy_recall": 0.6333333333333333,
+        "trivy_tp_repos": 19
+      },
+      "runtime": {
+        "cdxgen_detected_repos": 0,
+        "cdxgen_recall": 0.0,
+        "cdxgen_tp_repos": 0,
+        "ground_truth_repos": 12,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "pip_audit_tp_repos": 0,
+        "syft_detected_repos": 0,
+        "syft_recall": 0.0,
+        "syft_tp_repos": 0,
+        "trivy_detected_repos": 12,
+        "trivy_recall": 1.0,
+        "trivy_tp_repos": 12
+      },
+      "service": {
+        "cdxgen_detected_repos": 0,
+        "cdxgen_recall": 0.0,
+        "cdxgen_tp_repos": 0,
+        "ground_truth_repos": 6,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "pip_audit_tp_repos": 0,
+        "syft_detected_repos": 0,
+        "syft_recall": 0.0,
+        "syft_tp_repos": 0,
+        "trivy_detected_repos": 0,
+        "trivy_recall": 0.0,
+        "trivy_tp_repos": 0
+      },
+      "workflow": {
+        "cdxgen_detected_repos": 0,
+        "cdxgen_recall": 0.0,
+        "cdxgen_tp_repos": 0,
+        "ground_truth_repos": 22,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "pip_audit_tp_repos": 0,
+        "syft_detected_repos": 22,
+        "syft_recall": 1.0,
+        "syft_tp_repos": 22,
+        "trivy_detected_repos": 0,
+        "trivy_recall": 0.0,
+        "trivy_tp_repos": 0
+      }
+    }
+  },
+  "sample30_reference": {
+    "by_class": {
+      "dataset": {
+        "ground_truth_repos": 8,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "syft_detected_repos": 0,
+        "syft_recall": 0.0
+      },
+      "evaluation": {
+        "ground_truth_repos": 6,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "syft_detected_repos": 0,
+        "syft_recall": 0.0
+      },
+      "model": {
+        "ground_truth_repos": 5,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "syft_detected_repos": 0,
+        "syft_recall": 0.0
+      },
+      "package": {
+        "ground_truth_repos": 30,
+        "pip_audit_detected_repos": 9,
+        "pip_audit_recall": 0.3,
+        "syft_detected_repos": 20,
+        "syft_recall": 0.6666666666666666
+      },
+      "runtime": {
+        "ground_truth_repos": 12,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "syft_detected_repos": 0,
+        "syft_recall": 0.0
+      },
+      "service": {
+        "ground_truth_repos": 6,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "syft_detected_repos": 0,
+        "syft_recall": 0.0
+      },
+      "workflow": {
+        "ground_truth_repos": 22,
+        "pip_audit_detected_repos": 0,
+        "pip_audit_recall": 0.0,
+        "syft_detected_repos": 22,
+        "syft_recall": 1.0
+      }
+    },
+    "n": 30
+  }
+}

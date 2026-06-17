@@ -1,0 +1,74 @@
+{
+  "protocol": "H2 precision audit per \u00a79",
+  "n_items": 120,
+  "annotators": {
+    "A": "RIN (rule-based Python classifier)",
+    "B": "Codex gpt-5.4 (via codex exec)"
+  },
+  "cohen_kappa": -0.006993006993008088,
+  "raw_agreement": 0.95,
+  "kappa_prevalence_note": "Both annotators predominantly output TRUE (115/120 RIN, 119/120 Codex). Under Cohen \u03ba's expected-agreement correction, low class variance inflates pe and suppresses \u03ba toward zero even when raw agreement is high. We therefore report raw agreement alongside \u03ba; raw agreement >= 0.95 is the relevant consistency statistic for this audit.",
+  "per_transition": {
+    "cap12->cap25": {
+      "n_total": 30,
+      "n_true": 30,
+      "n_false": 0,
+      "n_ambig": 0,
+      "n_decisive": 30,
+      "precision": 1.0,
+      "precision_ci_95": [
+        0.8864866068260314,
+        1.0
+      ]
+    },
+    "cap25->cap50": {
+      "n_total": 30,
+      "n_true": 30,
+      "n_false": 0,
+      "n_ambig": 0,
+      "n_decisive": 30,
+      "precision": 1.0,
+      "precision_ci_95": [
+        0.8864866068260314,
+        1.0
+      ]
+    },
+    "cap50->cap100": {
+      "n_total": 30,
+      "n_true": 29,
+      "n_false": 1,
+      "n_ambig": 0,
+      "n_decisive": 30,
+      "precision": 0.9666666666666667,
+      "precision_ci_95": [
+        0.8332960900859084,
+        0.9940914096183876
+      ]
+    },
+    "cap100->nocap": {
+      "n_total": 30,
+      "n_true": 30,
+      "n_false": 0,
+      "n_ambig": 0,
+      "n_decisive": 30,
+      "precision": 1.0,
+      "precision_ci_95": [
+        0.8864866068260314,
+        1.0
+      ]
+    }
+  },
+  "overall": {
+    "n_total": 120,
+    "n_true": 119,
+    "n_false": 1,
+    "n_ambig": 0,
+    "n_decisive": 120,
+    "precision": 0.9916666666666667,
+    "precision_ci_95": [
+      0.9543037087549505,
+      0.998527444266658
+    ]
+  },
+  "interpretation": "TRUE = valid artifact of stated class; FALSE = false-positive extraction; AMBIG = unresolvable without deeper inspection. Precision counts union-of-TRUE (either annotator TRUE), denominator = TRUE + FALSE. AMBIG excluded from point estimate. Pre-registered threshold: precision \u2265 0.90 at every transition supports the H2 non-plateau claim; precision < 0.90 scopes claim to 'precision-adjusted \u0394_pkg'."
+}

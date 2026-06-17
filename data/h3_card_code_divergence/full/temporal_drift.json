@@ -1,0 +1,67 @@
+{
+  "protocol": "H3 temporal alignment sensitivity (\u00a75)",
+  "windows": {
+    "7d": {
+      "window_days": 7,
+      "pairs_in_window": 10,
+      "pairs_eligible": 842,
+      "divergent": 7,
+      "divergence_rate": 0.7,
+      "divergence_ci_95": [
+        0.3967781474611454,
+        0.8922087325936989
+      ],
+      "coverage_fraction": 0.011876484560570071
+    },
+    "30d": {
+      "window_days": 30,
+      "pairs_in_window": 271,
+      "pairs_eligible": 842,
+      "divergent": 259,
+      "divergence_rate": 0.955719557195572,
+      "divergence_ci_95": [
+        0.9242088853951719,
+        0.9744910453206747
+      ],
+      "coverage_fraction": 0.32185273159144895
+    },
+    "60d": {
+      "window_days": 60,
+      "pairs_in_window": 318,
+      "pairs_eligible": 842,
+      "divergent": 290,
+      "divergence_rate": 0.9119496855345912,
+      "divergence_ci_95": [
+        0.875686304024929,
+        0.9383791086786804
+      ],
+      "coverage_fraction": 0.37767220902612825
+    },
+    "180d": {
+      "window_days": 180,
+      "pairs_in_window": 557,
+      "pairs_eligible": 842,
+      "divergent": 504,
+      "divergence_rate": 0.9048473967684022,
+      "divergence_ci_95": [
+        0.8776322786300539,
+        0.9265165461525104
+      ],
+      "coverage_fraction": 0.661520190023753
+    },
+    "no_window": {
+      "window_days": null,
+      "pairs_in_window": 848,
+      "divergent": 659,
+      "divergence_rate": 0.777122641509434,
+      "divergence_ci_95": [
+        0.7478972789145064,
+        0.8038485831038522
+      ]
+    }
+  },
+  "repos_with_pushed_at": 999,
+  "repos_with_cards": 87,
+  "card_record_count": 351,
+  "interpretation": "If divergence rate is stable across windows, temporal drift is NOT driving H3 \u2014 disagreement is genuine, not an artifact of async updates."
+}

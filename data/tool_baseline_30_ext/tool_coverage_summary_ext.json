@@ -1,0 +1,1592 @@
+{
+  "class_summary": {
+    "dataset": {
+      "cdxgen_detected_repos": 0,
+      "cdxgen_recall": 0.0,
+      "cdxgen_tp_repos": 0,
+      "ground_truth_repos": 8,
+      "pip_audit_detected_repos": 0,
+      "pip_audit_recall": 0.0,
+      "pip_audit_tp_repos": 0,
+      "syft_detected_repos": 0,
+      "syft_recall": 0.0,
+      "syft_tp_repos": 0,
+      "trivy_detected_repos": 0,
+      "trivy_recall": 0.0,
+      "trivy_tp_repos": 0
+    },
+    "evaluation": {
+      "cdxgen_detected_repos": 0,
+      "cdxgen_recall": 0.0,
+      "cdxgen_tp_repos": 0,
+      "ground_truth_repos": 6,
+      "pip_audit_detected_repos": 0,
+      "pip_audit_recall": 0.0,
+      "pip_audit_tp_repos": 0,
+      "syft_detected_repos": 0,
+      "syft_recall": 0.0,
+      "syft_tp_repos": 0,
+      "trivy_detected_repos": 0,
+      "trivy_recall": 0.0,
+      "trivy_tp_repos": 0
+    },
+    "model": {
+      "cdxgen_detected_repos": 0,
+      "cdxgen_recall": 0.0,
+      "cdxgen_tp_repos": 0,
+      "ground_truth_repos": 5,
+      "pip_audit_detected_repos": 0,
+      "pip_audit_recall": 0.0,
+      "pip_audit_tp_repos": 0,
+      "syft_detected_repos": 0,
+      "syft_recall": 0.0,
+      "syft_tp_repos": 0,
+      "trivy_detected_repos": 0,
+      "trivy_recall": 0.0,
+      "trivy_tp_repos": 0
+    },
+    "package": {
+      "cdxgen_detected_repos": 29,
+      "cdxgen_recall": 0.9666666666666667,
+      "cdxgen_tp_repos": 29,
+      "ground_truth_repos": 30,
+      "pip_audit_detected_repos": 9,
+      "pip_audit_recall": 0.3,
+      "pip_audit_tp_repos": 9,
+      "syft_detected_repos": 20,
+      "syft_recall": 0.6666666666666666,
+      "syft_tp_repos": 20,
+      "trivy_detected_repos": 19,
+      "trivy_recall": 0.6333333333333333,
+      "trivy_tp_repos": 19
+    },
+    "runtime": {
+      "cdxgen_detected_repos": 0,
+      "cdxgen_recall": 0.0,
+      "cdxgen_tp_repos": 0,
+      "ground_truth_repos": 12,
+      "pip_audit_detected_repos": 0,
+      "pip_audit_recall": 0.0,
+      "pip_audit_tp_repos": 0,
+      "syft_detected_repos": 0,
+      "syft_recall": 0.0,
+      "syft_tp_repos": 0,
+      "trivy_detected_repos": 12,
+      "trivy_recall": 1.0,
+      "trivy_tp_repos": 12
+    },
+    "service": {
+      "cdxgen_detected_repos": 0,
+      "cdxgen_recall": 0.0,
+      "cdxgen_tp_repos": 0,
+      "ground_truth_repos": 6,
+      "pip_audit_detected_repos": 0,
+      "pip_audit_recall": 0.0,
+      "pip_audit_tp_repos": 0,
+      "syft_detected_repos": 0,
+      "syft_recall": 0.0,
+      "syft_tp_repos": 0,
+      "trivy_detected_repos": 0,
+      "trivy_recall": 0.0,
+      "trivy_tp_repos": 0
+    },
+    "workflow": {
+      "cdxgen_detected_repos": 0,
+      "cdxgen_recall": 0.0,
+      "cdxgen_tp_repos": 0,
+      "ground_truth_repos": 22,
+      "pip_audit_detected_repos": 0,
+      "pip_audit_recall": 0.0,
+      "pip_audit_tp_repos": 0,
+      "syft_detected_repos": 22,
+      "syft_recall": 1.0,
+      "syft_tp_repos": 22,
+      "trivy_detected_repos": 0,
+      "trivy_recall": 0.0,
+      "trivy_tp_repos": 0
+    }
+  },
+  "per_repo": [
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "SamuelSchmidgall/AgentLaboratory",
+      "ground_truth": {
+        "dataset": true,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": true,
+        "workflow": false
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "agent_application",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "algorithmicsuperintelligence/optillm",
+      "ground_truth": {
+        "dataset": true,
+        "evaluation": true,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": true,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "agent_application",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "melih-unsal/DemoGPT",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": true,
+        "workflow": false
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "agent_application",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "microsoft/markitdown",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "agent_application",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "patched-codes/patchwork",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "agent_application",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "alibaba/Tora",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": true,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "framework_centric",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "apple/ml-hypersim",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "framework_centric",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "gururise/AlpacaDataCleaned",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": true,
+        "package": true,
+        "runtime": false,
+        "service": true,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "framework_centric",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "unitaryai/detoxify",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "framework_centric",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "vllm-project/llm-compressor",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "framework_centric",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "Pylons/waitress",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "inference_serving",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "dalibo/pg_activity",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "inference_serving",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "huggingface/text-generation-inference",
+      "ground_truth": {
+        "dataset": true,
+        "evaluation": true,
+        "model": true,
+        "package": true,
+        "runtime": true,
+        "service": true,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "inference_serving",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "jgravelle/jcodemunch-mcp",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "inference_serving",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "sooperset/mcp-atlassian",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "inference_serving",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "erikbern/ann-benchmarks",
+      "ground_truth": {
+        "dataset": true,
+        "evaluation": true,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "mlops_evaluation_orchestration",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "kapicorp/kapitan",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "mlops_evaluation_orchestration",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "opendatalab/OmniDocBench",
+      "ground_truth": {
+        "dataset": true,
+        "evaluation": true,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": true,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "mlops_evaluation_orchestration",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "spotify/luigi",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "mlops_evaluation_orchestration",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "zakirkun/guardian-cli",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "mlops_evaluation_orchestration",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "Softcatala/whisper-ctranslate2",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "service_sdk_wrapper",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "WPeace-HcH/WPeChatGPT",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "service_sdk_wrapper",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "ahmetoner/whisper-asr-webservice",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "service_sdk_wrapper",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "lanqian528/chat2api",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "service_sdk_wrapper",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "openai/tiktoken",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "service_sdk_wrapper",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "RVC-Boss/GPT-SoVITS",
+      "ground_truth": {
+        "dataset": true,
+        "evaluation": true,
+        "model": true,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "training_finetuning",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "Zheng-Chong/CatVTON",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "training_finetuning",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "autodistill/autodistill",
+      "ground_truth": {
+        "dataset": true,
+        "evaluation": true,
+        "model": true,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "training_finetuning",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "jingyaogong/minimind",
+      "ground_truth": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "training_finetuning",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      }
+    },
+    {
+      "cdxgen_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "full_name": "trycua/cua",
+      "ground_truth": {
+        "dataset": true,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": true
+      },
+      "pip_audit_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": false,
+        "runtime": false,
+        "service": false,
+        "workflow": false
+      },
+      "stratum": "training_finetuning",
+      "syft_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": false,
+        "service": false,
+        "workflow": true
+      },
+      "trivy_detected": {
+        "dataset": false,
+        "evaluation": false,
+        "model": false,
+        "package": true,
+        "runtime": true,
+        "service": false,
+        "workflow": false
+      }
+    }
+  ],
+  "sample_size": 30,
+  "tool_nonzero_or_error_count": {
+    "cdxgen": 0,
+    "trivy": 0
+  },
+  "tool_run_success_count": {
+    "cdxgen": 30,
+    "pip_audit": 9,
+    "syft": 30,
+    "trivy": 30
+  }
+}

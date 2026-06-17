@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "sample": "typed100",
+    "n_repos_evaluated": 100,
+    "classes": [
+      "package",
+      "model",
+      "dataset",
+      "service",
+      "runtime",
+      "workflow"
+    ],
+    "hf_auth_mode": "unauthenticated",
+    "throttle_seconds": 2.0,
+    "generated_at": "2026-04-21T10:10:01Z"
+  },
+  "class_summary": {
+    "package": {
+      "ground_truth_repos": 85,
+      "hf_metadata_only_detected_repos": 0,
+      "hf_metadata_only_recall": 0.0,
+      "card_only_detected_repos": 0,
+      "card_only_recall": 0.0,
+      "package_plus_card_detected_repos": 85,
+      "package_plus_card_recall": 1.0
+    },
+    "model": {
+      "ground_truth_repos": 16,
+      "hf_metadata_only_detected_repos": 10,
+      "hf_metadata_only_recall": 0.625,
+      "card_only_detected_repos": 2,
+      "card_only_recall": 0.125,
+      "package_plus_card_detected_repos": 2,
+      "package_plus_card_recall": 0.125
+    },
+    "dataset": {
+      "ground_truth_repos": 16,
+      "hf_metadata_only_detected_repos": 8,
+      "hf_metadata_only_recall": 0.5,
+      "card_only_detected_repos": 2,
+      "card_only_recall": 0.125,
+      "package_plus_card_detected_repos": 2,
+      "package_plus_card_recall": 0.125
+    },
+    "service": {
+      "ground_truth_repos": 21,
+      "hf_metadata_only_detected_repos": 0,
+      "hf_metadata_only_recall": 0.0,
+      "card_only_detected_repos": 0,
+      "card_only_recall": 0.0,
+      "package_plus_card_detected_repos": 0,
+      "package_plus_card_recall": 0.0
+    },
+    "runtime": {
+      "ground_truth_repos": 32,
+      "hf_metadata_only_detected_repos": 0,
+      "hf_metadata_only_recall": 0.0,
+      "card_only_detected_repos": 0,
+      "card_only_recall": 0.0,
+      "package_plus_card_detected_repos": 0,
+      "package_plus_card_recall": 0.0
+    },
+    "workflow": {
+      "ground_truth_repos": 46,
+      "hf_metadata_only_detected_repos": 0,
+      "hf_metadata_only_recall": 0.0,
+      "card_only_detected_repos": 0,
+      "card_only_recall": 0.0,
+      "package_plus_card_detected_repos": 0,
+      "package_plus_card_recall": 0.0
+    }
+  }
+}

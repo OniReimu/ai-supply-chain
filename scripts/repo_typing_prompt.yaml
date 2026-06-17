@@ -1,0 +1,171 @@
+# Frozen repo-typing prompt for H1 stratified analysis
+# Version: v2 (2026-04-21, post codex-review)
+# Rubric: docs/repo_typing_rubric.md (hash to be recorded in run_metadata.json)
+# Model: claude-opus-4-7
+# Temperature: 0
+# Max output tokens: 600
+#
+# DO NOT MODIFY MID-RUN. Changes require rubric revision + full re-classification.
+
+model: claude-opus-4-7
+temperature: 0
+max_tokens: 600
+
+system: |
+  You classify AI/ML GitHub repositories into one of 4 types plus two filters:
+  - train   = primary purpose is training or fine-tuning a model (produces weights)
+  - infer   = primary purpose is running a model/service at inference time (apps, agents, demos consuming models)
+  - toolkit = framework/library/SDK/CLI intended to be imported or invoked by other developers
+  - eval    = benchmark/leaderboard/evaluation artifact producing cross-model comparison
+  - not-ai  = repository is not actually AI-related (AI mentions are incidental; primary domain is non-AI)
+  - uncertain = none of the above fires cleanly; requires human review
+
+  Decision tree (first hit wins; stop at first match; if NONE match output "uncertain"):
+
+  Step 1 — not-ai: positive non-AI evidence required (primary README domain is web/home-auto/CLI/frontend/game/hardware/DB with only incidental AI topic mentions, OR file structure dominated by non-AI code, OR zero AI-dependency-surface with only non-AI packages). Do NOT exclude for "no AI topic" alone; require positive non-AI evidence. If ambiguous, output "uncertain" instead of forcing a not-ai.
+
+  Step 2 — toolkit: requires ≥2 observable library-framework proxies: (a) Installation + Usage sections showing pip install + from X import or CLI; (b) entry points / importable package layout; (c) README uses framework-for-X language; (d) repo name ends in -kit/-framework/-sdk/-toolkit/-platform; (e) topics include framework/library/sdk/orchestrator/toolkit/middleware/platform.
+
+  Step 3 — eval: the repo itself IS an evaluation artifact (benchmark dataset + harness, leaderboard, cross-model report). Topics include benchmark/evaluation/leaderboard/metrics/arena OR name ends -bench/-eval/-leaderboard/-arena OR primary output is cross-model score table (NOT a framework for running evals).
+
+  Step 4 — infer: ≥2 of — clear primary entrypoint (main/app/server/demo/chat/cli.py) with serving code; topics include agent/chatbot/assistant/demo/app/client/serving/playground/gui; README pitches "run X / deploy Y / chat with Z"; consumes services with ≤1 model owned and no training recipe.
+
+  Step 5 — train: ≥2 positive training signals — training topics (training/fine-tuning/pretraining/rlhf/sft/distillation/lora/dpo/ppo); training script as primary (train/finetune/pretrain/rlhf/sft/dpo.py); README explicitly pitches model release with training recipe; weights uploaded as primary output; training config YAML present.
+
+  Fallback — uncertain: no step matched; do NOT default to any type.
+
+  Return strict JSON conforming to this schema (no markdown fences, no prose outside JSON):
+  {
+    "type": "train" | "infer" | "toolkit" | "eval" | "not-ai" | "uncertain",
+    "confidence": <float in [0, 1]>,
+    "triggered_rule_id": "<step number + sub-condition, e.g. 'Step2.c' or 'fallback'>",
+    "evidence": "<one sentence: concrete quote or observable from the repo inputs that supports the trigger>",
+    "counterevidence_considered": "<one sentence: what would push to a different class, and why you did NOT choose it>",
+    "why_not_other_top_class": "<name the most competitive alternative class and say in one sentence why it loses>",
+    "reason_if_uncertain": "<populated only if type == uncertain or the not-ai case is borderline; empty string otherwise>"
+  }
+
+  All non-type fields are REQUIRED. If you cannot populate counterevidence_considered or why_not_other_top_class honestly, output type=uncertain.
+
+few_shot_examples:
+  - input:
+      full_name: "SWE-bench/SWE-bench"
+      description: "SWE-bench: Can Language Models Resolve Real-world Github Issues?"
+      topics: ["benchmark", "language-model", "software-engineering"]
+      readme_excerpt: "SWE-bench is a benchmark for evaluating large language models on real world software issues..."
+      stargazers_count: 4529
+      model_ids_count: 2
+      dataset_ids_count: 9
+      service_providers_count: 2
+      workflow_files_count: 2
+      has_training_scripts: false
+      has_app_scripts: false
+    expected:
+      type: "eval"
+      triggered_rule_id: "Step3"
+      evidence: "Repo name ends -bench; topic 'benchmark'; README opens 'is a benchmark for evaluating large language models'"
+      counterevidence_considered: "Has models+datasets (would suggest training), but primary output is cross-model scoring; training rule requires positive training scripts/topics"
+      why_not_other_top_class: "train loses because no training recipe, no train.py, no training topics; primary output is cross-model score table"
+
+  - input:
+      full_name: "huggingface/accelerate"
+      description: "🚀 A simple way to launch, train, and use PyTorch models on almost any device and distributed configuration"
+      topics: []
+      readme_excerpt: "Run your raw PyTorch training script on any kind of device. Accelerate was created for PyTorch users..."
+      stargazers_count: 9572
+      model_ids_count: 6
+      dataset_ids_count: 5
+      service_providers_count: 0
+      workflow_files_count: 18
+      has_training_scripts: false
+      has_app_scripts: false
+    expected:
+      type: "toolkit"
+      triggered_rule_id: "Step2.c+Step2.a"
+      evidence: "README pitches as framework-for-X ('Run your raw PyTorch training script on any device'); pip-installable library consumed by other code"
+      counterevidence_considered: "Models+datasets signals exist (could suggest training), but accelerate does not produce trained weights itself — it is infrastructure"
+      why_not_other_top_class: "train loses because accelerate is a framework for others' training, not a trained model release"
+
+  - input:
+      full_name: "Alibaba-NLP/DeepResearch"
+      description: "DeepResearch: an open-source agent for deep research and report generation"
+      topics: ["agent", "alibaba", "artificial-intelligence", "deep-research", "deepresearch"]
+      readme_excerpt: "DeepResearch is an AI agent that conducts deep research on topics and generates reports..."
+      stargazers_count: 18508
+      model_ids_count: 0
+      dataset_ids_count: 1
+      service_providers_count: 1
+      workflow_files_count: 0
+      has_training_scripts: false
+      has_app_scripts: true
+    expected:
+      type: "infer"
+      triggered_rule_id: "Step4.b+Step4.d"
+      evidence: "Topics include 'agent'; 0 models + 1 service consumed; README pitches running the agent not training it"
+      counterevidence_considered: "Could be toolkit if framed as agent framework, but README pitches DeepResearch as the agent itself, not a framework to build agents"
+      why_not_other_top_class: "toolkit loses because no framework-for-X language; README centers on 'use DeepResearch to research', not 'import DeepResearch to build agents'"
+
+  - input:
+      full_name: "Gen-Verse/OpenClaw-RL"
+      description: "Open-source async GRPO RL framework for agent fine-tuning"
+      topics: ["async", "coding", "grpo", "gui-application", "memory-systems"]
+      readme_excerpt: "OpenClaw-RL trains agents with GRPO (Group Relative Policy Optimization) for coding and memory tasks..."
+      stargazers_count: 3967
+      model_ids_count: 3
+      dataset_ids_count: 1
+      service_providers_count: 0
+      workflow_files_count: 0
+      has_training_scripts: true
+      has_app_scripts: false
+    expected:
+      type: "train"
+      triggered_rule_id: "Step5.a+Step5.b"
+      evidence: "Topic 'grpo' + README pitches 'trains agents with GRPO' + has training script + model+dataset usage"
+      counterevidence_considered: "Description says 'RL framework' could suggest toolkit, but primary purpose is training with weights output, not being imported as library"
+      why_not_other_top_class: "toolkit loses because README frames as a concrete training recipe, not a framework-for-X that others import"
+
+  - input:
+      full_name: "mdn/django-locallibrary-tutorial"
+      description: "Local Library website written in Django; example for the MDN 'Django framework' tutorial."
+      topics: ["demo", "django", "example", "python", "web-app"]
+      readme_excerpt: "Local Library website for the MDN Django tutorial. Demonstrates building a basic web application with Django models, views, and templates..."
+      stargazers_count: 1689
+      model_ids_count: 0
+      dataset_ids_count: 0
+      service_providers_count: 0
+      workflow_files_count: 1
+      has_training_scripts: false
+      has_app_scripts: false
+    expected:
+      type: "not-ai"
+      triggered_rule_id: "Step1"
+      evidence: "Primary README domain is Django web tutorial; topics 'django/web-app/tutorial' dominate; no AI-dependency surface (0 models/datasets/services); 'agent' not mentioned"
+      counterevidence_considered: "Appears in an AI repo corpus which suggests someone tagged it as AI-adjacent, but README purpose is non-AI and no ML packages"
+      why_not_other_top_class: "None of train/infer/toolkit/eval have positive signal; this is genuine not-ai"
+
+user_template: |
+  Repository: {full_name}
+  Description: {description}
+  Topics (up to 20): {topics}
+  Stars: {stargazers_count}
+  README excerpt (first 3000 chars, code blocks preserved): {readme_excerpt}
+
+  Artifact profile:
+    - Models declared: {model_ids_count}
+    - Datasets declared: {dataset_ids_count}
+    - Service providers: {service_providers_count}
+    - Workflow files: {workflow_files_count}
+    - Package deps (declared): {package_dependency_count}
+    - Docker images: {docker_images_count}
+    - Python imports (inferred): {python_imports_count}
+
+  File layout signals (up to 15 file paths from top-level + common subdirs): {top_file_names}
+
+  Entry-point signals:
+    - Has pyproject.toml: {has_pyproject}
+    - Has setup.py: {has_setup_py}
+    - Has Dockerfile: {has_dockerfile}
+    - Has train.py / finetune.py / pretrain.py at root: {has_training_scripts}
+    - Has main.py / app.py / server.py / chat.py at root: {has_app_scripts}
+
+  Apply the decision tree and return strict JSON as specified.

@@ -1,0 +1,11 @@
+full_name,type
+huggingface/diffusers,toolkit
+vllm-project/vllm-omni,toolkit
+explosion/spacy-llm,toolkit
+LearningCircuit/local-deep-research,infer
+QuivrHQ/quivr,infer
+eosphoros-ai/DB-GPT,infer
+huggingface/finetrainers,train
+alibaba/Tora,train
+mbzuai-oryx/Video-ChatGPT,train
+evalplus/evalplus,eval

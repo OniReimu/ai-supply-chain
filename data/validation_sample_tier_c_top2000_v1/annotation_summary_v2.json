@@ -1,0 +1,102 @@
+{
+  "precision_by_class": {
+    "model": {
+      "total_candidates": 40,
+      "labeled": 40,
+      "tp": 40,
+      "fp": 0,
+      "precision": 1.0,
+      "ci_lo": 0.9123754607496077,
+      "ci_hi": 1.0
+    },
+    "dataset": {
+      "total_candidates": 40,
+      "labeled": 40,
+      "tp": 40,
+      "fp": 0,
+      "precision": 1.0,
+      "ci_lo": 0.9123754607496077,
+      "ci_hi": 1.0
+    },
+    "service": {
+      "total_candidates": 40,
+      "labeled": 40,
+      "tp": 40,
+      "fp": 0,
+      "precision": 1.0,
+      "ci_lo": 0.9123754607496077,
+      "ci_hi": 1.0
+    },
+    "runtime_image": {
+      "total_candidates": 40,
+      "labeled": 40,
+      "tp": 40,
+      "fp": 0,
+      "precision": 1.0,
+      "ci_lo": 0.9123754607496077,
+      "ci_hi": 1.0
+    },
+    "workflow": {
+      "total_candidates": 40,
+      "labeled": 40,
+      "tp": 40,
+      "fp": 0,
+      "precision": 1.0,
+      "ci_lo": 0.9123754607496077,
+      "ci_hi": 1.0
+    },
+    "evaluation_artifact": {
+      "total_candidates": 40,
+      "labeled": 40,
+      "tp": 40,
+      "fp": 0,
+      "precision": 1.0,
+      "ci_lo": 0.9123754607496077,
+      "ci_hi": 1.0
+    }
+  },
+  "recall_by_class": {
+    "model": {
+      "reviewed_slices": 200,
+      "slices_with_miss": 0,
+      "missed_artifact_count": 0,
+      "miss_rate": 0.0
+    },
+    "dataset": {
+      "reviewed_slices": 200,
+      "slices_with_miss": 0,
+      "missed_artifact_count": 0,
+      "miss_rate": 0.0
+    },
+    "service": {
+      "reviewed_slices": 200,
+      "slices_with_miss": 3,
+      "missed_artifact_count": 3,
+      "miss_rate": 0.015
+    },
+    "runtime_image": {
+      "reviewed_slices": 200,
+      "slices_with_miss": 1,
+      "missed_artifact_count": 1,
+      "miss_rate": 0.005
+    },
+    "workflow": {
+      "reviewed_slices": 200,
+      "slices_with_miss": 0,
+      "missed_artifact_count": 0,
+      "miss_rate": 0.0
+    },
+    "evaluation_artifact": {
+      "reviewed_slices": 200,
+      "slices_with_miss": 0,
+      "missed_artifact_count": 0,
+      "miss_rate": 0.0
+    }
+  },
+  "overall": {
+    "total_candidates": 240,
+    "total_labeled": 240,
+    "total_tp": 240,
+    "total_fp": 0
+  }
+}

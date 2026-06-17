@@ -1,0 +1,44 @@
+{
+  "per_budget": [
+    {
+      "mode": "12/3",
+      "n_repos": 100,
+      "mean_files_scanned": 19.5,
+      "mean_hf_resolutions": 1.0,
+      "wallclock_total_s": 1022.0,
+      "wallclock_per_repo_s": 10.2
+    },
+    {
+      "mode": "25/10",
+      "n_repos": 98,
+      "mean_files_scanned": 26.8,
+      "mean_hf_resolutions": 1.3,
+      "wallclock_total_s": 1483.8,
+      "wallclock_per_repo_s": 15.1
+    },
+    {
+      "mode": "50/50",
+      "n_repos": 100,
+      "mean_files_scanned": 36.1,
+      "mean_hf_resolutions": 3.4,
+      "wallclock_total_s": 30744.1,
+      "wallclock_per_repo_s": 307.4
+    },
+    {
+      "mode": "100/100",
+      "n_repos": 99,
+      "mean_files_scanned": 51.4,
+      "mean_hf_resolutions": 2.5,
+      "wallclock_total_s": 2620.1,
+      "wallclock_per_repo_s": 26.5
+    },
+    {
+      "mode": "no-cap",
+      "n_repos": 100,
+      "mean_files_scanned": 85.1,
+      "mean_hf_resolutions": 6.1,
+      "wallclock_total_s": 4441.2,
+      "wallclock_per_repo_s": 44.4
+    }
+  ]
+}

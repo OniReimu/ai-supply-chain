@@ -1,0 +1,433 @@
+{
+  "meta": {
+    "sample": "Sample-30",
+    "ci_method": "Wilson 95%",
+    "tools": [
+      "pip-audit",
+      "syft",
+      "cdxgen",
+      "trivy",
+      "HF-meta",
+      "Card-only",
+      "Pkg+Card"
+    ],
+    "classes": [
+      "package",
+      "model",
+      "dataset",
+      "service",
+      "runtime",
+      "workflow",
+      "evaluation"
+    ],
+    "note": "Scope claim (Codex R3): 'observed collapse on validated Sample-30 with CIs', not ecosystem-wide ranking. n=30 sample; evaluation class added from AI-native baselines only (classic SBOM tools don't emit evaluation artifacts by design)."
+  },
+  "cells": {
+    "package": {
+      "pip_audit": {
+        "label": "pip-audit",
+        "k": 9,
+        "n": 30,
+        "recall": 0.3,
+        "ci_lo": 0.16664748268243804,
+        "ci_hi": 0.4787578745871496
+      },
+      "syft": {
+        "label": "syft",
+        "k": 20,
+        "n": 30,
+        "recall": 0.6666666666666666,
+        "ci_lo": 0.4878005164454385,
+        "ci_hi": 0.8076950191632386
+      },
+      "cdxgen": {
+        "label": "cdxgen",
+        "k": 29,
+        "n": 30,
+        "recall": 0.9666666666666667,
+        "ci_lo": 0.8332960900859084,
+        "ci_hi": 0.9940914096183876
+      },
+      "trivy": {
+        "label": "trivy",
+        "k": 19,
+        "n": 30,
+        "recall": 0.6333333333333333,
+        "ci_lo": 0.45513563654794875,
+        "ci_hi": 0.7812607919389928
+      },
+      "hf_metadata_only": {
+        "label": "HF-meta",
+        "k": 0,
+        "n": 30,
+        "recall": 0.0,
+        "ci_lo": 1.3877787807814457e-17,
+        "ci_hi": 0.11351339317396869
+      },
+      "card_only": {
+        "label": "Card-only",
+        "k": 0,
+        "n": 30,
+        "recall": 0.0,
+        "ci_lo": 1.3877787807814457e-17,
+        "ci_hi": 0.11351339317396869
+      },
+      "package_plus_card": {
+        "label": "Pkg+Card",
+        "k": 30,
+        "n": 30,
+        "recall": 1.0,
+        "ci_lo": 0.8864866068260314,
+        "ci_hi": 1.0
+      }
+    },
+    "model": {
+      "pip_audit": {
+        "label": "pip-audit",
+        "k": 0,
+        "n": 5,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.43448246478317465
+      },
+      "syft": {
+        "label": "syft",
+        "k": 0,
+        "n": 5,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.43448246478317465
+      },
+      "cdxgen": {
+        "label": "cdxgen",
+        "k": 0,
+        "n": 5,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.43448246478317465
+      },
+      "trivy": {
+        "label": "trivy",
+        "k": 0,
+        "n": 5,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.43448246478317465
+      },
+      "hf_metadata_only": {
+        "label": "HF-meta",
+        "k": 3,
+        "n": 5,
+        "recall": 0.6,
+        "ci_lo": 0.23072428127601302,
+        "ci_hi": 0.882379225767352
+      },
+      "card_only": {
+        "label": "Card-only",
+        "k": 1,
+        "n": 5,
+        "recall": 0.2,
+        "ci_lo": 0.036224108632430196,
+        "ci_hi": 0.6244653702374746
+      },
+      "package_plus_card": {
+        "label": "Pkg+Card",
+        "k": 1,
+        "n": 5,
+        "recall": 0.2,
+        "ci_lo": 0.036224108632430196,
+        "ci_hi": 0.6244653702374746
+      }
+    },
+    "dataset": {
+      "pip_audit": {
+        "label": "pip-audit",
+        "k": 0,
+        "n": 8,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3244075648838801
+      },
+      "syft": {
+        "label": "syft",
+        "k": 0,
+        "n": 8,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3244075648838801
+      },
+      "cdxgen": {
+        "label": "cdxgen",
+        "k": 0,
+        "n": 8,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3244075648838801
+      },
+      "trivy": {
+        "label": "trivy",
+        "k": 0,
+        "n": 8,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3244075648838801
+      },
+      "hf_metadata_only": {
+        "label": "HF-meta",
+        "k": 2,
+        "n": 8,
+        "recall": 0.25,
+        "ci_lo": 0.07147921275210911,
+        "ci_hi": 0.590724569689831
+      },
+      "card_only": {
+        "label": "Card-only",
+        "k": 2,
+        "n": 8,
+        "recall": 0.25,
+        "ci_lo": 0.07147921275210911,
+        "ci_hi": 0.590724569689831
+      },
+      "package_plus_card": {
+        "label": "Pkg+Card",
+        "k": 2,
+        "n": 8,
+        "recall": 0.25,
+        "ci_lo": 0.07147921275210911,
+        "ci_hi": 0.590724569689831
+      }
+    },
+    "service": {
+      "pip_audit": {
+        "label": "pip-audit",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      },
+      "syft": {
+        "label": "syft",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      },
+      "cdxgen": {
+        "label": "cdxgen",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      },
+      "trivy": {
+        "label": "trivy",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      },
+      "hf_metadata_only": {
+        "label": "HF-meta",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      },
+      "card_only": {
+        "label": "Card-only",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      },
+      "package_plus_card": {
+        "label": "Pkg+Card",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      }
+    },
+    "runtime": {
+      "pip_audit": {
+        "label": "pip-audit",
+        "k": 0,
+        "n": 12,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.24249400665524076
+      },
+      "syft": {
+        "label": "syft",
+        "k": 0,
+        "n": 12,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.24249400665524076
+      },
+      "cdxgen": {
+        "label": "cdxgen",
+        "k": 0,
+        "n": 12,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.24249400665524076
+      },
+      "trivy": {
+        "label": "trivy",
+        "k": 12,
+        "n": 12,
+        "recall": 1.0,
+        "ci_lo": 0.7575059933447593,
+        "ci_hi": 1.0
+      },
+      "hf_metadata_only": {
+        "label": "HF-meta",
+        "k": 0,
+        "n": 12,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.24249400665524076
+      },
+      "card_only": {
+        "label": "Card-only",
+        "k": 0,
+        "n": 12,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.24249400665524076
+      },
+      "package_plus_card": {
+        "label": "Pkg+Card",
+        "k": 0,
+        "n": 12,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.24249400665524076
+      }
+    },
+    "workflow": {
+      "pip_audit": {
+        "label": "pip-audit",
+        "k": 0,
+        "n": 22,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.1486548746086208
+      },
+      "syft": {
+        "label": "syft",
+        "k": 22,
+        "n": 22,
+        "recall": 1.0,
+        "ci_lo": 0.8513451253913793,
+        "ci_hi": 1.0
+      },
+      "cdxgen": {
+        "label": "cdxgen",
+        "k": 0,
+        "n": 22,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.1486548746086208
+      },
+      "trivy": {
+        "label": "trivy",
+        "k": 0,
+        "n": 22,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.1486548746086208
+      },
+      "hf_metadata_only": {
+        "label": "HF-meta",
+        "k": 0,
+        "n": 22,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.1486548746086208
+      },
+      "card_only": {
+        "label": "Card-only",
+        "k": 0,
+        "n": 22,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.1486548746086208
+      },
+      "package_plus_card": {
+        "label": "Pkg+Card",
+        "k": 0,
+        "n": 22,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.1486548746086208
+      }
+    },
+    "evaluation": {
+      "pip_audit": {
+        "label": "pip-audit",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      },
+      "syft": {
+        "label": "syft",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      },
+      "cdxgen": {
+        "label": "cdxgen",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      },
+      "trivy": {
+        "label": "trivy",
+        "k": 0,
+        "n": 6,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.3903342879021652
+      },
+      "hf_metadata_only": {
+        "label": "HF-meta",
+        "k": 0,
+        "n": 0,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "card_only": {
+        "label": "Card-only",
+        "k": 0,
+        "n": 0,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      },
+      "package_plus_card": {
+        "label": "Pkg+Card",
+        "k": 0,
+        "n": 0,
+        "recall": 0.0,
+        "ci_lo": 0.0,
+        "ci_hi": 0.0
+      }
+    }
+  }
+}

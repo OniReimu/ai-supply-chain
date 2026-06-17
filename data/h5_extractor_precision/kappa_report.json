@@ -1,0 +1,71 @@
+{
+  "n_keys": 150,
+  "n_subjects": 30,
+  "labels_3category": [
+    "TRUE",
+    "FALSE",
+    "AMBIGUOUS"
+  ],
+  "fleiss_3way_3cat": 0.7022,
+  "pairwise_cohen_3cat": {
+    "A_B": {
+      "kappa": 0.7363,
+      "agreement": 0.8467
+    },
+    "A_C": {
+      "kappa": 0.6545,
+      "agreement": 0.8067
+    },
+    "B_C": {
+      "kappa": 0.7222,
+      "agreement": 0.8467
+    }
+  },
+  "agreement_distribution": {
+    "unanimous": 116,
+    "two_of_three": 27,
+    "all_disagree": 7
+  },
+  "labels_binary_collapse_ambig_to_false": [
+    "TRUE",
+    "FALSE"
+  ],
+  "fleiss_3way_binary": 0.7403,
+  "pairwise_cohen_binary": {
+    "A_B": 0.8316,
+    "A_C": 0.6385,
+    "B_C": 0.767
+  },
+  "per_class_pairwise": {
+    "models": {
+      "n": 30,
+      "cohen_AB": 0.5922,
+      "cohen_AC": 0.5792,
+      "cohen_BC": 0.8144
+    },
+    "datasets": {
+      "n": 30,
+      "cohen_AB": 0.54,
+      "cohen_AC": 0.3793,
+      "cohen_BC": 0.434
+    },
+    "services": {
+      "n": 30,
+      "cohen_AB": 0.7104,
+      "cohen_AC": 0.589,
+      "cohen_BC": 0.6809
+    },
+    "runtime": {
+      "n": 30,
+      "cohen_AB": 1.0,
+      "cohen_AC": 0.8571,
+      "cohen_BC": 0.8571
+    },
+    "workflows": {
+      "n": 30,
+      "cohen_AB": 0.881,
+      "cohen_AC": 0.9351,
+      "cohen_BC": 0.8178
+    }
+  }
+}

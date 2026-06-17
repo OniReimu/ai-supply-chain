@@ -1,0 +1,29 @@
+{
+  "n_pairs": 848,
+  "n_diverge": 659,
+  "diverge_rate_pct": 77.7,
+  "mechanism": {
+    "over_declaration": 252,
+    "card_unresolvable": 201,
+    "under_declaration": 194,
+    "code_unresolvable": 11,
+    "config_driven_indirection": 1
+  },
+  "mechanism_pct": {
+    "over_declaration": 38.2,
+    "card_unresolvable": 30.5,
+    "under_declaration": 29.4,
+    "code_unresolvable": 1.7,
+    "config_driven_indirection": 0.2
+  },
+  "config_driven_share_pct": 0.15,
+  "divergence_floor_if_all_overdecl_were_dynamic_pct": 48.0,
+  "alias_depth_sweep_pct": {
+    "0": 77.7,
+    "1": 77.7,
+    "2": 77.7,
+    "3": 77.7
+  },
+  "case_insensitive_canonicalization_pct": 77.7,
+  "n_human_adjudicated": 15
+}

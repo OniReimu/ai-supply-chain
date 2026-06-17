@@ -1,0 +1,101 @@
+full_name,annot3_label,notes_annot3
+ymcui/Chinese-LLaMA-Alpaca,train,README says it opens Chinese LLaMA/Alpaca models plus pretraining and instruction-tuning scripts for further training.
+sihyun-yu/REPA,train,"Paper title says ""Training Diffusion Transformers"" and the root contains train.py and train_t2i.py."
+ymcui/Chinese-ELECTRA,train,README presents a Chinese ELECTRA pretraining model release and the repo includes configure/run pretraining and finetuning scripts.
+jingyaogong/minimind-v,train,"README says ""Train a 26M-parameter VLM from scratch"" and the repo has dataset/, trainer/, and model/ training structure."
+stepfun-ai/Step1X-Edit,train,The repo ships finetuning.py alongside model and dataset artifacts for the Step1X-Edit model release.
+allenai/open-instruct,train,"README says ""Training Open Instruction-Following Language Models"" and lists finetuning, DPO, and RL post-training code."
+Pointcept/PointTransformerV3,uncertain,The repo is mostly an official paper landing page with Model Zoo/Quick Start pointers but no clear training/app/toolkit rule fires.
+thuml/iTransformer,train,This is the official implementation for the forecasting paper and the README points to experiment scripts for reproducing results.
+microsoft/Magma,train,pyproject.toml and train.py sit in a multimodal foundation-model repo whose README centers on the model and training assets.
+Beckschen/TransUNet,train,The official repo includes train.py/trainer.py and is framed as the implementation of the segmentation model paper.
+swz30/Restormer,train,The repo includes train.sh and task-specific training directories for the image restoration model.
+eosphoros-ai/DB-GPT-Hub,train,"README says it contains models, datasets, and fine-tuning techniques to improve DB-GPT on Text-to-SQL."
+Zheng-Chong/CatVTON,infer,"README emphasizes simplified inference and Gradio demos, and the root has app.py plus inference.py."
+aiff22/DPED,train,The repo provides train_model.py for the photo enhancement model and describes learned model training in the README.
+Akegarasu/lora-scripts,train,Description and topics center on LoRA/DreamBooth training for diffusion models.
+wgsxm/PartCrafter,train,"The repo includes configs/, datasets/, and scripts/ for the PartCrafter generative model release."
+OpenPipe/ART,toolkit,README explicitly calls ART an open-source RL framework/harness and the package is published via pyproject/PyPI.
+SmartFlowAI/EmoLLM,infer,The repo is dominated by app.py/web demo entrypoints and pitches deploying the mental-health LLM experience.
+Zyphra/Zonos,toolkit,"README shows Python import usage from the zonos package and a Gradio interface, with pyproject packaging for the TTS model."
+showlab/Show-o,train,The Show-o repo is a multimodal model release with configs and model artifacts rather than a developer framework or app.
+NVlabs/MambaVision,train,This official model repo packages the backbone code and ships task/model training assets under object_detection and semantic_segmentation.
+buaacyw/MeshAnything,infer,The repo exposes app.py/main.py demos for running the mesh generation model.
+jingyaogong/minimind,train,"README says ""Train a 26M-parameter GPT from scratch"" and the repo includes dataset/, model/, scripts/, and trainer/."
+zai-org/GLM-4.5,infer,The repo centers on using GLM via examples and inference/ resources rather than training or framework APIs.
+Yuanshi9815/OminiControl,train,README links directly to training code under train/ and the repo ships datasets plus model/demo assets.
+karpathy/autoresearch,train,The repo revolves around train.py and autonomous agent experimentation on a small LLM training setup.
+DemonDamon/FinnewsHunter,infer,README pitches a multi-agent financial analysis platform that runs news ingestion and market analysis end to end.
+huggingface/speech-to-speech,toolkit,"README is organized around setup, usage, and command-line/server modes for building local voice-agent pipelines."
+volcengine/MineContext,infer,README frames MineContext as an Electron-based proactive AI partner application rather than a reusable framework.
+ezyang/codemcp,toolkit,README is an installable MCP tool for Claude Desktop and the repo is packaged via pyproject.toml.
+jundot/omlx,infer,"README centers on an LLM inference server managed from the menu bar, i.e. a runnable serving system."
+NanoNets/docext,toolkit,Description and README explicitly call docext an extraction and benchmarking toolkit and it is packaged with setup.py.
+msoedov/agentic_security,toolkit,README has pip install plus quickstart for an open-source vulnerability scanner/red-teaming kit.
+BAI-LAB/MemoryOS,toolkit,README presents MemoryOS as a platform/operating system for agents with MCP modules and playground components.
+zilliztech/deep-searcher,infer,The repo has main.py and pitches a deep-research application that reasons over private data.
+FireRedTeam/FireRed-OpenStoryline,infer,The root contains agent_fastapi.py and cli.py and the README frames it as an AI video editing agent.
+Alibaba-NLP/DeepResearch,infer,"Topics and README clearly describe a deep-research agent you run, not a framework you import."
+ZhuLinsen/daily_stock_analysis,infer,The repo has main.py/analyzer_service.py and is pitched as an LLM-powered stock analysis system.
+coleam00/ai-agents-masterclass,uncertain,"This is a masterclass/tutorial repository of example folders rather than a single framework, app, benchmark, or training release."
+johnson7788/MultiAgentPPT,infer,README describes a multi-agent system that generates PPT content end to end for users.
+letta-ai/letta,toolkit,README explicitly calls Letta a platform for building stateful agents and provides SDK/API installation.
+lenML/Speech-AI-Forge,infer,README says the project implements an API server and Gradio WebUI around TTS models.
+bytedance/trae-agent,toolkit,README explicitly calls Trae Agent a foundational agent framework and the repo is packaged via pyproject.toml.
+camel-ai/owl,toolkit,README calls OWL a multi-agent framework and the repo has installation docs plus package layout.
+Capsize-Games/airunner,infer,README frames AI Runner as an offline desktop app/headless server for local inference workflows.
+gptme/gptme,infer,"README pitches gptme as ""your agent in your terminal"" and the repo has app-oriented entrypoints."
+daveebbelaar/ai-cookbook,uncertain,The repo is a cookbook/tutorial collection of snippets and examples rather than one executable artifact class.
+JayLZhou/GraphRAG,infer,The README Quick Start says to run GraphRAG methods via python main.py with config files.
+facebookresearch/sam-3d-body,infer,README says the repository provides code for running inference with the SAM 3D Body model and includes demo.py.
+stitionai/devika,infer,"README frames Devika as an agentic software engineer you run, not a toolkit API."
+explosion/spacy-transformers,toolkit,README says this package lets spaCy use pretrained transformers and the repo is a packaged extension library.
+tencentmusic/cube-studio,toolkit,"README describes Cube Studio as a one-stop cloud-native AI platform spanning pipelines, training, and serving."
+google-research/football,uncertain,"It is an RL environment package for research, but the README does not cleanly make it a benchmark artifact, app, or toolkit under the rubric."
+superduper-io/superduper,toolkit,README explicitly says Superduper is a framework for building AI applications and agents and the repo is packaged.
+microsoft/PromptWizard,toolkit,README explicitly calls PromptWizard a prompt optimization framework and it is shipped as a Python package.
+Topdu/OpenOCR,toolkit,"README title says ""Toolkit for General-OCR Research and Applications"" and the repo is packaged with pyproject/setup."
+labmlai/annotated_deep_learning_paper_implementations,uncertain,"This is a tutorial/implementation collection with side-by-side notes rather than a single framework, benchmark, app, or training release."
+cisco-ai-defense/skill-scanner,toolkit,README advertises a PyPI security scanner for agent skills with installation and CLI-style usage.
+microsoft/markitdown,not-ai,README says it is a Python tool for converting documents to Markdown; AI mentions are only about downstream LLM use.
+google-research/text-to-text-transfer-transformer,toolkit,README explicitly refers to the t5 library and provides installation plus training/fine-tuning modules for others to use.
+kedro-org/kedro,toolkit,README calls Kedro a toolbox for production-ready data science and the project is packaged as a reusable library.
+huggingface/datatrove,toolkit,README says DataTrove is a library with processing blocks and framework support for large-scale text pipelines.
+JoshuaC215/agent-service-toolkit,toolkit,"The repo name and README both present it as an agent service toolkit, and it is packaged via pyproject.toml."
+koaning/scikit-lego,toolkit,README says scikit-lego provides extra blocks for scikit-learn pipelines and it is packaged for reuse.
+DLR-RM/BlenderProc,not-ai,"README describes a procedural Blender rendering pipeline with graphics/synthetic-data tooling rather than AI training, inference, or evaluation."
+yoshitomo-matsubara/torchdistill,toolkit,README explicitly calls torchdistill a modular framework for knowledge distillation and it is packaged with setup.py.
+undertheseanlp/underthesea,toolkit,README explicitly calls Underthesea an open-source Agentic AI Toolkit and provides pip install plus quickstart.
+VectifyAI/PageIndex,toolkit,README links to framework docs/API and the repo ships examples plus a pageindex package for developer use.
+NevaMind-AI/memU,toolkit,README presents memU as always-on memory for agents and the project is packaged as reusable software.
+langchain-ai/deepagents,toolkit,README explicitly calls deepagents an agent harness and the repo is structured as a reusable package.
+Wirasm/PRPs-agentic-eng,uncertain,"The repo is a prompt/workflow resource collection for AI engineering, not a model-training, inference, toolkit, or benchmark artifact."
+hiyouga/LlamaFactory,toolkit,README says LlamaFactory provides unified efficient fine-tuning of 100+ models and ships as a packaged framework.
+yichuan-w/LEANN,infer,README pitches LEANN as a private RAG application on your device rather than a benchmark or training repo.
+google/langextract,toolkit,README explicitly says LangExtract is a Python library for structured extraction and the repo is packaged.
+OpenMined/PySyft,toolkit,PySyft is a packaged framework for privacy-preserving data science on remote data rather than an app or benchmark.
+xlang-ai/OSWorld,eval,"The title is ""Benchmarking Multimodal Agents"" and the repo provides environment plus evaluation data/results."
+beir-cellar/beir,eval,README describes BEIR as a heterogeneous IR benchmark and the repo's primary artifact is the benchmark suite.
+openai/evals,toolkit,"README explicitly says Evals is a framework for evaluating LLMs, so the eval-framework tie-breaker makes it toolkit."
+google/fuzzbench,not-ai,"README says FuzzBench is fuzzer benchmarking as a service, which is positive non-AI evidence for a security benchmarking repo."
+juand-r/entity-recognition-datasets,uncertain,"The repo is a dataset collection/resource list, not a runnable framework, app, training release, or benchmark harness."
+robfiras/loco-mujoco,eval,The repo description and README explicitly call loco-mujoco an imitation-learning benchmark.
+vectara/hallucination-leaderboard,eval,The README is a public hallucination leaderboard comparing model performance on summarization hallucinations.
+mlcommons/inference,eval,README says MLPerf Inference is a benchmark suite measuring deployment performance across systems.
+CLUEbenchmark/CLUE,eval,"README calls CLUE a Chinese language understanding evaluation benchmark with datasets, baselines, and leaderboard."
+plurai-ai/intellagent,toolkit,README explicitly calls IntellAgent a multi-agent framework for diagnosing and optimizing conversational agents.
+EleutherAI/lm-evaluation-harness,toolkit,README explicitly calls it a language model evaluation harness and it is packaged via pyproject.toml.
+stepjam/RLBench,eval,README calls RLBench a robot learning benchmark and learning environment.
+GestaltCogTeam/BasicTS,toolkit,"README title says ""Benchmark and Toolkit""; with pyproject packaging, the toolkit rule fires before eval."
+hkust-nlp/ceval,eval,README says C-Eval is a comprehensive Chinese evaluation suite for foundation models.
+mlcommons/training,eval,"README says these are reference implementations of MLPerf training benchmarks, i.e. benchmark artifacts rather than ordinary training repos."
+petergpt/bullshit-benchmark,eval,README says BullshitBench measures model behavior and publishes public benchmark runs/leaderboards.
+RoboTwin-Platform/RoboTwin,eval,README title and links emphasize RoboTwin as a robotic manipulation benchmark with leaderboard/data generator.
+poetiq-ai/poetiq-arc-agi-solver,eval,README centers on reproducing a record-breaking ARC-AGI benchmark submission and public eval results.
+web-arena-x/webarena,eval,The repo title and README present WebArena as an agent benchmark/environment for autonomous web tasks.
+snap-stanford/ogb,eval,"README presents OGB as the Open Graph Benchmark with datasets, loaders, and evaluators for graph ML."
+openai/human-eval,eval,README calls HumanEval a hand-written evaluation set and evaluation harness for code models.
+MedMNIST/MedMNIST,eval,README presents MedMNIST as standardized biomedical image datasets that serve as a benchmark.
+Thinklab-SJTU/Bench2Drive,eval,README and site links present Bench2Drive as a datasets-and-benchmarks track artifact with leaderboard.
+evalplus/evalplus,toolkit,"README highlights EvalPlus leaderboards and one-command evaluation workflows, making it an evaluation framework/toolkit."
+openai/simple-evals,eval,README says the repo contains a lightweight library for evaluating language models and benchmark result scripts.

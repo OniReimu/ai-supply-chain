@@ -1,0 +1,27 @@
+{
+  "n_repos": 30,
+  "n_repos_with_sink_calls": 15,
+  "per_sink": {
+    "model": {
+      "literal": 53,
+      "dynamic": 564,
+      "noarg": 2
+    },
+    "dataset": {
+      "literal": 48,
+      "dynamic": 64,
+      "noarg": 10
+    }
+  },
+  "literal_pct": {
+    "model": 8.6,
+    "dataset": 39.3
+  },
+  "overall": {
+    "literal": 101,
+    "dynamic": 628,
+    "noarg": 12
+  },
+  "overall_literal_pct": 13.6,
+  "overall_dynamic_pct": 84.8
+}

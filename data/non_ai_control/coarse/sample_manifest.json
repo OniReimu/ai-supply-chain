@@ -1,0 +1,10 @@
+{
+  "date": "2026-04-22",
+  "pool_size": 800,
+  "post_filter": 363,
+  "already_crawled": 100,
+  "coarse_targets": 265,
+  "total_final": 365,
+  "filter_update": "Added 'paddle' to ai_terms + name_bad_tokens (PaddleDetection leak fix)",
+  "crawler_args": "--full-scan --skip-hf-enrichment --skip-existing --continue-on-error --repo-timeout-seconds 300"
+}

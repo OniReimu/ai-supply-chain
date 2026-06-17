@@ -1,0 +1,849 @@
+repo_full_name,repo_type,canonical_id,artifact_type,on_card_side,on_code_side,card_has_primary_evidence_only,code_has_primary_evidence,label,sub_label,confidence,reasons
+1517005260/graph-rag-agent,infer,deepseek-ai/DeepSeek-V3,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+AI-Hypercomputer/maxtext,train,HuggingFaceM4/ChartQA,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+AI-Hypercomputer/maxtext,train,allenai/c4,dataset,True,False,False,False,missing,card_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+AI-Hypercomputer/maxtext,train,deepseek-ai/DeepSeek-V2-Lite,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+AI-Hypercomputer/maxtext,train,deepseek-ai/DeepSeek-V3,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+AI-Hypercomputer/maxtext,train,lighteval/mmlu,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+AI-Hypercomputer/maxtext,train,meta-llama/Llama-2-7b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+AI-Hypercomputer/maxtext,train,mistralai/Mixtral-8x22B-Instruct-v0.1,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+AI-Hypercomputer/maxtext,train,mistralai/Mixtral-8x22B-v0.1,model,True,False,False,False,missing,card_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+AI-Hypercomputer/maxtext,train,mistralai/Mixtral-8x7B-Instruct-v0.1,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+AI-Hypercomputer/maxtext,train,mistralai/Mixtral-8x7B-v0.1,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+AI-Hypercomputer/maxtext,train,openai/gpt-oss-120b,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+AI-Hypercomputer/maxtext,train,openai/gpt-oss-20b,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Akegarasu/lora-scripts,train,lodestones/Chroma,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Akegarasu/lora-scripts,train,openai/clip-vit-large-patch14,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Alibaba-NLP/DeepResearch,infer,callanwu/WebWalkerQA,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+AnswerDotAI/RAGatouille,toolkit,bclavie/JaColBERT,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+AnswerDotAI/RAGatouille,toolkit,bclavie/mmarco-japanese-hard-negatives,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+AnswerDotAI/RAGatouille,toolkit,colbert-ir/colbertv2.0,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+AnswerDotAI/RAGatouille,toolkit,tohoku-nlp/bert-base-japanese-v3,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+AnswerDotAI/RAGatouille,toolkit,unicamp-dl/mmarco,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Capsize-Games/airunner,infer,stabilityai/stable-diffusion-xl-refiner-1.0,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+EverMind-AI/EverMemOS,infer,EverMind-AI/EverMemOS_Eval_Results,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+EverMind-AI/EverMemOS,infer,bowen-upenn/PersonaMem,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+EverMind-AI/EverMemOS,infer,xiaowu0162/longmemeval-cleaned,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+EvolvingLMMs-Lab/lmms-eval,eval,AudioLLMs/openhermes_instruction_test,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+GaiZhenbiao/ChuanhuChatGPT,infer,OpenMOSS-Team/moss-002-sft-data,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+GaiZhenbiao/ChuanhuChatGPT,infer,OpenMOSS-Team/moss-moon-003-base,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+GaiZhenbiao/ChuanhuChatGPT,infer,OpenMOSS-Team/moss-moon-003-sft,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+GaiZhenbiao/ChuanhuChatGPT,infer,OpenMOSS-Team/moss-moon-003-sft-plugin,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Gen-Verse/OpenClaw-RL,train,Common Voice 11.0,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+Gen-Verse/OpenClaw-RL,train,LibriSpeech (clean),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+Gen-Verse/OpenClaw-RL,train,LibriSpeech (other),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+Gen-Verse/OpenClaw-RL,train,liuhaotian/LLaVA-Instruct-150K,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Gen-Verse/OpenClaw-RL,train,llava-hf/llava-1.5-7b-hf,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+Gen-Verse/OpenClaw-RL,train,openai/clip-vit-large-patch14-336,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+Gen-Verse/OpenClaw-RL,train,openai/whisper-base,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+Gen-Verse/OpenClaw-RL,train,xlangai/ubuntu_osworld_file_cache,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+LearningCircuit/local-deep-research,infer,xbench/DeepSearch,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,AI-team-UoA/greek_legal_code,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,BSC-LT/salamandra-2b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,BSC-LT/salamandra-2b-instruct,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,BSC-LT/salamandra-7b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,BSC-LT/salamandra-7b-instruct,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,EleutherAI/pile,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,EleutherAI/pythia-1.4b,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,EleutherAI/pythia-12b,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,EleutherAI/pythia-14m,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,EleutherAI/pythia-160m,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,EleutherAI/pythia-1b,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,EleutherAI/pythia-2.8b,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,EleutherAI/pythia-31m,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,EleutherAI/pythia-410m,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Lightning-AI/litgpt,train,EleutherAI/pythia-6.9b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,EleutherAI/pythia-70m,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,EleutherAI/the_pile_deduplicated,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,HiTZ/euscrawl,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,HiTZ/latxa-corpus-v1.1,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,HuggingFaceFW/fineweb-edu,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,HuggingFaceTB/SmolLM2-1.7B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,HuggingFaceTB/SmolLM2-135M,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,HuggingFaceTB/SmolLM2-360M,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,PORTULAN/parlamento-pt,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,PleIAs/French-PD-Books,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,PleIAs/French-PD-Newspapers,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,Qwen/QwQ-32B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/QwQ-32B-Preview,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-0.5B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-1.5B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-14B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-14B-Instruct-1M,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-32B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-3B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-72B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-7B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-7B-Instruct-1M,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-Coder-0.5B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-Coder-1.5B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-Coder-14B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-Coder-32B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-Coder-3B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-Coder-7B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-Math-1.5B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-Math-72B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen2.5-Math-7B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-0.6B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-1.7B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-14B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-235B-A22B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-235B-A22B-Thinking-2507,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-30B-A3B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-30B-A3B-Base,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-30B-A3B-Thinking-2507,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-32B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-4B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-4B-Thinking-2507,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Qwen/Qwen3-8B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,Trelis/Llama-2-7b-chat-hf-function-calling-v2,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,UFRGS/brwac,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,allenai/OLMo-1B-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,allenai/OLMo-2-1124-13B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,allenai/OLMo-2-1124-7B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,allenai/OLMo-7B-Instruct-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,allenai/OLMo-7B-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,allenai/peS2o,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,bigcode/starcoderdata,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,bjoernp/tagesschau-2018-2023,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-13b-Instruct-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-13b-Python-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-13b-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-34b-Instruct-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-34b-Python-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-34b-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-70b-Instruct-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-70b-Python-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-70b-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-7b-Instruct-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-7b-Python-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,codellama/CodeLlama-7b-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,community-datasets/hrwac,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,danish-foundation-models/danish-gigaword,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,deepseek-ai/DeepSeek-R1-Distill-Llama-70B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,deepseek-ai/DeepSeek-R1-Distill-Llama-8B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,garage-bAInd/Camel-Platypus2-13B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,garage-bAInd/Camel-Platypus2-70B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,garage-bAInd/Platypus-30B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,garage-bAInd/Platypus2-13B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,garage-bAInd/Platypus2-70B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,garage-bAInd/Platypus2-70B-instruct,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,garage-bAInd/Platypus2-7B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,garage-bAInd/Stable-Platypus2-13B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,google/codegemma-7b-it,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,google/gemma-2-27b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,google/gemma-2-2b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,google/gemma-2-9b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,google/gemma-2b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,google/gemma-3-12b-it,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,google/gemma-3-1b-it,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,google/gemma-3-27b-it,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,google/gemma-3-4b-it,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,google/gemma-7b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,hoskinson-center/proof-pile,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,joelniklaus/eurlex_resources,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,joelniklaus/legal-mc4,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,meta-llama/Llama-2-13b-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,meta-llama/Llama-2-70b-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,meta-llama/Llama-2-7b-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,meta-llama/Llama-3.1-405B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,meta-llama/Llama-3.1-70B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,meta-llama/Llama-3.1-8B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,meta-llama/Llama-3.2-1B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,meta-llama/Llama-3.2-3B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,meta-llama/Llama-3.3-70B-Instruct,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,meta-llama/Meta-Llama-3-70B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,meta-llama/Meta-Llama-3-8B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,microsoft/Phi-3-mini-128k-instruct,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,microsoft/Phi-3-mini-4k-instruct,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,microsoft/Phi-3.5-mini-instruct,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,microsoft/Phi-4-mini-instruct,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,microsoft/Phi-4-mini-reasoning,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,microsoft/Phi-4-reasoning,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,microsoft/Phi-4-reasoning-plus,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,microsoft/phi-1_5,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,microsoft/phi-2,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,microsoft/phi-4,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,mistralai/Mathstral-7B-v0.1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,mistralai/Mistral-7B-Instruct-v0.1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,mistralai/Mistral-7B-Instruct-v0.2,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,mistralai/Mistral-7B-Instruct-v0.3,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,mistralai/Mistral-7B-v0.1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,mistralai/Mistral-7B-v0.3,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,mistralai/Mistral-Large-Instruct-2407,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,mistralai/Mistral-Large-Instruct-2411,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,mistralai/Mixtral-8x22B-Instruct-v0.1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,mistralai/Mixtral-8x7B-v0.1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,openlm-research/open_llama_13b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,openlm-research/open_llama_3b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,openlm-research/open_llama_7b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,oscar-corpus/colossal-oscar-1.0,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,pile-of-law/pile-of-law,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,projecte-aina/CATalog,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,stabilityai/StableBeluga2,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,stabilityai/stable-code-3b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,stabilityai/stablecode-completion-alpha-3b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,stabilityai/stablecode-completion-alpha-3b-4k,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,stabilityai/stablecode-instruct-alpha-3b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,stabilityai/stablelm-3b-4e1t,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,stabilityai/stablelm-base-alpha-3b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,stabilityai/stablelm-base-alpha-7b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,stabilityai/stablelm-tuned-alpha-3b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,stabilityai/stablelm-tuned-alpha-7b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,stabilityai/stablelm-zephyr-3b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,tiiuae/Falcon3-10B-Base,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,tiiuae/Falcon3-1B-Base,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,tiiuae/Falcon3-3B-Base,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,tiiuae/Falcon3-7B-Base,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,tiiuae/falcon-180B,model,False,True,False,True,missing,code_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+Lightning-AI/litgpt,train,tiiuae/falcon-40b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,tiiuae/falcon-7b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,togethercomputer/LLaMA-2-7B-32K,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+Lightning-AI/litgpt,train,togethercomputer/RedPajama-Data-1T,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Lightning-AI/litgpt,train,unsloth/mistral-7b-v0.2,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+MODSetter/SurfSense,infer,FuseAI/FuseO1-DeepSeekR1-QwQ-SkyT1-32B-Preview,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+MODSetter/SurfSense,infer,Qwen/Qwen1.5-110B-Chat,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+MODSetter/SurfSense,infer,Qwen/Qwen2.5-32B,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+MODSetter/SurfSense,infer,meta-llama/LlamaGuard-7b,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+MODSetter/SurfSense,infer,nvidia/Llama-3_1-Nemotron-Ultra-253B-v1,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+MeetKai/functionary,infer,anon8231489123/ShareGPT_Vicuna_unfiltered,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+MeetKai/functionary,infer,meetkai/functionary-small-v2.5-GGUF,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+MeetKai/functionary,infer,meta-llama/Llama-3.1-8B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+MeetKai/functionary,infer,meta-llama/Llama-3.1-8B-Instruct,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+MeetKai/functionary,infer,musabgultekin/functionary-7b-v1,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+MeetKai/functionary,infer,tatsu-lab/alpaca,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+MemTensor/MemOS,toolkit,bowen-upenn/PersonaMem,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+MemTensor/MemOS,toolkit,xiaowu0162/longmemeval-cleaned,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVIDIA-NeMo/Guardrails,toolkit,nvidia/NemoGuard-JailbreakDetect,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVIDIA-NeMo/Guardrails,toolkit,yzha/AlignScore,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVIDIA/Megatron-LM,train,AI4Math/MathVista,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+NVIDIA/Megatron-LM,train,Common Voice 11.0,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+NVIDIA/Megatron-LM,train,HuggingFaceM4/M3IT,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+NVIDIA/Megatron-LM,train,LibriSpeech (clean),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+NVIDIA/Megatron-LM,train,LibriSpeech (other),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+NVIDIA/Megatron-LM,train,MMMU/MMMU,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+NVIDIA/Megatron-LM,train,liuhaotian/LLaVA-Instruct-150K,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVIDIA/Megatron-LM,train,liuhaotian/LLaVA-Pretrain,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+NVIDIA/Megatron-LM,train,llava-hf/llava-1.5-7b-hf,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+NVIDIA/Megatron-LM,train,openai/clip-vit-large-patch14-336,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+NVIDIA/Megatron-LM,train,openai/whisper-base,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,ILSVRC/imagenet-1k,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVlabs/MambaVision,train,ILSVRC/imagenet-21k,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+NVlabs/MambaVision,train,nvidia/MambaVision-B-1K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,nvidia/MambaVision-B-21K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,nvidia/MambaVision-L-1K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,nvidia/MambaVision-L-21K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,nvidia/MambaVision-L2-1K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,nvidia/MambaVision-L2-512-21K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,nvidia/MambaVision-L3-256-21K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,nvidia/MambaVision-L3-512-21K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,nvidia/MambaVision-S-1K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,nvidia/MambaVision-T-1K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NVlabs/MambaVision,train,nvidia/MambaVision-T2-1K,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+NVlabs/Sana,train,Efficient-Large-Model/LongSANA_2B_480p_ode,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVlabs/Sana,train,Efficient-Large-Model/LongSANA_2B_480p_self_forcing,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVlabs/Sana,train,Efficient-Large-Model/NVILA-Lite-2B-Verifier,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVlabs/Sana,train,Efficient-Large-Model/SANA-Video_2B_480p_LongLive,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVlabs/Sana,train,Efficient-Large-Model/SANA-Video_2B_480p_LongLive_diffusers,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVlabs/Sana,train,Efficient-Large-Model/SANA-Video_2B_720p_diffusers,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVlabs/Sana,train,Efficient-Large-Model/SANA1.5_1.6B_1024px,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVlabs/Sana,train,Efficient-Large-Model/SANA1.5_1.6B_1024px_diffusers,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVlabs/Sana,train,Efficient-Large-Model/SANA1.5_4.8B_1024px,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NVlabs/Sana,train,Efficient-Large-Model/SANA1.5_4.8B_1024px_diffusers,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NanoNets/docext,infer,DataStudio/OCR_handwritting_HAT2023,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NanoNets/docext,infer,HuggingFaceM4/ChartQA,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NanoNets/docext,infer,Rasi1610/DeathSe43_44_checkbox,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NanoNets/docext,infer,ademax/ocr_scan_vi_01,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NanoNets/docext,infer,nanonets/Nanonets-Cls-Full,dataset,False,True,False,True,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
+NanoNets/docext,infer,nanonets/key_information_extraction,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NovaSky-AI/SkyThought,train,Idavidrein/gpqa,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NovaSky-AI/SkyThought,train,NovaSky-AI/labeled_numina_difficulty,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+NovaSky-AI/SkyThought,train,codeparrot/apps,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NovaSky-AI/SkyThought,train,google/IFEval,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+NovaSky-AI/SkyThought,train,livecodebench/code_generation_lite,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+OpenAdaptAI/OpenAdapt,toolkit,spacy/en_core_web_trf,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+OpenManus/OpenManus-RL,train,facebook/bart-base,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+OpenManus/OpenManus-RL,train,facebook/bart-large,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+OpenManus/OpenManus-RL,train,google/bert_uncased_L-4_H-128_A-2,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Orchestra-Research/AI-Research-SKILLs,toolkit,BlinkDL/rwkv-7-world,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,EleutherAI/gpt-neox-20b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,EleutherAI/pile,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,HuggingFaceFW/fineweb-edu,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,HuggingFaceH4/ultrafeedback_binarized,dataset,True,False,False,False,missing,card_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+Orchestra-Research/AI-Research-SKILLs,toolkit,Qwen/Qwen2.5-0.5B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,Qwen/Qwen2.5-0.5B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,Skylion007/openwebtext,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,bigcode/starcoderdata,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,bigcode/the-stack,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,cerebras/SlimPajama-627B,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+Orchestra-Research/AI-Research-SKILLs,toolkit,meta-llama/Prompt-Guard-86M,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,mlfoundations/dclm-baseline-1.0,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+Orchestra-Research/AI-Research-SKILLs,toolkit,openai/gsm8k,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Orchestra-Research/AI-Research-SKILLs,toolkit,oscar-corpus/OSCAR-2301,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,state-spaces/mamba-2.8b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,trl-lib/Capybara,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,trl-lib/tldr,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Orchestra-Research/AI-Research-SKILLs,toolkit,trl-lib/ultrafeedback_binarized,dataset,True,False,False,False,missing,card_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+PacktPublishing/LLM-Engineers-Handbook,infer,mlabonne/FineTome-Alpaca-100k,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+PeterH0323/Streamer-Sales,infer,baicai1145/GPT-SoVITS-STAR,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+PeterH0323/Streamer-Sales,infer,lj1995/GPT-SoVITS,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+QuivrHQ/quivr,infer,meta-llama/Llama-3.1-405B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+QuivrHQ/quivr,infer,meta-llama/Llama-3.1-405B-Instruct,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+RLinf/RLinf,train,Qwen/Qwen2.5-1.5B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+RLinf/RLinf,train,Qwen/Qwen2.5-1.5B-Instruct,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+RLinf/RLinf,train,Qwen/Qwen2.5-3B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+RLinf/RLinf,train,Qwen/Qwen2.5-3B-Instruct,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+RLinf/RLinf,train,Qwen/Qwen2.5-7B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+RLinf/RLinf,train,Qwen/Qwen2.5-7B-Instruct,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+RLinf/RLinf,train,Qwen/Qwen2.5-Coder-1.5B,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+RLinf/RLinf,train,Qwen/Qwen3-4B,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+RLinf/RLinf,train,Qwen/Qwen3-4B-Base,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+RLinf/RLinf,train,RLinf/RLinf-OpenVLAOFT-Behavior,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+RLinf/RLinf,train,RLinf/RLinf-OpenVLAOFT-CALVIN-SFT,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+RLinf/RLinf,train,RLinf/RLinf-Pi0-Behavior,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+RLinf/RLinf,train,RLinf/RLinf-Pi0-CALVIN-ABC-D-SFT,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+RLinf/RLinf,train,RLinf/RLinf-Pi05-CALVIN-ABC-D-SFT,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+RVC-Boss/GPT-SoVITS,infer,DTU54DL/common-accent,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+RVC-Boss/GPT-SoVITS,infer,amaai-lab/MusicBench,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+RVC-Boss/GPT-SoVITS,infer,hfl/chinese-roberta-wwm-ext-large,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+River-Zhang/ICEdit,train,Lightricks/LTX-Video,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+River-Zhang/ICEdit,train,google/ddpm-cifar10-32,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+River-Zhang/ICEdit,train,madebyollin/sdxl-vae-fp16-fix,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+River-Zhang/ICEdit,train,openai/consistency-decoder,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+River-Zhang/ICEdit,train,stabilityai/stable-cascade,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+River-Zhang/ICEdit,train,stable-diffusion-v1-5/stable-diffusion-v1-5,model,False,True,False,True,missing,code_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+SWE-bench/SWE-bench,eval,EleutherAI/pile,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SWE-bench/SWE-bench,eval,SWE-bench/SWE-bench,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SWE-bench/SWE-bench,eval,SWE-bench/SWE-bench_Lite,dataset,True,False,False,False,missing,card_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+SWE-bench/SWE-bench,eval,SWE-bench/SWE-bench_Multilingual,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SWE-bench/SWE-bench,eval,SWE-bench/SWE-bench_Multimodal,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SWE-bench/SWE-bench,eval,SWE-bench/SWE-bench_Verified,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SWE-bench/SWE-bench,eval,princeton-nlp/SWE-Llama-13b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SWE-bench/SWE-bench,eval,princeton-nlp/SWE-bench_bm25_13K,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SWE-bench/SWE-bench,eval,princeton-nlp/SWE-bench_bm25_27K,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SWE-bench/SWE-bench,eval,princeton-nlp/SWE-bench_bm25_40K,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SWE-bench/SWE-bench,eval,togethercomputer/LLaMA-2-7B-32K,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+SWE-bench/SWE-bench,eval,togethercomputer/Long-Data-Collections,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+SWE-bench/SWE-bench,eval,togethercomputer/RedPajama-Data-1T,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SWE-bench/SWE-bench,eval,togethercomputer/RedPajama-Data-Instruct,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+SkyworkAI/Skywork,train,ceval/ceval-exam,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+SkyworkAI/Skywork,train,lmlmcat/cmmlu,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+StanfordVL/BEHAVIOR-1K,eval,behavior-1k/2025-challenge-demos,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+Topdu/OpenOCR,toolkit,topdu/CMER-Bench1.5,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Topdu/OpenOCR,toolkit,topdu/MDiff4STR,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Topdu/OpenOCR,toolkit,topdu/MER-17M,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Xiaojiu-z/EasyControl,train,google/t5-v1_1-xxl,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Xiaojiu-z/EasyControl,train,legacy-datasets/c4,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+Xiaojiu-z/EasyControl,train,openai/clip-vit-large-patch14,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Yuanshi9815/OminiControl,train,Yuanshi/Subjects200K,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+Yuanshi9815/OminiControl,train,jackyhate/text-to-image-2M,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+ai-christianson/RA.Aid,infer,princeton-nlp/SWE-bench_Lite,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+aigc-apps/EasyAnimate,train,NousResearch/Meta-Llama-3-8B-Instruct,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+aigc-apps/EasyAnimate,train,madebyollin/sdxl-vae-fp16-fix,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+allenai/olmocr,toolkit,Qwen/Qwen2.5-VL-7B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+allenai/olmocr,toolkit,allenai/olmOCR-2-7B-1025-FP8,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+allenai/olmocr,toolkit,allenai/olmOCR-7B-0825-FP8,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+allenai/olmocr,toolkit,allenai/olmOCR-mix-0225,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+allenai/olmocr,toolkit,allenai/olmOCR-mix-1025,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+allenai/olmocr,toolkit,allenai/olmOCR-synthmix-1025,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+axolotl-ai-cloud/axolotl,toolkit,tiiuae/falcon-7b,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+axolotl-ai-cloud/axolotl,toolkit,tiiuae/falcon-refinedweb,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+axolotl-ai-cloud/axolotl,toolkit,transformers/v4.2.2,model,False,True,False,True,missing,config_driven,0.75,code_evidence_only_from_config_files
+decodingai-magazine/llm-twin-course,infer,mlabonne/FineTome-Alpaca-100k,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+embeddings-benchmark/mteb,eval,Idavidrein/gpqa,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+embeddings-benchmark/mteb,eval,MTEB AmazonCounterfactualClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB AmazonPolarityClassification (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB AmazonReviewsClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB ArguAna,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB ArxivClusteringP2P (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB ArxivClusteringS2S (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB AskUbuntuDupQuestions (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB BIOSSES (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB Banking77Classification (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB BiorxivClusteringP2P (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB BiorxivClusteringS2S (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackAndroidRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackEnglishRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackGamingRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackGisRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackMathematicaRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackPhysicsRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackProgrammersRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackStatsRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackTexRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackUnixRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackWebmastersRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB CQADupstackWordpressRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB ClimateFEVER,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB DBPedia,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB EmotionClassification (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB FEVER,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB FiQA2018,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB HotpotQA,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB ImdbClassification (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB MSMARCO,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB MTOPDomainClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB MTOPIntentClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB MassiveIntentClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB MassiveScenarioClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB MedrxivClusteringP2P (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB MedrxivClusteringS2S (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB MindSmallReranking (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB NFCorpus,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB NQ,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB QuoraRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB RedditClustering (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB RedditClusteringP2P (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB SCIDOCS,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB SICK-R (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB STS12 (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB STS13 (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB STS14 (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB STS15 (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB STS16 (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB STS17 (en-en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB STS22 (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB STSBenchmark (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB SciDocsRR (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB SciFact,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB SprintDuplicateQuestions (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB StackExchangeClustering (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB StackExchangeClusteringP2P (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB StackOverflowDupQuestions (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB SummEval (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB TRECCOVID,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB Touche2020,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB ToxicConversationsClassification (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB TweetSentimentExtractionClassification (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB TwentyNewsgroupsClustering (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB TwitterSemEval2015 (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,MTEB TwitterURLCorpus (default),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+embeddings-benchmark/mteb,eval,Snowflake/snowflake-arctic-embed-m-v1.5,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+embeddings-benchmark/mteb,eval,mteb/CQADupstackAndroidRetrieval,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+embeddings-benchmark/mteb,eval,mteb/IndicCrosslingualSTS,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+embeddings-benchmark/mteb,eval,mteb/SwednClusteringP2P,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+embeddings-benchmark/mteb,eval,mteb/poem_sentiment,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+eosphoros-ai/DB-GPT-Hub,train,Wangzaistone123/CodeLlama-13b-sql-lora,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+erikbern/ann-benchmarks,eval,KShivendu/dbpedia-entities-openai-1M,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+evalplus/evalplus,eval,evalplus/evalperf,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+explosion/spacy-llm,toolkit,databricks/dolly-v2-12b,model,False,True,False,True,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
+explosion/spacy-llm,toolkit,databricks/dolly-v2-3b,model,False,True,False,True,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
+facebookresearch/sam-audio,infer,facebook/sam-audio-bench,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+facebookresearch/sam-audio,infer,facebook/sam-audio-musdb18hq-test,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+gptme/gptme,infer,nebius/SWE-agent-trajectories,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+gptme/gptme,infer,nebius/SWE-bench-extra,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,Davids048/LTX2-Base-Diffusers,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,FastVideo/CausalWan2.2-I2V-A14B-Preview-Diffusers,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,FastVideo/HY-WorldPlay-Bidirectional-Diffusers,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,FastVideo/LTX2-Distilled-Diffusers,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,FastVideo/LingBot-World-Base-Cam-Diffusers,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,FastVideo/LongCat-Video-I2V-Diffusers,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,FastVideo/LongCat-Video-T2V-Diffusers,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,FastVideo/LongCat-Video-VC-Diffusers,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,IRMChen/Wan2.1-Fun-1.3B-Control-Diffusers,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,Wan-AI/Wan2.1-T2V-1.3B-Diffusers,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,Wan-AI/Wan2.2-I2V-A14B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+hao-ai-lab/FastVideo,train,Wan-AI/Wan2.2-T2V-A14B-Diffusers,model,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+hao-ai-lab/FastVideo,train,YiYiXu/testing-images,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,huggingface/documentation-images,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+hao-ai-lab/FastVideo,train,hunyuanvideo-community/HunyuanVideo-1.5-Diffusers-480p_t2v,model,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+hao-ai-lab/FastVideo,train,loayrashid/TurboWan2.1-T2V-1.3B-Diffusers,model,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+hao-ai-lab/FastVideo,train,loayrashid/TurboWan2.1-T2V-14B-Diffusers,model,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+hao-ai-lab/FastVideo,train,rand0nmr/SFWan2.2-T2V-A14B-Diffusers,model,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+hao-ai-lab/FastVideo,train,weizhou03/HunyuanVideo-1.5-Diffusers-1080p-2SR,model,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+harbor-framework/terminal-bench,eval,HuggingFaceTB/SmolLM2-135M,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+harbor-framework/terminal-bench,eval,HuggingFaceTB/SmolLM2-360M,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+harbor-framework/terminal-bench,eval,Yelp/yelp_review_full,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+harbor-framework/terminal-bench,eval,allenai/c4,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+harbor-framework/terminal-bench,eval,jeffreywpli/fasttext-placeholder,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+hkust-nlp/ceval,eval,OpenMOSS-Team/moss-002-sft-data,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+hkust-nlp/ceval,eval,OpenMOSS-Team/moss-moon-003-sft,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+hkust-nlp/ceval,eval,zai-org/chatglm-6b,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+huggingface/accelerate,toolkit,HuggingFaceTB/SmolLM-360M,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/accelerate,toolkit,HuggingFaceTB/smollm-corpus,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/accelerate,toolkit,Salesforce/wikitext,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/accelerate,toolkit,bigscience/P3,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/accelerate,toolkit,bigscience/T0pp,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/accelerate,toolkit,huggingface/documentation-images,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/accelerate,toolkit,marcsun13/gpt2-xl-linear-sharded,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/accelerate,toolkit,meta-llama/Llama-2-7b-chat-hf,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/accelerate,toolkit,nateraw/parti-prompts,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/accelerate,toolkit,pixparse/cc3m-wds,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/accelerate,toolkit,stable-diffusion-v1-5/stable-diffusion-v1-5,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/accelerate,toolkit,svjack/pokemon-blip-captions-en-zh,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/evaluate,toolkit,LibriSpeech (clean),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/evaluate,toolkit,LibriSpeech (other),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/evaluate,toolkit,Narsil/asr_dummy,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/evaluate,toolkit,areias/conll2003-generative,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/evaluate,toolkit,facebook/wav2vec2-base-960h,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/evaluate,toolkit,mozilla-foundation/common_voice_11_0,dataset,False,True,False,True,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
+huggingface/evaluate,toolkit,nyu-mll/glue,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/evaluate,toolkit,openai/whisper-tiny.en,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+huggingface/evaluate,toolkit,openslr/librispeech_asr,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/evaluate,toolkit,rajpurkar/squad,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/evaluate,toolkit,rajpurkar/squad_v2,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/evaluate,toolkit,speech_samples/sample1.flac,model,False,True,False,False,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
+huggingface/evaluate,toolkit,speech_samples/sample2.flac,model,False,True,False,False,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
+huggingface/finetrainers,train,Lightricks/LTX-Video,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/finetrainers,train,Skywork/SkyReels-V1-Hunyuan-T2V,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/finetrainers,train,Wan-AI/Wan2.1-FLF2V-14B-720P-diffusers,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/finetrainers,train,Wild-Heart/Disney-VideoGeneration-Dataset,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/finetrainers,train,genmo/mochi-1-preview,model,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+huggingface/finetrainers,train,meta-llama/Llama-3.1-8B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/finetrainers,train,tencent/HunyuanVideo,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/finetrainers,train,zai-org/CogVideoX-2b,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/finetrainers,train,zai-org/CogVideoX-5b,model,True,True,False,False,alias,alias_chain_bridge,0.85,both_sides_in_alias_chain
+huggingface/finetrainers,train,zai-org/CogVideoX-5b-I2V,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/finetrainers,train,zai-org/CogVideoX1.5-5B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/finetrainers,train,zai-org/CogView4-6B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/finetrainers,train,zai-org/cogvlm2-llama3-caption,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/finetrainers,train,zai-org/glm-4-9b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/nanoVLM,train,HuggingFaceM4/the_cauldron,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/nanoVLM,train,lusxvr/nanoVLM-222M,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+huggingface/nanoVLM,train,lusxvr/nanoVLM-450M,model,False,True,False,True,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
+huggingface/transformers,toolkit,BAAI/AltCLIP,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,CohereLabs/aya-vision-32b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,CohereLabs/aya-vision-8b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,HuggingFaceFW/fineweb,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,HuggingFaceTB/cosmopedia,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,MIT/ast-finetuned-audioset-10-10-0.4593,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,Yelp/yelp_review_full,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,albert/albert-base-v2,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,allenai/dolma,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,apple/aimv2-large-patch14-224-lit,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,apple/aimv2-large-patch14-native,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,arcee-ai/AFM-4.5B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,arcee-ai/AFM-4.5B-Base,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,arcee-ai/Trinity-Mini,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,arcee-ai/Trinity-Mini-Base,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,bookcorpus/bookcorpus,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,hf-internal-testing/hf_hub_cache,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+huggingface/transformers,toolkit,huggingface/documentation-images,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,legacy-datasets/wikipedia,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,nvidia/AudioSkills,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/transformers,toolkit,ylacombe/benchmark-comparison,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,ANLI (r1),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,ANLI (r2),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,ANLI (r3),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,Anthropic/hh-rlhf,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/trl,toolkit,FreedomIntelligence/medical-o1-reasoning-SFT,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,HuggingFaceH4/rlaif-v_formatted,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,HuggingFaceTB/Countdown-Task-GOLD,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,HuggingFaceTB/OpenR1-Math-220k-default-verified,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,HuggingFaceTB/SmolLM3-3B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,HuggingFaceTB/SmolLM3-3B-Base,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,HumanEval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,Qwen/Qwen2-0.5B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,Qwen/Qwen2-0.5B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,Qwen/Qwen2-1.5B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,Qwen/Qwen2.5-32B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,Qwen/Qwen2.5-32B-Instruct,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+huggingface/trl,toolkit,Qwen/Qwen3-0.6B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,Qwen/Qwen3-0.6B-Base,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,Qwen/Qwen3-4B,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+huggingface/trl,toolkit,Qwen/Qwen3-4B-Base,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,Qwen/Qwen3-8B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,Qwen/Qwen3-8B-Base,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,StoryCloze (2016),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,SuperGLUE (cb),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,SuperGLUE (copa),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,SuperGLUE (rte),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,Vezora/Code-Preference-Pairs,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,Winogrande XL (xl),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (et),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (ht),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (id),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (it),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (qu),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (sw),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (ta),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (th),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (tr),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (vi),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XCOPA (zh),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (ar),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (bg),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (de),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (el),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (es),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (fr),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (hi),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (ru),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (sw),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (th),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (tr),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (ur),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (vi),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XNLI (zh),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XStoryCloze (ar),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XStoryCloze (es),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XStoryCloze (eu),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XStoryCloze (hi),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XStoryCloze (id),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XStoryCloze (my),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XStoryCloze (ru),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XStoryCloze (sw),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XStoryCloze (te),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XStoryCloze (zh),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XWinograd (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XWinograd (fr),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XWinograd (jp),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XWinograd (pt),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XWinograd (ru),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,XWinograd (zh),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+huggingface/trl,toolkit,bigscience/bloomz-560m,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+huggingface/trl,toolkit,bigscience/xP3,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,llava-hf/llava-v1.6-mistral-7b-hf,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+huggingface/trl,toolkit,lmarena-ai/arena-human-preference-55k,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,lmms-lab/multimodal-open-r1-8k-verified,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+huggingface/trl,toolkit,openai/summarize_from_feedback,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/trl,toolkit,openbmb/RLAIF-V-Dataset,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+huggingface/trl,toolkit,openbmb/UltraFeedback,dataset,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+huggingface/trl,toolkit,peiyi9979/Math-Shepherd,dataset,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+huggingface/trl,toolkit,theblackcat102/llava-instruct-mix,dataset,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+huggingface/trl,toolkit,trl-internal-testing/tiny-Qwen3ForCausalLM,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+huggingface/trl,toolkit,trl-lib/tldr,dataset,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+huggingface/trl,toolkit,zwhe99/DeepMath-103K,dataset,False,True,False,False,missing,code_only,0.85,code_uses_undeclared_artifact
+infiniflow/ragflow,infer,InfiniFlow/Ecommerce-Customer-Service-Workflow,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+infiniflow/ragflow,infer,InfiniFlow/deepdoc,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+infiniflow/ragflow,infer,InfiniFlow/text_concat_xgb_v1.0,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+jina-ai/serve,toolkit,CompVis/stable-diffusion-v1-4,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+jingyaogong/minimind-v,train,openai/clip-vit-base-patch16,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+kaixxx/noScribe,infer,dropbox-dash/faster-whisper-large-v3-turbo,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+kaixxx/noScribe,infer,mukowaty/faster-whisper-int8,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+khoj-ai/khoj,infer,HuggingFaceH4/MATH-500,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+khoj-ai/khoj,infer,Idavidrein/gpqa,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+khoj-ai/khoj,infer,google/frames-benchmark,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+khoj-ai/khoj,infer,parasail-ai/frames-benchmark-wikipedia,dataset,True,True,False,False,exact,direct,1.0,identical_observed_ids
+kyegomez/swarms,toolkit,lumolabs-ai/Lumo-70B-Instruct,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+kyegomez/swarms,toolkit,lumolabs-ai/Lumo-Iris-DS-Instruct,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+kyegomez/swarms,toolkit,meta-llama/Llama-3.3-70B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+microsoft/PIKE-RAG,toolkit,akariasai/PopQA,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+microsoft/PIKE-RAG,toolkit,google-research-datasets/natural_questions,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+microsoft/PIKE-RAG,toolkit,mandarjoshi/trivia_qa,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+microsoft/PIKE-RAG,toolkit,stanfordnlp/web_questions,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+microsoft/fara,infer,Qwen/Qwen2.5-VL-7B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+microsoft/fara,infer,osunlp/Online-Mind2Web,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+microsoft/fara,infer,osunlp/WebJudge-7B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+mlcommons/inference,eval,EleutherAI/gpt-j-6b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+mlcommons/inference,eval,EleutherAI/pile,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+mlcommons/training,eval,allenai/c4,dataset,True,False,False,False,missing,card_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+mlcommons/training,eval,meta-llama/Llama-3.1-405B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+mlcommons/training,eval,meta-llama/Llama-3.1-8B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+mlcommons/training,eval,mistralai/Mixtral-8x22B-v0.1,model,True,False,False,False,missing,card_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+modelscope/evalscope,eval,kuroneko5943/jd21,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+modelscope/evalscope,eval,liuhaotian/llava-bench-in-the-wild,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+modelscope/evalscope,eval,shibing624/nli_zh,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+morphik-org/morphik-core,toolkit,Metric-AI/tabfquad_train_set,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+morphik-org/morphik-core,toolkit,Qwen/Qwen2.5-VL-3B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+morphik-org/morphik-core,toolkit,llamaindex/vdr-multilingual-train,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+morphik-org/morphik-core,toolkit,openbmb/VisRAG-Ret-Train-In-domain-data,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+morphik-org/morphik-core,toolkit,openbmb/VisRAG-Ret-Train-Synthetic-data,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+morphik-org/morphik-core,toolkit,tsystems/colqwen2.5-3b-multilingual-v1.0,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+morphik-org/morphik-core,toolkit,tsystems/vqa_de_en_batch1,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+morphik-org/morphik-core,toolkit,vidore/colpali_train_set,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+muzishen/IMAGDressing,infer,SG161222/Realistic_Vision_V4.0_noVAE,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+muzishen/IMAGDressing,infer,h94/IP-Adapter,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+muzishen/IMAGDressing,infer,lllyasviel/control_v11p_sd15_inpaint,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+muzishen/IMAGDressing,infer,lllyasviel/control_v11p_sd15_openpose,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+muzishen/IMAGDressing,infer,stabilityai/sd-vae-ft-mse,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+muzishen/IMAGDressing,infer,stable-diffusion-v1-5/stable-diffusion-v1-5,model,True,False,False,False,missing,card_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+muzishen/IMAGDressing,infer,stablediffusionapi/counterfeit-v30,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+nunchaku-ai/nunchaku,toolkit,google/shieldgemma-2b,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+octotools/octotools,toolkit,Qwen/Qwen2.5-VL-3B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+open-compass/VLMEvalKit,eval,Heleun/EgoExoBench_MCQ,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+open-compass/VLMEvalKit,eval,HeqianQiu/EgoMe,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+open-compass/VLMEvalKit,eval,Zery/VBGD_Dataset,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+open-compass/VLMEvalKit,eval,hyf015/EgoExoLearn,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+open-compass/opencompass,eval,Maxwell-Jia/AIME_2024,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+open-compass/opencompass,eval,Skywork/mock_gsm8k_test,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+open-compass/opencompass,eval,internlm/internlm2-chat-7b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+open-compass/opencompass,eval,keirp/hungarian_national_hs_finals_exam,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+open-compass/opencompass,eval,nlile/24-game,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+open-compass/opencompass,eval,openai/MMMLU,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+open-compass/opencompass,eval,opencompass/NeedleBench,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+open-compass/opencompass,eval,zai-org/humaneval-x,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+openai/gpt-oss,infer,openai/gpt-oss-120b,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+openai/gpt-oss,infer,opencompass/AIME2025,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+opendatalab/OmniDocBench,eval,opendatalab/OmniDocBench,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+oumi-ai/oumi,toolkit,HuggingFaceFW/ablation-model-fineweb-v1,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+oumi-ai/oumi,toolkit,meta-llama/Llama-3.1-8B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+oumi-ai/oumi,toolkit,meta-llama/Llama-3.1-8B-Instruct,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+oumi-ai/oumi,toolkit,meta-llama/Llama-3.2-3B-Instruct,model,True,True,False,False,exact,direct,1.0,identical_observed_ids
+pydantic/pydantic-ai,toolkit,Skylion007/openwebtext,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+pydantic/pydantic-ai,toolkit,erwanf/gpt2-mini,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+pydantic/pydantic-ai,toolkit,microsoft/Phi-3-mini-4k-instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+robfiras/loco-mujoco,eval,robfiras/loco-mujoco-datasets,dataset,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+ruc-datalab/DeepAnalyze,train,NovaSky-AI/SkyRL-SQL-653-data-newfmt,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+ruc-datalab/DeepAnalyze,train,seeklhy/OmniSQL-datasets,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+ruvnet/ruflo,toolkit,Qwen/Qwen2.5-1.5B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+ruvnet/ruflo,toolkit,hf-inference/models,model,True,False,False,False,missing,card_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+ruvnet/ruflo,toolkit,katanemo/Arch-Router-1.5B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+ruvnet/ruflo,toolkit,v1/models,model,True,False,False,False,missing,card_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+sgl-project/sglang,infer,MMMU/MMMU,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+sgl-project/sglang,infer,Qwen/QwQ-32B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+sgl-project/sglang,infer,Qwen/Qwen2.5-32B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+sgl-project/sglang,infer,ceval/ceval-exam,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+sgl-project/sglang,infer,liuhaotian/llava-bench-in-the-wild,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+sgl-project/sglang,infer,meta-llama/Llama-3.1-405B-Instruct-evals,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+sgl-project/sglang,infer,meta-llama/Llama-3.1-8B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+sgl-project/sglang,infer,meta-llama/Llama-3.1-8B-Instruct,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+shibing624/MedicalGPT,train,BelleGroup/multiturn_chat_0.8M,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+shibing624/MedicalGPT,train,BelleGroup/train_0.5M_CN,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+shibing624/MedicalGPT,train,BelleGroup/train_1M_CN,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+shibing624/MedicalGPT,train,Chinese-Vicuna/guanaco_belle_merge_v1.0,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+shibing624/MedicalGPT,train,Dahoas/full-hh-rlhf,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+shibing624/MedicalGPT,train,Dahoas/rm-static,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+shibing624/MedicalGPT,train,Dahoas/static-hh,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+shibing624/MedicalGPT,train,FreedomIntelligence/HuatuoGPT-sft-data-v1,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+shibing624/MedicalGPT,train,FreedomIntelligence/ShareGPT-CN,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+shibing624/MedicalGPT,train,Linly-AI/Chinese-pretraining-dataset,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+showlab/Show-o,train,microsoft/phi-1,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+showlab/Show-o,train,openai/clip-vit-large-patch14-336,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+showlab/Show-o,train,stable-diffusion-v1-5/stable-diffusion-v1-5,model,False,True,False,True,missing,code_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+togethercomputer/MoA,infer,01-ai/Yi-34B-Chat,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+togethercomputer/MoA,infer,BAAI/AquilaChat-7B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+togethercomputer/MoA,infer,BAAI/AquilaChat2-34B,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+togethercomputer/MoA,infer,BAAI/AquilaChat2-7B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+togethercomputer/MoA,infer,BAAI/bge-large-en,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+togethercomputer/MoA,infer,BlinkDL/rwkv-4-raven,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+togethercomputer/MoA,infer,EleutherAI/pile,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+togethercomputer/MoA,infer,EleutherAI/pythia-160m,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+togethercomputer/MoA,infer,EleutherAI/pythia-6.9b,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+togethercomputer/MoA,infer,FlagAlpha/Llama2-Chinese-13b-Chat,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+togethercomputer/MoA,infer,FreedomIntelligence/PlatoLM-7B,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+togethercomputer/MoA,infer,FreedomIntelligence/phoenix-inst-chat-7b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,HuggingFaceH4/zephyr-7b-alpha,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,HuggingFaceH4/zephyr-orpo-141b-A35b-v0.1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,MTEB AmazonCounterfactualClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB AmazonPolarityClassification,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB AmazonReviewsClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB ArguAna,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB ArxivClusteringP2P,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB ArxivClusteringS2S,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB AskUbuntuDupQuestions,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB BIOSSES,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB Banking77Classification,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB BiorxivClusteringP2P,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB BiorxivClusteringS2S,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackAndroidRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackEnglishRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackGamingRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackGisRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackMathematicaRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackPhysicsRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackProgrammersRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackStatsRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackTexRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackUnixRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackWebmastersRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB CQADupstackWordpressRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB ClimateFEVER,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB DBPedia,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB EmotionClassification,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB FEVER,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB FiQA2018,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB HotpotQA,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB ImdbClassification,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB MSMARCO,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB MTOPDomainClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB MTOPIntentClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB MassiveIntentClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB MassiveScenarioClassification (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB MedrxivClusteringP2P,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB MedrxivClusteringS2S,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB MindSmallReranking,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB NFCorpus,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB NQ,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB QuoraRetrieval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB RedditClustering,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB RedditClusteringP2P,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB SCIDOCS,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB SICK-R,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB STS12,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB STS13,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB STS14,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB STS15,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB STS16,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB STS17 (en-en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB STS22 (en),dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB STSBenchmark,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB SciDocsRR,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB SciFact,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB SprintDuplicateQuestions,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB StackExchangeClustering,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB StackExchangeClusteringP2P,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB StackOverflowDupQuestions,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB SummEval,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB TRECCOVID,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB Touche2020,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB ToxicConversationsClassification,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB TweetSentimentExtractionClassification,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB TwentyNewsgroupsClustering,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB TwitterSemEval2015,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,MTEB TwitterURLCorpus,dataset,True,False,False,False,missing,card_only_orphan,0.7,card_only_unresolvable_on_hf
+togethercomputer/MoA,infer,Neutralzz/BiLLa-7B-SFT,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,NousResearch/Nous-Hermes-2-Mixtral-8x7B-DPO,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,Open-Orca/Mistral-7B-OpenOrca,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,Open-Orca/OpenOrca,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+togethercomputer/MoA,infer,Open-Orca/OpenOrcaxOpenChat-Preview2-13B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,OpenLemur/lemur-70b-chat-v1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,OptimalScale/robin-7b-v2-delta,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,Qwen/Qwen-7B-Chat,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,Salesforce/codet5p-6b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,Salesforce/xgen-7b-8k-inst,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,TheBloke/stable-vicuna-13B-HF,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,TigerResearch/tigerbot-7b-sft-v1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,TinyLlama/TinyLlama-1.1B-Chat-v1.0,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,WizardLMTeam/WizardLM-13B-V1.0,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,abacusai/Smaug-2-72B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,allenai/OLMo-7B-Instruct,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,allenai/tulu-2-dpo-70b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,argilla/notus-7b-v1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,baichuan-inc/Baichuan-13B-Chat,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,bofenghuang/vigogne-2-7b-chat,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,bofenghuang/vigogne-2-7b-instruct,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,deepseek-ai/deepseek-llm-67b-chat,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,dphn/dolphin-2.2.1-mistral-7b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,h2oai/h2ogpt-gm-oasst1-en-2048-open-llama-7b-preview-300bt-v2,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,hfl/chinese-alpaca-2-13b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,internlm/internlm-chat-7b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,internlm/internlm-chat-7b-8k,model,False,True,False,True,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
+togethercomputer/MoA,infer,jondurbin/airoboros-l2-70b-2.1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,jondurbin/spicyboros-70b-2.2,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,kaiokendev/superhot-13b-8k-no-rlhf-test,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,lmsys/chatbot_arena_conversations,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+togethercomputer/MoA,infer,lmsys/fastchat-t5-3b-v1.0,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,lmsys/lmsys-chat-1m,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+togethercomputer/MoA,infer,lmsys/mt_bench_human_judgments,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+togethercomputer/MoA,infer,lmsys/vicuna-7b-v1.5,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,meta-llama/Meta-Llama-3-8B-Instruct,model,False,True,False,True,missing,code_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+togethercomputer/MoA,infer,meta-math/MetaMathQA,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+togethercomputer/MoA,infer,mistralai/Mistral-7B-v0.1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,mosaicml/mpt-30b-instruct,model,False,True,False,True,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
+togethercomputer/MoA,infer,nvidia/Llama2-70B-SteerLM-Chat,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,openaccess-ai-collective/manticore-13b-chat-pyg,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,rishiraj/CatPPT,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,teknium/OpenHermes-2.5-Mistral-7B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,tenyx/TenyxChat-7B-v1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,tiiuae/falcon-180B,model,False,True,False,True,missing,code_only,0.9,human_adjudicated: mirror candidates exist on HF but not in this repo
+togethercomputer/MoA,infer,togethercomputer/RedPajama-INCITE-7B-Chat,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,togethercomputer/StripedHyena-Nous-7B,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,upstage/SOLAR-10.7B-Instruct-v1.0,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,xDAN-AI/xDAN-L1-Chat-RL-v1,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,zai-org/chatglm-6b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+togethercomputer/MoA,infer,zai-org/chatglm2-6b,model,False,True,False,True,missing,code_only,0.85,code_uses_undeclared_artifact
+truera/trulens,toolkit,databricks/databricks-dolly-15k,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+vibrantlabsai/ragas,toolkit,m-ric/huggingface_doc,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+vibrantlabsai/ragas,toolkit,m-ric/huggingface_doc_qa_eval,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+vibrantlabsai/ragas,toolkit,vibrantlabsai/amnesty_qa,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+vibrantlabsai/ragas,toolkit,vibrantlabsai/diabetes_assistant_dataset,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+vllm-project/vllm-omni,toolkit,fishaudio/s2-pro,model,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+vllm-project/vllm-omni,toolkit,openai-community/gpt2,model,True,True,False,True,exact,direct,1.0,identical_observed_ids
+xlang-ai/OSWorld,eval,xlangai/ubuntu_osworld_file_cache,dataset,True,True,False,True,exact,direct,1.0,identical_observed_ids
+ymcui/Chinese-LLaMA-Alpaca,train,ceval/ceval-exam,dataset,True,False,False,False,missing,card_only,0.85,card_declares_unused_artifact
+zjunlp/KnowLM,train,data/zhixi-13B,model,False,True,False,False,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
+zjunlp/KnowLM,train,data/zhixi-13B-4bit,model,False,True,False,True,missing,code_only_orphan,0.8,code_only_unresolvable_on_hf
