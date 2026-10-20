@@ -11,7 +11,7 @@ Outputs:
   data/h4_ai_native_baselines/recall_with_cis.json   (master table)
   paper/tables/h4_tool_class_recall.tex              (LaTeX table)
 
-Paper claim scope (Codex R3): "observed collapse in validated Sample-30 with CIs".
+Paper claim scope: "observed collapse in validated Sample-30 with CIs".
 """
 
 from __future__ import annotations
@@ -101,7 +101,7 @@ def main():
             "ci_method": "Wilson 95%",
             "tools": [label for _, label in TOOLS],
             "classes": CLASSES,
-            "note": ("Scope claim (Codex R3): 'observed collapse on validated Sample-30 with CIs', "
+            "note": ("Scope claim: 'observed collapse on validated Sample-30 with CIs', "
                      "not ecosystem-wide ranking. n=30 sample; evaluation class added from AI-native "
                      "baselines only (classic SBOM tools don't emit evaluation artifacts by design)."),
         },

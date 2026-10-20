@@ -3,7 +3,7 @@
 Merge Tier B metrics + raw extraction + fetched GitHub cache (README + root listing)
 into per-repo classification payloads for H1 repo-typing.
 
-v2 (2026-04-21 post-codex-review): FAIL 12 fix — atomic writes via os.replace.
+Uses atomic writes via os.replace.
 
 Output:
   data/repo_typing_v1/inputs_full_1000.jsonl  (one JSON per repo)
@@ -113,7 +113,7 @@ def build_payload(metrics, raw, gh):
 
 
 def atomic_write_jsonl(path, records):
-    """FAIL 12 fix: write tmp + os.replace so interruption doesn't corrupt previous good output."""
+    """Write tmp + os.replace so interruption doesn't corrupt previous good output."""
     tmp = path.with_suffix(path.suffix + ".tmp")
     with open(tmp, "w") as f:
         for r in records:
@@ -152,7 +152,7 @@ def main():
     out_path = OUT_DIR / "inputs_full_1000.jsonl"
     atomic_write_jsonl(out_path, payloads)
 
-    # Split into 10 batches for parallel subagents
+    # Split into 10 annotation batches
     n_batches = 10
     batch_size = (len(payloads) + n_batches - 1) // n_batches
     for i in range(n_batches):

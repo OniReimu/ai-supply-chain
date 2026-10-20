@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-R5 (reviewer Q5): resource cost per H2 scan budget.
+Resource cost per H2 scan budget.
 
-The reviewer asks for wall-clock and resource cost per scan budget, and how
+Measure wall-clock and resource cost per scan budget, and how
 practical budget limits affect undercounting. We recover both from the existing
 caps-sensitivity artifacts (no re-run):
 

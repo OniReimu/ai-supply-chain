@@ -3,7 +3,7 @@
 H3 pair builder — combines card_side + code_side + alias_map into per-(repo, artifact)
 comparison rows ready for 5-category labeling.
 
-Unit of divergence (per pilot addendum): (repo × artifact identity).
+Unit of divergence: (repo × artifact identity).
 
 For each repo in sample, build the union set of artifact identities observed on EITHER side:
   - card side: card_id, declared_base_models, declared_datasets, declared_eval_datasets
@@ -56,7 +56,7 @@ def resolve_canonical(obs_id: str, a_type: str, alias_map: dict) -> tuple[str, l
 def load_card_side(path: Path):
     """Yield (repo, artifact_id, artifact_type, role).
 
-    Codex fix #1: ALWAYS emit card_subject from card_id+card_type, even if
+    Always emit card_subject from card_id+card_type, even if
     HF resolution failed (status=error). Those subjects are still observed in
     artifact_card_edges.jsonl and belong in pairs as card-only evidence.
     Derived `declared_*` fields are only available on successful resolution.
@@ -117,7 +117,7 @@ def main():
         action="store_true",
         help=(
             "Include non-primary-scope code signals (docs, workflows, notebooks, other) in pairs. "
-            "Codex fix #10: old `--include-docs` name was misleading — it widened to all non-primary kinds."
+            "Includes all non-primary file kinds, not only documentation."
         ),
     )
     # Keep old name as deprecated alias for backward compat
@@ -169,7 +169,7 @@ def main():
                 only_test = all(s.get("is_in_test_dir") for s in sites)
                 only_example = all(s.get("is_in_example_dir") for s in sites)
                 only_wrapper = all(s.get("is_in_wrapper_dir") for s in sites)
-                # Codex fix #2: primary evidence must exclude wrapper shims too (protocol §2.2)
+                # Primary evidence must exclude wrapper shims too (protocol §2.2)
                 has_primary = any(
                     not s.get("is_in_test_dir")
                     and not s.get("is_in_example_dir")

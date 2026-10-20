@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-H1 sensitivity analyses S1–S5 per pre-registered plan (docs/h1_inferential_plan.md §7).
+H1 pre-specified sensitivity analyses S1–S5.
 
 S1: exclude uncertain + not-ai  (already applied in primary — acts as null check)
 S2: exclude low-confidence (<0.67) type labels

@@ -1,0 +1,1726 @@
+{
+  "T1": {
+    "inputs": [
+      "data/h1_repo_typing_v1/labels.csv",
+      "data/tier_b/derived_round12_full/repo_metrics.jsonl"
+    ],
+    "n_ai_typed": 803,
+    "type_counts_among_repo_metrics": {
+      "infer": 299,
+      "not-ai": 171,
+      "train": 113,
+      "toolkit": 348,
+      "eval": 43,
+      "None": 2,
+      "uncertain": 24
+    },
+    "original_script_labels_present_in_labels_csv": [
+      "toolkit"
+    ],
+    "classes": [
+      "model",
+      "dataset",
+      "card",
+      "service",
+      "runtime",
+      "workflow",
+      "package"
+    ],
+    "prevalence": {
+      "model": 0.1743,
+      "dataset": 0.1407,
+      "card": 0.2466,
+      "service": 0.2304,
+      "runtime": 0.4271,
+      "workflow": 0.68,
+      "package": 0.9103
+    },
+    "counts": {
+      "model": 140,
+      "dataset": 113,
+      "card": 198,
+      "service": 185,
+      "runtime": 343,
+      "workflow": 546,
+      "package": 731
+    },
+    "lift_matrix": {
+      "model": {
+        "model": 5.736,
+        "dataset": 2.792,
+        "card": 4.056,
+        "service": 0.93,
+        "runtime": 1.053,
+        "workflow": 1.008,
+        "package": 0.996
+      },
+      "dataset": {
+        "model": 2.792,
+        "dataset": 7.106,
+        "card": 4.056,
+        "service": 1.344,
+        "runtime": 1.16,
+        "workflow": 1.093,
+        "package": 1.03
+      },
+      "card": {
+        "model": 4.056,
+        "dataset": 4.056,
+        "card": 4.056,
+        "service": 1.162,
+        "runtime": 1.123,
+        "workflow": 1.018,
+        "package": 1.021
+      },
+      "service": {
+        "model": 0.93,
+        "dataset": 1.344,
+        "card": 1.162,
+        "service": 4.341,
+        "runtime": 1.025,
+        "workflow": 1.065,
+        "package": 1.057
+      },
+      "runtime": {
+        "model": 1.053,
+        "dataset": 1.16,
+        "card": 1.123,
+        "service": 1.025,
+        "runtime": 2.341,
+        "workflow": 1.179,
+        "package": 1.066
+      },
+      "workflow": {
+        "model": 1.008,
+        "dataset": 1.093,
+        "card": 1.018,
+        "service": 1.065,
+        "runtime": 1.179,
+        "workflow": 1.471,
+        "package": 1.036
+      },
+      "package": {
+        "model": 0.996,
+        "dataset": 1.03,
+        "card": 1.021,
+        "service": 1.057,
+        "runtime": 1.066,
+        "workflow": 1.036,
+        "package": 1.098
+      }
+    },
+    "key_lifts": {
+      "model-dataset": 2.792,
+      "model-card": 4.056,
+      "dataset-card": 4.056,
+      "service-model": 0.93,
+      "service-dataset": 1.344,
+      "service-card": 1.162,
+      "service-runtime": 1.025,
+      "service-workflow": 1.065,
+      "service-package": 1.057
+    },
+    "max_offdiag_lift": 4.056,
+    "figure": "reanalysis/cooccurrence_fixed.pdf (colour scale vmin=0.6, vmax=4.6 kept from original)",
+    "construct_check": {
+      "model_without_card": 0,
+      "dataset_without_card": 0,
+      "card_without_model_or_dataset": 0,
+      "uses_cards_equals_models_or_datasets_for_all": true,
+      "note": "model-card and dataset-card lift = 1/P(card) = 4.056 exactly, because model and dataset are subsets of card"
+    },
+    "ai_typed_in_labels": 805,
+    "ai_typed_labels_not_joined_to_repo_metrics": [
+      "TuriXAI/TuriX-CUA",
+      "samugit73/redamon"
+    ],
+    "repo_metrics_names_not_in_labels": [
+      "TurixAI/TuriX-CUA",
+      "samugit83/redamon"
+    ],
+    "published_buggy_reproduction_toolkit_only": {
+      "n": 348,
+      "lifts": {
+        "model-dataset": 3.256,
+        "model-card": 4.462,
+        "model-service": 0.893,
+        "dataset-card": 4.462,
+        "dataset-service": 0.849,
+        "card-service": 0.979
+      }
+    }
+  },
+  "T2": {
+    "inputs": [
+      "data/h3_card_code_divergence/full/labels_final.csv",
+      "data/h3_card_code_divergence/full/pairs.jsonl",
+      "data/h3_card_code_divergence/full/sample_91.csv"
+    ],
+    "definitions": {
+      "divergent": "label in {missing, ambiguous} (as generate_h3_tables.py)",
+      "under_declaration": "sub_label == code_only",
+      "unresolvable": "sub_label in {card_only_orphan, code_only_orphan}",
+      "over_declaration": "sub_label == card_only",
+      "audit_critical": "under_declaration + unresolvable",
+      "cluster_bootstrap": "resample the 91 repositories with replacement, 2000 replicates, seed 20261020, percentile 95% CI"
+    },
+    "reproduction": {
+      "pairs": 848,
+      "divergent": 659,
+      "divergence_rate": 0.7771,
+      "wilson_pair_ci": [
+        0.7479,
+        0.8038
+      ],
+      "label_counts": {
+        "exact": 188,
+        "missing": 659,
+        "alias": 1
+      },
+      "sub_label_counts": {
+        "direct": 188,
+        "card_only": 252,
+        "card_only_orphan": 201,
+        "code_only": 194,
+        "code_only_orphan": 11,
+        "config_driven": 1,
+        "alias_chain_bridge": 1
+      },
+      "under_declaration": 194,
+      "unresolvable": 212,
+      "over_declaration": 252,
+      "config_driven_counted_as_divergent": 1,
+      "audit_critical": 406,
+      "audit_critical_share": 0.4788,
+      "card_only_presence": 453,
+      "code_only_presence": 206,
+      "agree": 189
+    },
+    "repositories_in_sample_91": 91,
+    "repositories_contributing_pairs": 91,
+    "pairs_per_repo": {
+      "median": 3.0,
+      "max": 163,
+      "top5": [
+        "Lightning-AI/litgpt (163)",
+        "togethercomputer/MoA (133)",
+        "huggingface/trl (83)",
+        "embeddings-benchmark/mteb (74)",
+        "huggingface/transformers (21)"
+      ],
+      "top3_share": 0.4469,
+      "top10_share": 0.6533
+    },
+    "pair_pooled_divergence": {
+      "point": 0.7771,
+      "cluster_ci95": [
+        0.6154,
+        0.8491
+      ]
+    },
+    "repo_mean_divergence": {
+      "point": 0.5419,
+      "cluster_ci95": [
+        0.4565,
+        0.6285
+      ]
+    },
+    "audit_critical_pair_pooled": {
+      "point": 0.4788,
+      "cluster_ci95": [
+        0.1805,
+        0.617
+      ]
+    },
+    "audit_critical_repo_mean": {
+      "point": 0.1117,
+      "cluster_ci95": [
+        0.0586,
+        0.1674
+      ]
+    },
+    "repo_any_divergence": {
+      "k": 66,
+      "n": 91,
+      "point": 0.7253,
+      "cluster_ci95": [
+        0.6264,
+        0.8132
+      ],
+      "note": "this is the definition that reproduces the manuscript's 'repository 72.5%'"
+    },
+    "leave_top_k": {
+      "leave_top_1": {
+        "dropped": [
+          "Lightning-AI/litgpt (163)"
+        ],
+        "pairs_kept": 685,
+        "divergent_kept": 506,
+        "pair_pooled_divergence": 0.7387,
+        "repo_mean_divergence": 0.5374,
+        "audit_critical_pooled": 0.4044,
+        "repos_tied_at_kth_count": 1,
+        "tie_break": "pair count desc, then repo name asc"
+      },
+      "leave_top_3": {
+        "dropped": [
+          "Lightning-AI/litgpt (163)",
+          "togethercomputer/MoA (133)",
+          "huggingface/trl (83)"
+        ],
+        "pairs_kept": 469,
+        "divergent_kept": 303,
+        "pair_pooled_divergence": 0.6461,
+        "repo_mean_divergence": 0.5284,
+        "audit_critical_pooled": 0.2175,
+        "repos_tied_at_kth_count": 1,
+        "tie_break": "pair count desc, then repo name asc"
+      },
+      "leave_top_5": {
+        "dropped": [
+          "Lightning-AI/litgpt (163)",
+          "togethercomputer/MoA (133)",
+          "huggingface/trl (83)",
+          "embeddings-benchmark/mteb (74)",
+          "huggingface/transformers (21)"
+        ],
+        "pairs_kept": 374,
+        "divergent_kept": 210,
+        "pair_pooled_divergence": 0.5615,
+        "repo_mean_divergence": 0.5181,
+        "audit_critical_pooled": 0.0909,
+        "repos_tied_at_kth_count": 1,
+        "tie_break": "pair count desc, then repo name asc"
+      },
+      "leave_top_10": {
+        "dropped": [
+          "Lightning-AI/litgpt (163)",
+          "togethercomputer/MoA (133)",
+          "huggingface/trl (83)",
+          "embeddings-benchmark/mteb (74)",
+          "huggingface/transformers (21)",
+          "Orchestra-Research/AI-Research-SKILLs (19)",
+          "hao-ai-lab/FastVideo (19)",
+          "RLinf/RLinf (14)",
+          "SWE-bench/SWE-bench (14)",
+          "huggingface/finetrainers (14)"
+        ],
+        "pairs_kept": 294,
+        "divergent_kept": 157,
+        "pair_pooled_divergence": 0.534,
+        "repo_mean_divergence": 0.5091,
+        "audit_critical_pooled": 0.0816,
+        "repos_tied_at_kth_count": 3,
+        "tie_break": "pair count desc, then repo name asc"
+      }
+    },
+    "unique_artifact_unit_as_implemented": {
+      "artifacts": 728,
+      "divergent": 539,
+      "rate": 0.7404,
+      "note": "generate_h3_tables.py ORs card-side and code-side presence across repositories: an artifact on a card in repo A and in code of repo B counts as agreement"
+    }
+  },
+  "T3": {
+    "inputs": [
+      "data/h3_card_code_divergence/full/labels_final.csv",
+      "data/tier_b/derived_round12_full/repo_metrics.jsonl",
+      "data/reanalysis_inputs/collection_configs.jsonl"
+    ],
+    "repos_without_metrics_or_raw": [],
+    "hf_item_limit_values_in_sample": {
+      "10": 89,
+      "8": 2
+    },
+    "all_91": {
+      "repos": 91,
+      "pairs": 848,
+      "divergent": 659,
+      "pair_divergence": 0.7771,
+      "repo_mean_divergence": 0.5419,
+      "under_declaration": 194,
+      "under_declaration_share": 0.2288,
+      "code_only_plus_orphan": 205,
+      "unresolvable": 212,
+      "over_declaration": 252,
+      "audit_critical": 406,
+      "audit_critical_share": 0.4788
+    },
+    "exclude_at_cap_per_class": {
+      "n_repos_flagged": 11,
+      "flagged_repos": [
+        "Lightning-AI/litgpt (m10/139, d0/0, lim 10)",
+        "NVlabs/MambaVision (m10/11, d0/0, lim 10)",
+        "NVlabs/Sana (m10/38, d0/0, lim 10)",
+        "RLinf/RLinf (m10/10, d0/0, lim 10)",
+        "SWE-bench/SWE-bench (m2/2, d8/9, lim 8)",
+        "hao-ai-lab/FastVideo (m10/16, d2/2, lim 10)",
+        "huggingface/finetrainers (m10/18, d2/2, lim 10)",
+        "huggingface/transformers (m10/43, d8/8, lim 10)",
+        "huggingface/trl (m10/25, d10/26, lim 10)",
+        "shibing624/MedicalGPT (m0/0, d10/23, lim 10)",
+        "togethercomputer/MoA (m10/86, d5/5, lim 10)"
+      ],
+      "flagged_only": {
+        "repos": 11,
+        "pairs": 494,
+        "divergent": 434,
+        "pair_divergence": 0.8785,
+        "repo_mean_divergence": 0.7605,
+        "under_declaration": 191,
+        "under_declaration_share": 0.3866,
+        "code_only_plus_orphan": 193,
+        "unresolvable": 123,
+        "over_declaration": 120,
+        "audit_critical": 314,
+        "audit_critical_share": 0.6356
+      },
+      "remaining": {
+        "repos": 80,
+        "pairs": 354,
+        "divergent": 225,
+        "pair_divergence": 0.6356,
+        "repo_mean_divergence": 0.5118,
+        "under_declaration": 3,
+        "under_declaration_share": 0.0085,
+        "code_only_plus_orphan": 12,
+        "unresolvable": 89,
+        "over_declaration": 132,
+        "audit_critical": 92,
+        "audit_critical_share": 0.2599
+      }
+    },
+    "exclude_total_cards_eq_10": {
+      "n_repos_flagged": 7,
+      "flagged_repos": [
+        "AI-Hypercomputer/maxtext (m7/7, d3/3, lim 10)",
+        "Lightning-AI/litgpt (m10/139, d0/0, lim 10)",
+        "NVlabs/MambaVision (m10/11, d0/0, lim 10)",
+        "NVlabs/Sana (m10/38, d0/0, lim 10)",
+        "RLinf/RLinf (m10/10, d0/0, lim 10)",
+        "SWE-bench/SWE-bench (m2/2, d8/9, lim 8)",
+        "shibing624/MedicalGPT (m0/0, d10/23, lim 10)"
+      ],
+      "flagged_only": {
+        "repos": 7,
+        "pairs": 236,
+        "divergent": 199,
+        "pair_divergence": 0.8432,
+        "repo_mean_divergence": 0.6977,
+        "under_declaration": 130,
+        "under_declaration_share": 0.5508,
+        "code_only_plus_orphan": 130,
+        "unresolvable": 2,
+        "over_declaration": 67,
+        "audit_critical": 132,
+        "audit_critical_share": 0.5593
+      },
+      "remaining": {
+        "repos": 84,
+        "pairs": 612,
+        "divergent": 460,
+        "pair_divergence": 0.7516,
+        "repo_mean_divergence": 0.5289,
+        "under_declaration": 64,
+        "under_declaration_share": 0.1046,
+        "code_only_plus_orphan": 75,
+        "unresolvable": 210,
+        "over_declaration": 185,
+        "audit_critical": 274,
+        "audit_critical_share": 0.4477
+      }
+    },
+    "exclude_ids_exceed_limit": {
+      "n_repos_flagged": 10,
+      "flagged_repos": [
+        "Lightning-AI/litgpt (m10/139, d0/0, lim 10)",
+        "NVlabs/MambaVision (m10/11, d0/0, lim 10)",
+        "NVlabs/Sana (m10/38, d0/0, lim 10)",
+        "SWE-bench/SWE-bench (m2/2, d8/9, lim 8)",
+        "hao-ai-lab/FastVideo (m10/16, d2/2, lim 10)",
+        "huggingface/finetrainers (m10/18, d2/2, lim 10)",
+        "huggingface/transformers (m10/43, d8/8, lim 10)",
+        "huggingface/trl (m10/25, d10/26, lim 10)",
+        "shibing624/MedicalGPT (m0/0, d10/23, lim 10)",
+        "togethercomputer/MoA (m10/86, d5/5, lim 10)"
+      ],
+      "flagged_only": {
+        "repos": 10,
+        "pairs": 480,
+        "divergent": 430,
+        "pair_divergence": 0.8958,
+        "repo_mean_divergence": 0.808,
+        "under_declaration": 191,
+        "under_declaration_share": 0.3979,
+        "code_only_plus_orphan": 193,
+        "unresolvable": 123,
+        "over_declaration": 116,
+        "audit_critical": 314,
+        "audit_critical_share": 0.6542
+      },
+      "remaining": {
+        "repos": 81,
+        "pairs": 368,
+        "divergent": 229,
+        "pair_divergence": 0.6223,
+        "repo_mean_divergence": 0.509,
+        "under_declaration": 3,
+        "under_declaration_share": 0.0082,
+        "code_only_plus_orphan": 12,
+        "unresolvable": 89,
+        "over_declaration": 136,
+        "audit_critical": 92,
+        "audit_critical_share": 0.25
+      }
+    },
+    "definitions": {
+      "at_cap_per_class": "model_card_count == hf_item_limit OR dataset_card_count == hf_item_limit (primary)",
+      "total_cards_eq_10": "model_card_count + dataset_card_count == 10",
+      "ids_exceed_limit": "code-side model_ids_count or dataset_ids_count > hf_item_limit (truncation certainly occurred)",
+      "flag string": "m<model cards>/<model ids>, d<dataset cards>/<dataset ids>"
+    }
+  },
+  "T4": {
+    "inputs": [
+      "data/reanalysis_inputs/tier_a_metrics.jsonl",
+      "data/tier_b/derived_round12_full/repo_metrics.jsonl",
+      "data/reanalysis_inputs/collection_configs.jsonl",
+      "data/h1_repo_typing_v1/labels.csv",
+      "data/reanalysis_inputs/control_metrics.jsonl",
+      "data/non_ai_control/ai_vs_generic_n100.json"
+    ],
+    "tier_a_file_used": "data/reanalysis_inputs/tier_a_metrics.jsonl",
+    "tier_a_file_choice_reason": "complete breadth-corpus metrics",
+    "membership": {
+      "tier_a_n": 2000,
+      "tier_b_n": 1000,
+      "tier_b_subset_of_tier_a": true,
+      "tier_b_minus_tier_a": [],
+      "case_insensitive_subset": true,
+      "union_n": 2000,
+      "tier_a_not_in_tier_b_n": 1000
+    },
+    "collection_configs": {
+      "tier_a_raw": {
+        "source_file_limit=40,hf_item_limit=20,hf_mode=skipped": 1997,
+        "source_file_limit=30,hf_item_limit=20,hf_mode=skipped": 3
+      },
+      "tier_b_raw": {
+        "source_file_limit=60,hf_item_limit=10,hf_mode=capped": 997,
+        "source_file_limit=50,hf_item_limit=8,hf_mode=capped": 2,
+        "source_file_limit=30,hf_item_limit=20,hf_mode=skipped": 1
+      },
+      "control_manual30_raw": {
+        "source_file_limit=None,hf_item_limit=20,hf_mode=skipped": 29,
+        "missing_collection_config": 1,
+        "source_file_limit=120,hf_item_limit=20,hf_mode=skipped": 1
+      },
+      "control_expansion70_raw": {
+        "source_file_limit=None,hf_item_limit=None,hf_mode=full": 69,
+        "missing_collection_config": 1
+      },
+      "control_coarse_raw": {
+        "source_file_limit=None,hf_item_limit=20,hf_mode=skipped": 25
+      },
+      "control_rows_scan_modes": {
+        "full/skipped": 38,
+        "capped/skipped": 1,
+        "full/full": 61
+      }
+    },
+    "manuscript_cap_claim": "collection limits are recorded per repository",
+    "tier_a_uses_cards_true": 0,
+    "control_rebuild": {
+      "n": 100,
+      "by_source": {
+        "manual30": 30,
+        "expansion70": 61,
+        "coarse": 9
+      },
+      "per_class": {
+        "packages": {
+          "rebuilt_k": 93,
+          "published_k": 93,
+          "n": 100
+        },
+        "models": {
+          "rebuilt_k": 5,
+          "published_k": 5,
+          "n": 100
+        },
+        "datasets": {
+          "rebuilt_k": 2,
+          "published_k": 2,
+          "n": 100
+        },
+        "services": {
+          "rebuilt_k": 5,
+          "published_k": 5,
+          "n": 100
+        },
+        "runtime": {
+          "rebuilt_k": 32,
+          "published_k": 32,
+          "n": 100
+        },
+        "workflows": {
+          "rebuilt_k": 86,
+          "published_k": 86,
+          "n": 100
+        },
+        "cards": {
+          "rebuilt_k": 0,
+          "published_k": 0,
+          "n": 100
+        }
+      },
+      "matches_published": true
+    },
+    "tier_a_not_in_tier_b_vs_control": {
+      "n": 1000,
+      "packages": {
+        "k": 814,
+        "rate": 0.814,
+        "wilson": [
+          0.7887,
+          0.8369
+        ],
+        "control_k": 93,
+        "control_rate": 0.93,
+        "diff_pp": -11.6,
+        "fisher_p": 0.00225
+      },
+      "models": {
+        "k": 82,
+        "rate": 0.082,
+        "wilson": [
+          0.0666,
+          0.1006
+        ],
+        "control_k": 5,
+        "control_rate": 0.05,
+        "diff_pp": 3.2,
+        "fisher_p": 0.332
+      },
+      "datasets": {
+        "k": 61,
+        "rate": 0.061,
+        "wilson": [
+          0.0478,
+          0.0776
+        ],
+        "control_k": 2,
+        "control_rate": 0.02,
+        "diff_pp": 4.1,
+        "fisher_p": 0.113
+      },
+      "services": {
+        "k": 80,
+        "rate": 0.08,
+        "wilson": [
+          0.0647,
+          0.0985
+        ],
+        "control_k": 5,
+        "control_rate": 0.05,
+        "diff_pp": 3.0,
+        "fisher_p": 0.429
+      },
+      "runtime": {
+        "k": 279,
+        "rate": 0.279,
+        "wilson": [
+          0.2521,
+          0.3076
+        ],
+        "control_k": 32,
+        "control_rate": 0.32,
+        "diff_pp": -4.1,
+        "fisher_p": 0.415
+      },
+      "workflows": {
+        "k": 478,
+        "rate": 0.478,
+        "wilson": [
+          0.4472,
+          0.509
+        ],
+        "control_k": 86,
+        "control_rate": 0.86,
+        "diff_pp": -38.2,
+        "fisher_p": 4.19e-14
+      },
+      "cards": {
+        "k": 0,
+        "rate": 0.0,
+        "wilson": [
+          0.0,
+          0.0038
+        ],
+        "control_k": 0,
+        "control_rate": 0.0,
+        "diff_pp": 0.0,
+        "fisher_p": 1.0
+      },
+      "label": "Tier A (40/20, HF skipped) repos not in Tier B; not H1-typed (no labels exist for them)"
+    },
+    "tier_a_rows_of_tier_b_repos_vs_control": {
+      "n": 1000,
+      "packages": {
+        "k": 874,
+        "rate": 0.874,
+        "wilson": [
+          0.852,
+          0.8931
+        ],
+        "control_k": 93,
+        "control_rate": 0.93,
+        "diff_pp": -5.6,
+        "fisher_p": 0.109
+      },
+      "models": {
+        "k": 133,
+        "rate": 0.133,
+        "wilson": [
+          0.1134,
+          0.1555
+        ],
+        "control_k": 5,
+        "control_rate": 0.05,
+        "diff_pp": 8.3,
+        "fisher_p": 0.0164
+      },
+      "datasets": {
+        "k": 97,
+        "rate": 0.097,
+        "wilson": [
+          0.0802,
+          0.1169
+        ],
+        "control_k": 2,
+        "control_rate": 0.02,
+        "diff_pp": 7.7,
+        "fisher_p": 0.00563
+      },
+      "services": {
+        "k": 171,
+        "rate": 0.171,
+        "wilson": [
+          0.1489,
+          0.1956
+        ],
+        "control_k": 5,
+        "control_rate": 0.05,
+        "diff_pp": 12.1,
+        "fisher_p": 0.000843
+      },
+      "runtime": {
+        "k": 409,
+        "rate": 0.409,
+        "wilson": [
+          0.3789,
+          0.4398
+        ],
+        "control_k": 32,
+        "control_rate": 0.32,
+        "diff_pp": 8.9,
+        "fisher_p": 0.0876
+      },
+      "workflows": {
+        "k": 689,
+        "rate": 0.689,
+        "wilson": [
+          0.6596,
+          0.7169
+        ],
+        "control_k": 86,
+        "control_rate": 0.86,
+        "diff_pp": -17.1,
+        "fisher_p": 0.000208
+      },
+      "cards": {
+        "k": 0,
+        "rate": 0.0,
+        "wilson": [
+          0.0,
+          0.0038
+        ],
+        "control_k": 0,
+        "control_rate": 0.0,
+        "diff_pp": 0.0,
+        "fisher_p": 1.0
+      },
+      "label": "Tier A collection of the 1,000 Tier-B repos (same 40/20 skipped config)"
+    },
+    "tier_b_ai_typed_vs_control": {
+      "n": 803,
+      "packages": {
+        "k": 731,
+        "rate": 0.9103,
+        "wilson": [
+          0.8886,
+          0.9282
+        ],
+        "control_k": 93,
+        "control_rate": 0.93,
+        "diff_pp": -2.0,
+        "fisher_p": 0.706
+      },
+      "models": {
+        "k": 140,
+        "rate": 0.1743,
+        "wilson": [
+          0.1497,
+          0.2021
+        ],
+        "control_k": 5,
+        "control_rate": 0.05,
+        "diff_pp": 12.4,
+        "fisher_p": 0.000743
+      },
+      "datasets": {
+        "k": 113,
+        "rate": 0.1407,
+        "wilson": [
+          0.1184,
+          0.1665
+        ],
+        "control_k": 2,
+        "control_rate": 0.02,
+        "diff_pp": 12.1,
+        "fisher_p": 0.000174
+      },
+      "services": {
+        "k": 185,
+        "rate": 0.2304,
+        "wilson": [
+          0.2026,
+          0.2608
+        ],
+        "control_k": 5,
+        "control_rate": 0.05,
+        "diff_pp": 18.0,
+        "fisher_p": 3.75e-06
+      },
+      "runtime": {
+        "k": 343,
+        "rate": 0.4271,
+        "wilson": [
+          0.3934,
+          0.4616
+        ],
+        "control_k": 32,
+        "control_rate": 0.32,
+        "diff_pp": 10.7,
+        "fisher_p": 0.0414
+      },
+      "workflows": {
+        "k": 546,
+        "rate": 0.68,
+        "wilson": [
+          0.6469,
+          0.7113
+        ],
+        "control_k": 86,
+        "control_rate": 0.86,
+        "diff_pp": -18.0,
+        "fisher_p": 0.000118
+      },
+      "cards": {
+        "k": 198,
+        "rate": 0.2466,
+        "wilson": [
+          0.218,
+          0.2775
+        ],
+        "control_k": 0,
+        "control_rate": 0.0,
+        "diff_pp": 24.7,
+        "fisher_p": 4.89e-12
+      },
+      "label": "Tier B AI-typed (paper's n=803), 60/10 enriched"
+    }
+  },
+  "T5": {
+    "inputs": [
+      "data/reanalysis_inputs/caps_metrics.jsonl"
+    ],
+    "rows_per_mode": {
+      "cap12": 100,
+      "cap25": 98,
+      "cap50": 100,
+      "cap100": 99,
+      "nocap": 100
+    },
+    "n_common": 97,
+    "per_class": {
+      "models": {
+        "k_per_mode": {
+          "cap12": 13,
+          "cap25": 15,
+          "cap50": 18,
+          "cap100": 18,
+          "nocap": 20
+        },
+        "rate_per_mode": {
+          "cap12": 0.134,
+          "cap25": 0.1546,
+          "cap50": 0.1856,
+          "cap100": 0.1856,
+          "nocap": 0.2062
+        },
+        "shape": "non-decreasing; plateaus at cap50->cap100"
+      },
+      "datasets": {
+        "k_per_mode": {
+          "cap12": 8,
+          "cap25": 8,
+          "cap50": 10,
+          "cap100": 11,
+          "nocap": 14
+        },
+        "rate_per_mode": {
+          "cap12": 0.0825,
+          "cap25": 0.0825,
+          "cap50": 0.1031,
+          "cap100": 0.1134,
+          "nocap": 0.1443
+        },
+        "shape": "non-decreasing; plateaus at cap12->cap25"
+      },
+      "services": {
+        "k_per_mode": {
+          "cap12": 12,
+          "cap25": 14,
+          "cap50": 17,
+          "cap100": 21,
+          "nocap": 20
+        },
+        "rate_per_mode": {
+          "cap12": 0.1237,
+          "cap25": 0.1443,
+          "cap50": 0.1753,
+          "cap100": 0.2165,
+          "nocap": 0.2062
+        },
+        "shape": "declines at cap100->nocap"
+      },
+      "cards": {
+        "k_per_mode": {
+          "cap12": 0,
+          "cap25": 0,
+          "cap50": 0,
+          "cap100": 0,
+          "nocap": 0
+        },
+        "rate_per_mode": {
+          "cap12": 0.0,
+          "cap25": 0.0,
+          "cap50": 0.0,
+          "cap100": 0.0,
+          "nocap": 0.0
+        },
+        "shape": "flat"
+      },
+      "runtime": {
+        "k_per_mode": {
+          "cap12": 44,
+          "cap25": 45,
+          "cap50": 44,
+          "cap100": 45,
+          "nocap": 44
+        },
+        "rate_per_mode": {
+          "cap12": 0.4536,
+          "cap25": 0.4639,
+          "cap50": 0.4536,
+          "cap100": 0.4639,
+          "nocap": 0.4536
+        },
+        "shape": "declines at cap25->cap50, cap100->nocap"
+      },
+      "workflows": {
+        "k_per_mode": {
+          "cap12": 68,
+          "cap25": 68,
+          "cap50": 68,
+          "cap100": 68,
+          "nocap": 68
+        },
+        "rate_per_mode": {
+          "cap12": 0.701,
+          "cap25": 0.701,
+          "cap50": 0.701,
+          "cap100": 0.701,
+          "nocap": 0.701
+        },
+        "shape": "flat"
+      },
+      "packages": {
+        "k_per_mode": {
+          "cap12": 81,
+          "cap25": 81,
+          "cap50": 81,
+          "cap100": 81,
+          "nocap": 81
+        },
+        "rate_per_mode": {
+          "cap12": 0.8351,
+          "cap25": 0.8351,
+          "cap50": 0.8351,
+          "cap100": 0.8351,
+          "nocap": 0.8351
+        },
+        "shape": "flat"
+      }
+    },
+    "delta_pkg": {
+      "cap12": {
+        "mean": 1.4948,
+        "ci95": [
+          1.3196,
+          1.6804
+        ]
+      },
+      "cap25": {
+        "mean": 1.5464,
+        "ci95": [
+          1.3711,
+          1.7423
+        ]
+      },
+      "cap50": {
+        "mean": 1.6186,
+        "ci95": [
+          1.4227,
+          1.8144
+        ]
+      },
+      "cap100": {
+        "mean": 1.6804,
+        "ci95": [
+          1.4845,
+          1.8866
+        ]
+      },
+      "nocap": {
+        "mean": 1.7113,
+        "ci95": [
+          1.5052,
+          1.9278
+        ]
+      }
+    },
+    "delta_pkg_mean_shape": "rises at every step",
+    "repos_with_delta_decrease_between_modes": {
+      "cap12->cap25": 0,
+      "cap25->cap50": 1,
+      "cap50->cap100": 1,
+      "cap100->nocap": 2
+    },
+    "repos_losing_class_between_modes": {
+      "models": {
+        "cap12->cap25": 0,
+        "cap25->cap50": 0,
+        "cap50->cap100": 1,
+        "cap100->nocap": 1
+      },
+      "datasets": {
+        "cap12->cap25": 0,
+        "cap25->cap50": 0,
+        "cap50->cap100": 0,
+        "cap100->nocap": 0
+      },
+      "services": {
+        "cap12->cap25": 0,
+        "cap25->cap50": 1,
+        "cap50->cap100": 0,
+        "cap100->nocap": 1
+      }
+    },
+    "bootstrap": "repo resample, 2000 replicates, seed 20261020, percentile"
+  },
+  "T6": {
+    "inputs": [
+      "data/tool_baseline_typed100/ground_truth.jsonl",
+      "data/tier_b/derived_round12_full/repo_metrics.jsonl",
+      "data/tool_baseline_typed100/recall_with_cis.json",
+      "data/reanalysis_inputs/tool_identity_fields.jsonl"
+    ],
+    "n_repos": 100,
+    "repos_without_tier_b_ids": [],
+    "coverage": {
+      "cdxgen": {
+        "with_output": 97,
+        "missing": [
+          "allenai/open-instruct",
+          "openai/evals",
+          "robfiras/loco-mujoco"
+        ],
+        "evidence_level": "raw CycloneDX JSON"
+      },
+      "trivy": {
+        "with_output": 97,
+        "missing": [
+          "allenai/open-instruct",
+          "openai/evals",
+          "robfiras/loco-mujoco"
+        ],
+        "evidence_level": "raw trivy JSON"
+      },
+      "syft": {
+        "with_output": 97,
+        "missing": [
+          "allenai/open-instruct",
+          "openai/evals",
+          "robfiras/loco-mujoco"
+        ],
+        "evidence_level": "summary type counts only (raw JSON not persisted)"
+      },
+      "pip_audit": {
+        "with_output": 97,
+        "missing": [
+          "allenai/open-instruct",
+          "openai/evals",
+          "robfiras/loco-mujoco"
+        ],
+        "evidence_level": "summary counts only (no component list persisted)"
+      }
+    },
+    "gt_positive_repos": {
+      "model": 16,
+      "dataset": 16,
+      "service": 21
+    },
+    "by_class": {
+      "model": {
+        "gt_positive_repos": 16,
+        "cdxgen": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1936
+          ],
+          "published_tp": 0
+        },
+        "trivy": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1936
+          ],
+          "published_tp": 0
+        },
+        "syft": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1936
+          ],
+          "published_tp": 0
+        },
+        "pip_audit": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1936
+          ],
+          "published_tp": 0
+        }
+      },
+      "dataset": {
+        "gt_positive_repos": 16,
+        "cdxgen": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1936
+          ],
+          "published_tp": 0
+        },
+        "trivy": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1936
+          ],
+          "published_tp": 0
+        },
+        "syft": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1936
+          ],
+          "published_tp": 0
+        },
+        "pip_audit": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1936
+          ],
+          "published_tp": 0
+        }
+      },
+      "service": {
+        "gt_positive_repos": 21,
+        "cdxgen": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1546
+          ],
+          "published_tp": 0
+        },
+        "trivy": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1546
+          ],
+          "published_tp": 0
+        },
+        "syft": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1546
+          ],
+          "published_tp": 0
+        },
+        "pip_audit": {
+          "emitted_repos": 0,
+          "tp": 0,
+          "fp": 0,
+          "recall": 0.0,
+          "wilson95": [
+            0.0,
+            0.1546
+          ],
+          "published_tp": 0
+        }
+      }
+    },
+    "identity_emissions": [],
+    "cdxgen_component_types_seen": [
+      "framework",
+      "library"
+    ],
+    "cdxgen_repos_with_nonempty_services": 0,
+    "trivy_result_types_seen": [
+      "bundler",
+      "cargo",
+      "conda-environment",
+      "dockerfile",
+      "helm",
+      "kubernetes",
+      "npm",
+      "pip",
+      "pnpm",
+      "poetry",
+      "uv",
+      "yarn"
+    ],
+    "syft_type_keys_seen": [
+      "",
+      "gem",
+      "github-action",
+      "github-action-workflow",
+      "go-module",
+      "go-module-buildinfo-entry",
+      "java-archive",
+      "javascript-npm-package-lock-entry",
+      "javascript-yarn-lock-entry",
+      "npm",
+      "python",
+      "python-pip-requirements-entry",
+      "python-poetry-lock-entry",
+      "ruby-gemspec",
+      "rust-cargo-lock-entry",
+      "rust-crate"
+    ],
+    "pooled_identity": {
+      "cdxgen": {
+        "tp": 0,
+        "gt": 53,
+        "wilson95": [
+          0.0,
+          0.0676
+        ]
+      },
+      "trivy": {
+        "tp": 0,
+        "gt": 53,
+        "wilson95": [
+          0.0,
+          0.0676
+        ]
+      },
+      "syft": {
+        "tp": 0,
+        "gt": 53,
+        "wilson95": [
+          0.0,
+          0.0676
+        ]
+      },
+      "pip_audit": {
+        "tp": 0,
+        "gt": 53,
+        "wilson95": [
+          0.0,
+          0.0676
+        ]
+      }
+    },
+    "lenient_service_sdk_package_proxy": {
+      "cdxgen": {
+        "repos_listing_provider_sdk": 34,
+        "tp_vs_service_gt": 12,
+        "fp": 22,
+        "recall": 0.5714,
+        "wilson95": [
+          0.3655,
+          0.7553
+        ],
+        "repos": {
+          "Alibaba-NLP/DeepResearch": [
+            "openai"
+          ],
+          "BAI-LAB/MemoryOS": [
+            "openai"
+          ],
+          "DemonDamon/FinnewsHunter": [
+            "anthropic",
+            "openai"
+          ],
+          "FireRedTeam/FireRed-OpenStoryline": [
+            "langchain_openai",
+            "openai"
+          ],
+          "JoshuaC215/agent-service-toolkit": [
+            "anthropic",
+            "google-genai",
+            "langchain-anthropic",
+            "langchain-openai",
+            "openai"
+          ],
+          "NevaMind-AI/memU": [
+            "langchain-openai",
+            "openai"
+          ],
+          "OpenPipe/ART": [
+            "anthropic",
+            "langchain-openai",
+            "openai"
+          ],
+          "RoboTwin-Platform/RoboTwin": [
+            "openai"
+          ],
+          "SmartFlowAI/EmoLLM": [
+            "langchain_openai"
+          ],
+          "ZhuLinsen/daily_stock_analysis": [
+            "openai"
+          ],
+          "bytedance/trae-agent": [
+            "anthropic",
+            "google-genai",
+            "openai"
+          ],
+          "camel-ai/owl": [
+            "anthropic",
+            "mistralai",
+            "openai"
+          ],
+          "cisco-ai-defense/skill-scanner": [
+            "anthropic",
+            "google-genai",
+            "google-generativeai",
+            "openai"
+          ],
+          "coleam00/ai-agents-masterclass": [
+            "langchain-anthropic",
+            "langchain-openai",
+            "openai"
+          ],
+          "daveebbelaar/ai-cookbook": [
+            "openai"
+          ],
+          "evalplus/evalplus": [
+            "anthropic",
+            "google-generativeai",
+            "openai"
+          ],
+          "ezyang/codemcp": [
+            "anthropic",
+            "google-genai"
+          ],
+          "gptme/gptme": [
+            "anthropic",
+            "openai"
+          ],
+          "huggingface/datatrove": [
+            "anthropic",
+            "openai"
+          ],
+          "jingyaogong/minimind": [
+            "openai"
+          ],
+          "jingyaogong/minimind-v": [
+            "openai"
+          ],
+          "johnson7788/MultiAgentPPT": [
+            "google-genai",
+            "openai"
+          ],
+          "langchain-ai/deepagents": [
+            "anthropic",
+            "cohere",
+            "google-genai",
+            "langchain-anthropic",
+            "langchain-openai",
+            "openai"
+          ],
+          "lenML/Speech-AI-Forge": [
+            "openai"
+          ],
+          "letta-ai/letta": [
+            "anthropic",
+            "google-genai",
+            "mistralai",
+            "openai"
+          ],
+          "mlcommons/inference": [
+            "anthropic"
+          ],
+          "plurai-ai/intellagent": [
+            "anthropic",
+            "langchain_openai"
+          ],
+          "stitionai/devika": [
+            "anthropic",
+            "google-generativeai",
+            "mistralai",
+            "openai"
+          ],
+          "tencentmusic/cube-studio": [
+            "openai"
+          ],
+          "web-arena-x/webarena": [
+            "openai"
+          ],
+          "wgsxm/PartCrafter": [
+            "google-genai"
+          ],
+          "xlang-ai/OSWorld": [
+            "anthropic",
+            "google-genai",
+            "google-generativeai",
+            "openai"
+          ],
+          "yichuan-w/LEANN": [
+            "openai"
+          ],
+          "zilliztech/deep-searcher": [
+            "anthropic",
+            "google-genai",
+            "openai"
+          ]
+        }
+      },
+      "trivy": {
+        "repos_listing_provider_sdk": 27,
+        "tp_vs_service_gt": 10,
+        "fp": 17,
+        "recall": 0.4762,
+        "wilson95": [
+          0.2834,
+          0.6763
+        ],
+        "repos": {
+          "Alibaba-NLP/DeepResearch": [
+            "openai"
+          ],
+          "FireRedTeam/FireRed-OpenStoryline": [
+            "langchain_openai",
+            "openai"
+          ],
+          "JoshuaC215/agent-service-toolkit": [
+            "anthropic",
+            "google-genai",
+            "langchain-anthropic",
+            "langchain-openai",
+            "openai"
+          ],
+          "NevaMind-AI/memU": [
+            "openai"
+          ],
+          "OpenPipe/ART": [
+            "anthropic",
+            "langchain-openai",
+            "openai"
+          ],
+          "RoboTwin-Platform/RoboTwin": [
+            "openai"
+          ],
+          "SmartFlowAI/EmoLLM": [
+            "langchain_openai"
+          ],
+          "bytedance/trae-agent": [
+            "anthropic",
+            "google-genai",
+            "openai"
+          ],
+          "camel-ai/owl": [
+            "anthropic",
+            "google-generativeai",
+            "mistralai",
+            "openai"
+          ],
+          "cisco-ai-defense/skill-scanner": [
+            "anthropic",
+            "google-genai",
+            "google-generativeai",
+            "openai"
+          ],
+          "coleam00/ai-agents-masterclass": [
+            "anthropic",
+            "langchain-anthropic",
+            "langchain-openai",
+            "openai"
+          ],
+          "daveebbelaar/ai-cookbook": [
+            "openai"
+          ],
+          "ezyang/codemcp": [
+            "anthropic",
+            "google-genai"
+          ],
+          "gptme/gptme": [
+            "anthropic",
+            "openai"
+          ],
+          "huggingface/datatrove": [
+            "anthropic",
+            "openai"
+          ],
+          "jingyaogong/minimind": [
+            "openai"
+          ],
+          "jingyaogong/minimind-v": [
+            "openai"
+          ],
+          "johnson7788/MultiAgentPPT": [
+            "openai"
+          ],
+          "langchain-ai/deepagents": [
+            "anthropic",
+            "cohere",
+            "google-genai",
+            "langchain-anthropic",
+            "langchain-openai",
+            "openai"
+          ],
+          "letta-ai/letta": [
+            "anthropic",
+            "google-genai",
+            "mistralai",
+            "openai"
+          ],
+          "mlcommons/inference": [
+            "anthropic"
+          ],
+          "plurai-ai/intellagent": [
+            "anthropic",
+            "langchain_openai"
+          ],
+          "tencentmusic/cube-studio": [
+            "openai"
+          ],
+          "web-arena-x/webarena": [
+            "openai"
+          ],
+          "xlang-ai/OSWorld": [
+            "anthropic",
+            "google-genai",
+            "google-generativeai",
+            "openai"
+          ],
+          "yichuan-w/LEANN": [
+            "openai"
+          ],
+          "zilliztech/deep-searcher": [
+            "anthropic",
+            "google-genai",
+            "openai"
+          ]
+        }
+      }
+    }
+  },
+  "T7": {
+    "inputs": [
+      "data/reanalysis_inputs/ecosystem_rows.jsonl",
+      "data/reanalysis_inputs/ecosystem_summary.jsonl",
+      "data/h3_card_code_divergence/full/alias_map.jsonl"
+    ],
+    "generating_script_found": false,
+    "repos": 805,
+    "type_counts": {
+      "infer": 301,
+      "train": 113,
+      "toolkit": 348,
+      "eval": 43
+    },
+    "rows_internally_consistent": true,
+    "pairs": 1238,
+    "divergent": 855,
+    "pair_rate": 0.6906,
+    "pair_wilson95": [
+      0.6643,
+      0.7158
+    ],
+    "published_summary": {
+      "total_pairs": 1238,
+      "divergence_rate": 0.6906,
+      "overall": {
+        "both": 383,
+        "card_only": 375,
+        "code_only": 480,
+        "divergence_rate": 0.6906300484652665
+      }
+    },
+    "card_only": 375,
+    "code_only": 480,
+    "both": 383,
+    "repos_with_any_pair": 197,
+    "repos_with_both_card_and_code_ids": 134,
+    "equal_repo_rate_nonempty": 0.51,
+    "any_divergence_nonempty": {
+      "k": 125,
+      "n": 197,
+      "rate": 0.6345
+    },
+    "any_divergence_all_805": 0.1553,
+    "max_pairs_repo": [
+      154,
+      "transformerlab/transformerlab-app"
+    ],
+    "by_type": {
+      "eval": {
+        "repos": 43,
+        "nonempty": 16,
+        "pairs": 50,
+        "pair_rate": 0.72,
+        "equal_repo_rate_nonempty": 0.6115
+      },
+      "infer": {
+        "repos": 301,
+        "nonempty": 49,
+        "pairs": 407,
+        "pair_rate": 0.7396,
+        "equal_repo_rate_nonempty": 0.3826
+      },
+      "toolkit": {
+        "repos": 348,
+        "nonempty": 78,
+        "pairs": 378,
+        "pair_rate": 0.6772,
+        "equal_repo_rate_nonempty": 0.6201
+      },
+      "train": {
+        "repos": 113,
+        "nonempty": 54,
+        "pairs": 403,
+        "pair_rate": 0.6501,
+        "equal_repo_rate_nonempty": 0.4363
+      }
+    },
+    "unresolved_176_of_736_source": {
+      "file": "data/h3_card_code_divergence/full/alias_map.jsonl",
+      "rows": 736,
+      "resolution_confidence": {
+        "high": 560,
+        "missing": 176
+      },
+      "note": "alias_map covers the n=91 sample's identifiers, not the 805-repo corpus"
+    }
+  },
+  "T8": {
+    "at_cap_repos_by_type": {
+      "infer": 1,
+      "train": 7,
+      "toolkit": 2,
+      "eval": 1
+    },
+    "by_type": {
+      "eval": {
+        "pairs": 124,
+        "code_only": 0.0081,
+        "card_only": 0.879,
+        "pairs_excl_cap": 110,
+        "code_only_excl_cap": 0.0091,
+        "card_only_excl_cap": 0.8727
+      },
+      "infer": {
+        "pairs": 204,
+        "code_only": 0.2451,
+        "card_only": 0.4902,
+        "pairs_excl_cap": 71,
+        "code_only_excl_cap": 0.0141,
+        "card_only_excl_cap": 0.3239
+      },
+      "toolkit": {
+        "pairs": 208,
+        "code_only": 0.0577,
+        "card_only": 0.7692,
+        "pairs_excl_cap": 104,
+        "code_only_excl_cap": 0.0481,
+        "card_only_excl_cap": 0.6731
+      },
+      "train": {
+        "pairs": 312,
+        "code_only": 0.4551,
+        "card_only": 0.2692,
+        "pairs_excl_cap": 69,
+        "code_only_excl_cap": 0.0725,
+        "card_only_excl_cap": 0.3333
+      }
+    }
+  }
+}

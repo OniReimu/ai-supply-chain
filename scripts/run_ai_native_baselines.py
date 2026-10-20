@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Run three AI-native SBOM baselines on Sample-30 (and optionally extended sample)
-to defeat the "classic SBOM tools are a strawman" objection for H4 tool-ranking collapse.
+to compare AI-native and classic SBOM tools for H4 tool-ranking collapse.
 
 Baselines:
   1. hf_metadata_only: parse HF URLs from README, resolve via HF API.
@@ -18,15 +18,15 @@ Output:
   data/ai_native_baselines/tool_coverage_summary_ai_native.json  (class-level summary
     merged-ready with existing pip-audit/syft/cdxgen/trivy summary for unified H4 table)
 
-v2 (2026-04-21 post-codex-review):
-  - FAIL 5: HF_URL_RE rewritten with explicit alternations for /datasets/ /spaces/ /models
-  - FAIL 7: dropped 'evaluation' class from scope (HF cards don't indicate eval artifacts;
+Collection and output safeguards:
+  - HF_URL_RE uses explicit alternations for /datasets/ /spaces/ /models
+  - Excludes 'evaluation' class from scope (HF cards don't indicate eval artifacts;
     uses_cards != evaluation artifacts); add only classes the baselines can actually produce
-  - FAIL 9: HF throttle fixed — 2.0s sleep (30 req/min unauth safe); retry on 429/Retry-After
-  - FAIL 10: de-dup card_only + package_plus_card
-  - FAIL 12: atomic writes via os.replace
-  - WARN 16: urllib.parse.quote on owner/name
-  - WARN 17: max body size cap
+  - HF throttle: 2.0s sleep (30 req/min unauth safe); retry on 429/Retry-After
+  - De-duplicate card_only + package_plus_card
+  - Atomic writes via os.replace
+  - urllib.parse.quote on owner/name
+  - Max body size cap
 
 Usage:
   export HF_TOKEN=...   # optional; unauth limited to ~30 req/min
@@ -53,7 +53,7 @@ GH_CACHE_DIR = PROJECT_ROOT / "data" / "h1_repo_typing_v1" / "github_cache"
 OUT_DIR = PROJECT_ROOT / "data" / "h4_ai_native_baselines"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-# FAIL 5 fix: explicit alternations. Three forms:
+# Explicit alternations. Three forms:
 #   https://huggingface.co/datasets/{owner}/{name}
 #   https://huggingface.co/spaces/{owner}/{name}
 #   https://huggingface.co/{owner}/{name}            (model, default)
@@ -76,22 +76,22 @@ HF_ECOSYSTEM_PACKAGES = {
     "timm",
 }
 
-# FAIL 7: only classes the baselines can actually produce signal for.
+# Only classes the baselines can actually produce signal for.
 # 'evaluation' removed (HF cards don't declare evaluation artifacts; our Tier B
 # 'uses_cards' tracks card-observability not evaluation-artifact presence).
 CLASSES = ["package", "model", "dataset", "service", "runtime", "workflow"]
 
-# WARN 17: max body size
+# Max body size
 MAX_BODY_BYTES = 2 * 1024 * 1024  # 2 MiB — enough for any reasonable README / card
 
-# Throttle state (FAIL 9): default 2.0s for unauthenticated (~30 req/min).
+# Throttle state: default 2.0s for unauthenticated (~30 req/min).
 # With HF_TOKEN drop to 0.1s (~600 req/min, still under 1000/min authenticated cap).
 HF_THROTTLE_UNAUTH = 2.0
 HF_THROTTLE_AUTH = 0.1
 
 
 def atomic_write_json(path: Path, obj):
-    """FAIL 12 fix: write via tmp + os.replace."""
+    """Write via tmp + os.replace."""
     tmp = path.with_suffix(path.suffix + ".tmp")
     with open(tmp, "w") as f:
         json.dump(obj, f, indent=2 if not str(path).endswith(".jsonl") else None)
@@ -136,7 +136,7 @@ def api_get(url, token=None, accept="application/json", timeout=20):
 
 
 def hf_api_get_with_retry(url, token=None, max_retries=3):
-    """FAIL 9 fix: honor 429 Retry-After with bounded retries."""
+    """Honor 429 Retry-After with bounded retries."""
     for attempt in range(max_retries + 1):
         status, body, headers = api_get(url, token=token)
         if status == 429:
@@ -230,9 +230,9 @@ def extract_hf_urls(text):
 def resolve_hf(kind_hint, owner, name, token=None):
     """Query HF API. Returns dict with kind in {model, dataset, space, ambiguous, missing}.
 
-    W6 fix: explicit kind-hint handling; spaces returned as 'space' (not auto-resolved to model/dataset).
+    Explicit kind-hint handling; spaces returned as 'space' (not auto-resolved to model/dataset).
     """
-    # URL-encode (WARN 16)
+    # URL-encode
     owner_q = urllib.parse.quote(owner, safe="")
     name_q = urllib.parse.quote(name, safe="") if name else ""
     hf_id = f"{owner_q}/{name_q}" if name_q else owner_q
@@ -324,7 +324,7 @@ def extract_packages_from_repo(full_name):
 
 
 def compute_all_baselines(full_name, readme_text, resolve_cache, token=None):
-    """FAIL 10 fix: compute card resolution ONCE per repo; derive all baselines from it."""
+    """Compute card resolution ONCE per repo; derive all baselines from it."""
     urls = extract_hf_urls(readme_text)
     resolved = resolve_all_hf_urls(urls, token, resolve_cache)
 
@@ -460,7 +460,7 @@ def main():
             elapsed = time.time() - t0
             print(f"[{i}/{len(sample_repos)}] {full_name} done  elapsed={int(elapsed)}s")
 
-    # Atomic writes (FAIL 12)
+    # Atomic writes
     out_path = OUT_DIR / f"results_by_repo{args.out_suffix}.jsonl"
     atomic_write_jsonl(out_path, [{"full_name": fn, **d} for fn, d in results_by_repo.items()])
     print(f"Wrote per-repo results: {out_path}")

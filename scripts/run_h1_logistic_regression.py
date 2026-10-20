@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-H1 logistic regression per pre-registered plan (docs/h1_inferential_plan.md).
+H1 logistic regression with pre-specified outcomes and predictors.
 
 Model family: binary logistic regression, one model per outcome.
 
@@ -198,7 +198,7 @@ def main():
     results["deviations_from_plan"] = [
         "Dropped log_contributor_count predictor — not available in Tier B metadata",
         "Dropped is_org_owned predictor — owner type not captured by crawler",
-        "These deviations recorded in docs/h1_inferential_plan.md §9 Deviations log",
+        "These deviations concern predictor availability in the collected metadata",
     ]
 
     out_path = OUT_DIR / "regression_report.json"

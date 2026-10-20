@@ -25,7 +25,7 @@ CMAP = LinearSegmentedColormap.from_list(
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 22, "figure.facecolor": "white",
                      "axes.facecolor": "white"})
 
-AITYPES = {"training", "inference", "toolkit", "evaluation"}
+AITYPES = {"train", "infer", "toolkit", "eval"}
 # order: identity triad (model,dataset,card) | service | exec-context (runtime,workflow) | package
 COLS = ["uses_models", "uses_datasets", "uses_cards", "uses_services", "uses_runtime", "uses_workflows", "uses_packages"]
 LAB = ["model", "dataset", "card", "service", "runtime", "workflow", "package"]
@@ -69,8 +69,9 @@ for p in (2.5, 3.5, 5.5):
 cbar = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.02)
 cbar.set_label("co-occurrence lift", fontsize=20)
 fig.tight_layout()
-out = ROOT / "paper/figures/cooccurrence"; out.mkdir(exist_ok=True)
-fig.savefig(out / "figure.pdf", bbox_inches="tight"); fig.savefig(out / "figure.png", dpi=150, bbox_inches="tight")
+out = ROOT / "paper/figures/cooccurrence"; out.mkdir(parents=True, exist_ok=True)
+fig.savefig(out / "figure.pdf", bbox_inches="tight", metadata={"CreationDate": None, "ModDate": None})
+fig.savefig(out / "figure.png", dpi=150, bbox_inches="tight")
 print(f"n={n}  saved {out}/figure.pdf")
 print("identity triad lifts: model-dataset", round(lift[0,1],2), "model-card", round(lift[0,2],2), "dataset-card", round(lift[1,2],2))
 print("service decoupled: service-model", round(lift[3,0],2), "service-card", round(lift[3,2],2))

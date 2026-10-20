@@ -43,7 +43,7 @@ MODES: dict[str, dict[str, object]] = {
         "collect_args": ["--max-source-files", "12", "--max-hf-items", "3"],
     },
     "cap25": {
-        # 2026-04-22 H2 elevation: 5-point non-plateau trajectory (Cap 12 -> 25 -> 50 -> 100 -> no-cap)
+        # H2 scan budgets: 5-point non-plateau trajectory (Cap 12 -> 25 -> 50 -> 100 -> no-cap)
         "label": "Cap=25/10",
         "collect_args": ["--max-source-files", "25", "--max-hf-items", "10"],
     },

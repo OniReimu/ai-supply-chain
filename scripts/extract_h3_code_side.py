@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-H3 code-side extraction (protocol §2.2, pilot v0.1).
+H3 code-side extraction (protocol §2.2).
 
 Strategy: reshape Tier B file_signals rather than re-run AST (Tier B already ran
 a code scan on the 1000 repos; repeating it for H3 would rerun Tier A/B, which is
@@ -39,7 +39,7 @@ TIER_B_RAW_DIR = PROJECT_ROOT / "data" / "tier_b" / "raw_repos_round12_full"
 
 TEST_RE = re.compile(r"(^|/)(tests?|test_|conftest\.py$)|_test\.py$")
 EXAMPLE_RE = re.compile(r"(^|/)(examples?|demo|demos|notebooks?|samples?)(/|$)")
-# Codex fix #7: drop `legacy` — protocol §2.2 only excludes wrappers/** and compat/**
+# Protocol §2.2 excludes wrappers/** and compat/**; legacy paths remain in scope
 WRAPPER_RE = re.compile(r"(^|/)(wrappers?|compat)(/|$)")
 WORKFLOW_RE = re.compile(r"^\.github/workflows/")
 DOC_EXTS = (".md", ".mdx", ".rst", ".txt", ".html")

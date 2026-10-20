@@ -188,7 +188,7 @@ def openrouter_chat(
     headers = {
         "Authorization": f"Bearer {api_key}",
         "Content-Type": "application/json",
-        "HTTP-Referer": "https://local.ai-supply-chain.paper",
+        "HTTP-Referer": "https://example.invalid",
         "X-Title": "ai-supply-chain-llm-triangulation",
     }
 
@@ -347,7 +347,7 @@ def main() -> None:
     env = load_env(PROJECT_DIR.parent / ".env")
     api_key = env.get("OPENROUTER_API_KEY")
     if not api_key:
-        raise RuntimeError("OPENROUTER_API_KEY not found in vibe_paper/.env")
+        raise RuntimeError("OPENROUTER_API_KEY not found in the configured environment file")
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     TABLE_DIR.mkdir(parents=True, exist_ok=True)

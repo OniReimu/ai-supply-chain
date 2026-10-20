@@ -3,8 +3,7 @@
 Extended non-AI control analysis (n=97) — compare AI corpus (Tier B 1000)
 vs non-AI Python OSS (manual30 + expansion67).
 
-Purpose: upgrade H1 claim from "within AI corpus" scope to AI-vs-generic
-comparative claim. Tests whether workflow/runtime dominance and the 4-type
+Purpose: compare AI and generic OSS repositories. Tests whether workflow/runtime dominance and the 4-type
 inversion pattern are AI-specific or general-OSS phenomena.
 
 Inputs:

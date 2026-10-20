@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-R9 (reviewer Q8): does a detected "service" reflect mere SDK presence or actual
+Does a detected "service" reflect mere SDK presence or actual
 provider usage (client construction / invoked inference)?
 
 The extractor flags a service from an SDK import alone (github_hf_crawler.py:544).

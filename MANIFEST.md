@@ -35,7 +35,7 @@ in the paper. The **frozen snapshot** used for every result in the paper is the 
 data already included* in `data/` (e.g., `tier_b/derived_round12_full/repo_metrics.jsonl`,
 the card–code pairs and labels, the tool-recall metrics). To reproduce the paper's numbers
 exactly, run the analysis on the included derived data (see `README.md` §4); the manifest
-is provided so reviewers can re-fetch the raw repositories and re-run the full pipeline
+is provided so readers can re-fetch the raw repositories and re-run the full pipeline
 (`README.md` §5) if desired.
 
 ## Scope

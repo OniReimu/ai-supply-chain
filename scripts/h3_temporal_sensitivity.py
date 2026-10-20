@@ -2,8 +2,8 @@
 """
 H3 temporal alignment sensitivity (protocol §5).
 
-Pre-empt the attack: "Card-code divergence may be caused by card revisions
-happening AFTER the repo was last updated, not by genuine disagreement."
+Assess whether card-code divergence reflects card updates after the repository
+was last updated rather than disagreement between contemporaneous artifacts.
 
 Protocol:
   1. For each card, use `card_last_modified` (already captured).

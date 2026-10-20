@@ -20,7 +20,7 @@
       "workflow",
       "evaluation"
     ],
-    "note": "Scope claim (Codex R3): 'observed collapse on validated Sample-30 with CIs', not ecosystem-wide ranking. n=30 sample; evaluation class added from AI-native baselines only (classic SBOM tools don't emit evaluation artifacts by design)."
+    "note": "Scope claim: 'observed collapse on validated Sample-30 with CIs', not ecosystem-wide ranking. n=30 sample; evaluation class added from AI-native baselines only (classic SBOM tools don't emit evaluation artifacts by design)."
   },
   "cells": {
     "package": {

@@ -3,10 +3,10 @@
 Runs pip-audit / syft / cdxgen / trivy on the typed-100 stratified sample
 (25 train + 25 infer + 25 toolkit + 25 eval). Outputs per-tool JSONL and
 a combined detection summary; ground-truth recall computed separately
-in Phase 3 once LLM-A/B/C triangulation labels are available.
+using LLM-A/B/C triangulation labels.
 
 Resume-safe: existing JSONL rows are reused; only missing repos are run.
-Repos clone to /tmp/h4_typed100_repos/ to avoid iCloud sync.
+Repos clone to the temporary directory /tmp/h4_typed100_repos/.
 """
 from __future__ import annotations
 

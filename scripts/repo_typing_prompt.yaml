@@ -1,11 +1,11 @@
 # Frozen repo-typing prompt for H1 stratified analysis
-# Version: v2 (2026-04-21, post codex-review)
-# Rubric: docs/repo_typing_rubric.md (hash to be recorded in run_metadata.json)
+# Frozen: 2026-04-21
+# Rubric: decision tree and examples below
 # Model: claude-opus-4-7
 # Temperature: 0
 # Max output tokens: 600
 #
-# DO NOT MODIFY MID-RUN. Changes require rubric revision + full re-classification.
+# Use the same rubric for all repositories in a classification run.
 
 model: claude-opus-4-7
 temperature: 0

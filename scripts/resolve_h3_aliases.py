@@ -123,11 +123,10 @@ def atomic_write_json(path: Path, obj):
 def canonicalize_id(raw: str) -> str:
     """Strip whitespace + trailing slash. Does NOT lowercase.
 
-    Codex fix #8: HF IDs are case-sensitive (e.g., `meta-llama/Llama-2-7b` vs
+    HF IDs are case-sensitive (e.g., `meta-llama/Llama-2-7b` vs
     `meta-llama/Llama-2-7B` resolve differently on the hub); lowercasing would
     introduce false-positive aliases. Canonical case is obtained from HF API
     response `.id` (step 2 of resolve()), not from text normalization.
-    Previous docstring claimed lowercase — that was wrong and has been removed.
     """
     if not isinstance(raw, str):
         return ""
@@ -183,9 +182,8 @@ def resolve(
 ) -> dict:
     """Resolve a single observed ID. Returns alias-map record.
 
-    Codex fix #3: base_model traversal does BFS over ALL unique parents up to
-    3 hops (previously followed only base_models[0], losing alternate parents
-    on list-valued base_model fields).
+    base_model traversal does BFS over ALL unique parents up to
+    3 hops, including alternate parents on list-valued base_model fields.
     """
     canonical = canonicalize_id(observed_id)
     alias_chain = [canonical]
@@ -290,7 +288,7 @@ def collect_unique_ids(card_side_path: Path, code_side_path: Path) -> list[tuple
 def detect_mirror_candidates(canonical: str, all_ids: set[str]) -> list[str]:
     """Find other IDs with same name suffix but different org.
 
-    Codex fix #4: compare against all observed IDs (resolved OR unresolved) —
+    Compare against all observed IDs (resolved OR unresolved) —
     `missing` IDs may be deleted/private artifacts whose mirrors now exist
     under a different org; flagging those is exactly §2.3 step 3's purpose.
     """
@@ -338,7 +336,7 @@ def main():
         rec = resolve(aid, atype, token, cache, throttle)
         records.append(rec)
 
-    # Codex fix #4: mirror detection applies to ALL records (including missing).
+    # Mirror detection applies to ALL records (including missing).
     # Pool = union of observed IDs + successfully resolved canonical IDs.
     all_ids = {r["canonical_id"] for r in records}
     all_ids |= {r["observed_id"] for r in records}

@@ -1,7 +1,7 @@
 """Online full-resolution pip-audit sensitivity pass on the fixed 30-repo sample.
 
 Purpose:
-  Address reviewer concern that the main baseline uses offline dry-run + pinned
+  Compare against the main baseline's offline dry-run + pinned
   subset. This script re-runs pip-audit in an online/full-resolution setting
   on the same fixed stratified 30-repo sample and emits:
     - per-repo run logs

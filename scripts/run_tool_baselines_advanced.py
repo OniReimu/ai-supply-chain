@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-R1.2 advanced-flag negative control (internal review Q1/W-E3).
+Advanced-flag negative control.
 
 Re-runs the classic SBOM tools on the cached Sample-30 repos with their
 *strongest* feature flags enabled, to refute the "underconfigured baseline"

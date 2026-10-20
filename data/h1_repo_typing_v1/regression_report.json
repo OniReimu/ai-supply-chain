@@ -448,6 +448,6 @@
   "deviations_from_plan": [
     "Dropped log_contributor_count predictor \u2014 not available in Tier B metadata",
     "Dropped is_org_owned predictor \u2014 owner type not captured by crawler",
-    "These deviations recorded in docs/h1_inferential_plan.md \u00a79 Deviations log"
+    "These deviations concern predictor availability in the collected metadata"
   ]
 }

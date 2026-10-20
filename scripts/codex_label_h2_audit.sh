@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Submit H2 precision audit items to codex exec for annotation.
-# All token cost is external (OpenAI API), not Claude session.
+# Annotation requires API access through the Codex CLI.
 # Usage: bash scripts/codex_label_h2_audit.sh
 
 set -euo pipefail
@@ -13,7 +13,7 @@ LOG="$ROOT/data/h2_precision_audit/codex_exec.log"
 # Build the labeling prompt with all 120 items inline
 PROMPT_FILE=$(mktemp)
 cat > "$PROMPT_FILE" <<'PROMPT_HEADER'
-You are annotating artifact-extraction precision for an ICSE paper on AI supply
+You are annotating artifact-extraction precision for a study on AI supply
 chain observability. For each "marginal discovery" (artifact that was detected
 under a looser scan budget but not under a tighter one), decide whether the
 detected artifact_id is a VALID instance of the stated artifact_class.

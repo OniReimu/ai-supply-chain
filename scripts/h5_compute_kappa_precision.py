@@ -205,7 +205,7 @@ def main() -> None:
         else:
             consensus[k] = "TERMINAL_DISAGREE"
 
-    # Load extractor flags (= ground truth from Phase 3)
+    # Load extractor flags for comparison with annotator labels
     evidence = []
     with (DATA_DIR / "inputs" / "evidence.jsonl").open() as fh:
         for line in fh:

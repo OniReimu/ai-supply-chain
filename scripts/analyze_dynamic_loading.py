@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-V2 (reviewer 2, C2a): quantify dynamic/config-driven loading, the ceiling on any
+Quantify dynamic/config-driven loading, the ceiling on any
 static extractor. AST-parses the full source of the cached Sample-30 repos and
 classifies every from_pretrained(...) / load_dataset(...) call site by its first
 argument:

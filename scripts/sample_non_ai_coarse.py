@@ -1,15 +1,13 @@
 #!/usr/bin/env python3
 """
-Phase-2 non-AI coarse pass: take ALL remaining post-filter non-AI candidates
+Non-AI coarse pass: take ALL remaining post-filter non-AI candidates
 (excluding already-crawled manual-30 + expansion-70 = 99) and prep a coarse
 scan list for `collect-batch --skip-hf-enrichment`.
 
 Goal: grow non-AI coarse sample from n=99 (validated) to n~365
-(coarse-but-filtered), strengthening AI-vs-generic comparison against
-"sample size" reviewer attacks.
+(coarse-but-filtered) for an AI-vs-generic comparison.
 
-Also applies an updated filter that catches `paddle` (missed before and
-leaked PaddleDetection).
+Also applies a filter that catches `paddle`, including PaddleDetection.
 
 Output:
   data/non_ai_control/coarse/non_ai_repos_coarse.txt  (uncrawled subset)
@@ -39,7 +37,7 @@ def load_pool():
 def load_filters():
     with open(MANIFEST) as f:
         m = json.load(f)
-    # Add `paddle` to name_bad_tokens — previously missed (PaddleDetection leak)
+    # Filter `paddle` in name_bad_tokens (including PaddleDetection)
     name_bad = [t.lower() for t in m["name_bad_tokens"]] + ["paddle"]
     return {
         "ai_terms": [t.lower() for t in m["ai_terms"]] + ["paddle"],
@@ -110,7 +108,7 @@ def main():
             continue
         survived.append(r)
 
-    # Sort by stars descending (consistent with earlier design)
+    # Sort by stars descending
     survived.sort(key=lambda r: -r["stargazers_count"])
 
     # Exclude already-crawled

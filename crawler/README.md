@@ -9,8 +9,6 @@ It is intentionally:
 - Firecrawl-enabled for webpage collection,
 - and focused on dependency-bearing artifacts rather than arbitrary web scraping.
 
-For the ICSE redesign, the main-study path should use uncapped collection plus typed dependency-edge export rather than the older shallow pilot defaults.
-
 ## What It Does
 
 The current scaffold can:

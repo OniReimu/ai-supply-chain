@@ -2,17 +2,16 @@
 """
 Fetch README + root-dir listing for all Tier B repos for H1 repo-typing.
 
-v2 (2026-04-21 post-codex-review):
-  - FAIL 1: honor 429 + Retry-After + primary rate-limit sleep-until-reset
-  - FAIL 11: atomic cache writes (tmp + os.replace); validate JSON on load
-  - FAIL 14: retryable transport failures NOT cached as terminal; transient errors retried
-  - WARN 2: use application/vnd.github.raw (documented media type for /readme)
-  - WARN 16: URL-encode owner/name
-  - WARN 17: cap response body size
+Collection safeguards:
+  - Honor 429 + Retry-After + primary rate-limit sleep-until-reset
+  - Atomic cache writes (tmp + os.replace); validate JSON on load
+  - Retryable transport failures NOT cached as terminal; transient errors retried
+  - Use application/vnd.github.raw (documented media type for /readme)
+  - URL-encode owner/name
+  - Cap response body size
 
 Usage:
     GITHUB_TOKEN=xxx python3 scripts/fetch_readme_for_typing.py
-    # or: export from vibe_paper/.env
 
 Cache: data/repo_typing_v1/github_cache/{owner}__{name}.json
 Resume: corrupted / transient-error entries are retried on next run.
@@ -32,10 +31,10 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 TIER_B_METRICS = PROJECT_ROOT / "data" / "tier_b" / "derived_round12_full" / "repo_metrics.jsonl"
 CACHE_DIR = PROJECT_ROOT / "data" / "h1_repo_typing_v1" / "github_cache"
 
-# WARN 17: response body cap
+# Response body cap
 MAX_BODY_BYTES = 2 * 1024 * 1024  # 2 MiB
 
-# Retry policy (FAIL 1, FAIL 14)
+# Retry policy
 MAX_RETRIES = 3
 RETRYABLE_HTTP = {429, 500, 502, 503, 504}
 TRANSIENT_STATUS = {-1}  # network exception
@@ -46,7 +45,7 @@ RATE_LIMIT_MIN_REMAINING = 100  # sleep until reset if below
 
 
 def atomic_write_json(path: Path, obj):
-    """FAIL 11 fix: write via tmp + os.replace so partial writes don't leave corrupt files."""
+    """Write via tmp + os.replace so partial writes don't leave corrupt files."""
     tmp = path.with_suffix(path.suffix + ".tmp")
     with open(tmp, "w") as f:
         json.dump(obj, f)
@@ -103,7 +102,7 @@ def api(url, token, accept="application/vnd.github+json", timeout=30):
 
 
 def api_with_retry(url, token, accept="application/vnd.github+json"):
-    """FAIL 1 + FAIL 14 fix: retry on 429/5xx/network; honor Retry-After; sleep-until-reset on primary exhaustion."""
+    """Retry on 429/5xx/network; honor Retry-After; sleep-until-reset on primary exhaustion."""
     for attempt in range(MAX_RETRIES + 1):
         status, headers, body = api(url, token, accept=accept)
 
@@ -166,7 +165,7 @@ def fetch_one(owner, name, token):
     }
     all_terminal = True
 
-    # README (raw media type per WARN 2)
+    # README (raw media type)
     status, headers, body, terminal = api_with_retry(
         f"https://api.github.com/repos/{owner_q}/{name_q}/readme",
         token,
@@ -243,7 +242,7 @@ def fetch_one(owner, name, token):
     return out, all_terminal
 
 
-# WARN 16: validate repo identifier (GitHub owner/name charset)
+# Validate repo identifier (GitHub owner/name charset)
 VALID_IDENT_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9\-._]{0,99}$")
 
 

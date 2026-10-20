@@ -2,9 +2,8 @@
 """
 H3 divergence mechanism + alias/canonicalization sensitivity analysis.
 
-Answers internal-review items R3 (Q3/W-T1: is divergence a static-analysis
-artifact of missed dynamic/config-driven loading?) and R4 (Q4/W-T2: how
-sensitive is divergence to alias hop-depth and canonicalization?).
+Measures whether divergence reflects missed dynamic/config-driven loading
+and how sensitive it is to alias hop-depth and canonicalization.
 
 Inputs (existing, from the H3 pipeline):
   data/h3_card_code_divergence/full/labels_final.csv
@@ -28,7 +27,7 @@ def main():
     pairs = [json.loads(l) for l in open(BASE / "pairs.jsonl")]
     N = len(rows)
 
-    # --- R3: mechanism decomposition of the divergent (missing) pairs ---
+    # --- Mechanism decomposition of the divergent (missing) pairs ---
     sub = collections.Counter(r["sub_label"] for r in rows if r["label"] == "missing")
     mech = {
         "over_declaration": sub.get("card_only", 0),            # card declares, code unused
@@ -43,7 +42,7 @@ def main():
     # the residual divergence floor is:
     floor = (diverge - mech["over_declaration"]) / N
 
-    # --- R4: alias hop-depth sensitivity (recompute agreement per depth) ---
+    # --- Alias hop-depth sensitivity (recompute agreement per depth) ---
     # IMPORTANT: pairs.jsonl stores alias_chain as a sorted set-UNION of both
     # sides (build_h3_pairs.py:192), so it is NOT an ordered hop chain and must
     # not be truncated for a depth window. The ordered per-id chains live in

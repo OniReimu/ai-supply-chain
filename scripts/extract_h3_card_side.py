@@ -159,11 +159,11 @@ def extract_card_fields(hf_data: dict) -> dict:
             "card_last_modified": None,
         }
 
-    # Codex fix #5: coerce non-dict cardData to {} (avoids AttributeError on malformed cards)
+    # Coerce non-dict cardData to {} (avoids AttributeError on malformed cards)
     card_data = hf_data.get("cardData")
     if not isinstance(card_data, dict):
         card_data = {}
-    # Codex fix #9: `tags` stays in cache / not persisted to card_side.jsonl output.
+    # `tags` stays in cache / not persisted to card_side.jsonl output.
     tags = hf_data.get("tags") or []
 
     declared_datasets = []
@@ -190,7 +190,7 @@ def extract_card_fields(hf_data: dict) -> dict:
             if not isinstance(results, list):
                 continue
             for r in results:
-                # Codex fix #6: guard results[*] + dataset shape before attribute access
+                # Guard results[*] + dataset shape before attribute access
                 if not isinstance(r, dict):
                     continue
                 ds_obj = r.get("dataset")
@@ -207,7 +207,7 @@ def extract_card_fields(hf_data: dict) -> dict:
     # lastModified: top-level HF API field on model/dataset repo_info
     card_last_modified = hf_data.get("lastModified") or hf_data.get("last_modified")
 
-    # Codex fix #9: `tags` removed from output (HF-API-specific leak; kept in hf_cache.json only)
+    # `tags` omitted from output (HF-API-specific leak; kept in hf_cache.json only)
     return {
         "_resolution_status": "ok",
         "declared_datasets": sorted(set(declared_datasets)),
