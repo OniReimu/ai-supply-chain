@@ -1,0 +1,4 @@
+[core]
+	hooksPath = /dev/null
+[safe]
+	directory = /src

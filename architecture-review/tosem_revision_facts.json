@@ -1,0 +1,3939 @@
+{
+  "generator_script": "paper/tosem/scripts/compute_revision_stats.py",
+  "item1_subjects_and_attrition": {
+    "sources": [
+      "data/v2/exp005_study/selected/study.repositories.json",
+      "data/v2/seart_frame/seart_python_stars10.raw",
+      "data/v2/exp005_study_analysis/repos89.txt",
+      "data/v2/exp005_study_analysis/inputs/exclusions.json",
+      "data/v2/exp005_study_analysis/reference.lock.json",
+      "data/v2/exp005_study_analysis/reference/sites.json",
+      "data/v2/exp005_local/study-1/aibomgen-cli_default/<repo>/src"
+    ],
+    "counts": {
+      "screen_positive_total": 97,
+      "analysed": 89,
+      "missing_total": 8,
+      "missing_by_kind": {
+        "annotation_failure": 6,
+        "apfs_materialisation_failure": 1,
+        "checkout_failure": 1
+      }
+    },
+    "analysed_89_categorical": {
+      "star_bands": {
+        "[10,100)": 64,
+        "[100,inf)": 25
+      },
+      "last_commit_years": {
+        "2017": 1,
+        "2018": 1,
+        "2019": 2,
+        "2020": 4,
+        "2021": 3,
+        "2022": 7,
+        "2023": 5,
+        "2024": 11,
+        "2025": 23,
+        "2026": 32
+      },
+      "created_years": {
+        "2016": 2,
+        "2017": 4,
+        "2018": 2,
+        "2019": 5,
+        "2020": 4,
+        "2021": 4,
+        "2022": 8,
+        "2023": 14,
+        "2024": 16,
+        "2025": 20,
+        "2026": 10
+      },
+      "top_licenses": {
+        "MIT License": 31,
+        "(none)": 25,
+        "Apache License 2.0": 19,
+        "Other": 5,
+        "GNU General Public License v3.0": 4,
+        "Mozilla Public License 2.0": 2,
+        "Creative Commons Attribution 4.0 International": 1,
+        "GNU Affero General Public License v3.0": 1,
+        "GNU Lesser General Public License v3.0": 1
+      },
+      "archived_count": 0,
+      "primary_library_strata": {
+        "other": 21,
+        "sentence-transformers/peft": 15,
+        "transformers": 22,
+        "datasets": 25,
+        "diffusers": 6
+      }
+    },
+    "attrition_89_vs_8": {
+      "stars": {
+        "analysed_89": {
+          "n": 89,
+          "min": 10.0,
+          "q1": 15.0,
+          "median": 33.0,
+          "q3": 111.0,
+          "iqr": 96.0,
+          "max": 8829.0,
+          "mean": 196.28
+        },
+        "missing_8": {
+          "n": 8,
+          "min": 10.0,
+          "q1": 10.75,
+          "median": 41.5,
+          "q3": 109.75,
+          "iqr": 99.0,
+          "max": 9056.0,
+          "mean": 1181.88
+        },
+        "mann_whitney_u": {
+          "u_group1": 402.5,
+          "u_group2": 309.5,
+          "u_min": 309.5,
+          "z": 0.6036,
+          "p_value_two_sided": 0.546083,
+          "cliffs_delta_missing_minus_analysed": -0.1306
+        }
+      },
+      "size_kb": {
+        "analysed_89": {
+          "n": 89,
+          "min": 40.0,
+          "q1": 360.0,
+          "median": 3199.0,
+          "q3": 26261.0,
+          "iqr": 25901.0,
+          "max": 976811.0,
+          "mean": 42991.02
+        },
+        "missing_8": {
+          "n": 8,
+          "min": 1492.0,
+          "q1": 4107.75,
+          "median": 5294.0,
+          "q3": 29918.0,
+          "iqr": 25810.25,
+          "max": 133758.0,
+          "mean": 32463.12
+        },
+        "mann_whitney_u": {
+          "u_group1": 281.0,
+          "u_group2": 431.0,
+          "u_min": 281.0,
+          "z": 0.977,
+          "p_value_two_sided": 0.32857,
+          "cliffs_delta_missing_minus_analysed": 0.2107
+        }
+      },
+      "commits": {
+        "analysed_89": {
+          "n": 89,
+          "min": 1.0,
+          "q1": 12.0,
+          "median": 38.0,
+          "q3": 147.0,
+          "iqr": 135.0,
+          "max": 5793.0,
+          "mean": 201.06
+        },
+        "missing_8": {
+          "n": 8,
+          "min": 4.0,
+          "q1": 24.75,
+          "median": 63.5,
+          "q3": 402.0,
+          "iqr": 377.25,
+          "max": 1533.0,
+          "mean": 324.62
+        },
+        "mann_whitney_u": {
+          "u_group1": 295.0,
+          "u_group2": 417.0,
+          "u_min": 295.0,
+          "z": 0.7935,
+          "p_value_two_sided": 0.427476,
+          "cliffs_delta_missing_minus_analysed": 0.1713
+        }
+      },
+      "contributors": {
+        "analysed_89": {
+          "n": 89,
+          "min": 0.0,
+          "q1": 1.0,
+          "median": 2.0,
+          "q3": 3.0,
+          "iqr": 2.0,
+          "max": 158.0,
+          "mean": 5.0
+        },
+        "missing_8": {
+          "n": 8,
+          "min": 1.0,
+          "q1": 1.75,
+          "median": 2.0,
+          "q3": 3.0,
+          "iqr": 1.25,
+          "max": 17.0,
+          "mean": 3.88
+        },
+        "mann_whitney_u": {
+          "u_group1": 300.5,
+          "u_group2": 411.5,
+          "u_min": 300.5,
+          "z": 0.7511,
+          "p_value_two_sided": 0.452611,
+          "cliffs_delta_missing_minus_analysed": 0.1559
+        }
+      },
+      "seart_code_lines": {
+        "analysed_89": {
+          "n": 89,
+          "min": 234.0,
+          "q1": 3083.0,
+          "median": 6735.0,
+          "q3": 18205.0,
+          "iqr": 15122.0,
+          "max": 583819.0,
+          "mean": 42448.22
+        },
+        "missing_8": {
+          "n": 8,
+          "min": 8387.0,
+          "q1": 27465.25,
+          "median": 40899.5,
+          "q3": 94305.0,
+          "iqr": 66839.75,
+          "max": 332026.0,
+          "mean": 91273.88
+        },
+        "mann_whitney_u": {
+          "u_group1": 125.0,
+          "u_group2": 587.0,
+          "u_min": 125.0,
+          "z": 3.0228,
+          "p_value_two_sided": 0.002505,
+          "cliffs_delta_missing_minus_analysed": 0.6489
+        }
+      },
+      "seart_py_code_lines": {
+        "analysed_89": {
+          "n": 89,
+          "min": 141.0,
+          "q1": 1978.0,
+          "median": 4996.0,
+          "q3": 13394.0,
+          "iqr": 11416.0,
+          "max": 201267.0,
+          "mean": 14998.4
+        },
+        "missing_8": {
+          "n": 8,
+          "min": 7859.0,
+          "q1": 9275.25,
+          "median": 15928.0,
+          "q3": 34824.25,
+          "iqr": 25549.0,
+          "max": 78681.0,
+          "mean": 27717.5
+        },
+        "mann_whitney_u": {
+          "u_group1": 146.0,
+          "u_group2": 566.0,
+          "u_min": 146.0,
+          "z": 2.7474,
+          "p_value_two_sided": 0.006007,
+          "cliffs_delta_missing_minus_analysed": 0.5899
+        }
+      },
+      "tracked_files": {
+        "analysed_89": {
+          "n": 89,
+          "min": 1.0,
+          "q1": 15.0,
+          "median": 39.0,
+          "q3": 88.0,
+          "iqr": 73.0,
+          "max": 2146.0,
+          "mean": 117.65
+        },
+        "missing_8": {
+          "n": 8,
+          "min": 29.0,
+          "q1": 51.0,
+          "median": 109.0,
+          "q3": 179.5,
+          "iqr": 128.5,
+          "max": 474.0,
+          "mean": 153.38
+        },
+        "mann_whitney_u": {
+          "u_group1": 193.0,
+          "u_group2": 519.0,
+          "u_min": 193.0,
+          "z": 2.1314,
+          "p_value_two_sided": 0.033056,
+          "cliffs_delta_missing_minus_analysed": 0.4579
+        }
+      },
+      "tracked_py_files": {
+        "analysed_89": {
+          "n": 89,
+          "min": 1.0,
+          "q1": 15.0,
+          "median": 39.0,
+          "q3": 88.0,
+          "iqr": 73.0,
+          "max": 2145.0,
+          "mean": 116.47
+        },
+        "missing_8": {
+          "n": 8,
+          "min": 29.0,
+          "q1": 51.0,
+          "median": 97.0,
+          "q3": 175.75,
+          "iqr": 124.75,
+          "max": 474.0,
+          "mean": 149.75
+        },
+        "mann_whitney_u": {
+          "u_group1": 194.0,
+          "u_group2": 518.0,
+          "u_min": 194.0,
+          "z": 2.1182,
+          "p_value_two_sided": 0.034159,
+          "cliffs_delta_missing_minus_analysed": 0.4551
+        }
+      },
+      "tracked_bytes": {
+        "analysed_89": {
+          "n": 89,
+          "min": 23582.0,
+          "q1": 694864.0,
+          "median": 3170209.0,
+          "q3": 12827335.0,
+          "iqr": 12132471.0,
+          "max": 240827562.0,
+          "mean": 18594903.38
+        },
+        "missing_8": {
+          "n": 8,
+          "min": 486593.0,
+          "q1": 4613163.5,
+          "median": 11154990.0,
+          "q3": 15011535.75,
+          "iqr": 10398372.25,
+          "max": 24681453.0,
+          "mean": 10975622.12
+        },
+        "mann_whitney_u": {
+          "u_group1": 248.0,
+          "u_group2": 464.0,
+          "u_min": 248.0,
+          "z": 1.4098,
+          "p_value_two_sided": 0.15861,
+          "cliffs_delta_missing_minus_analysed": 0.3034
+        }
+      },
+      "checkout_py_nonempty_loc": {
+        "analysed_89": {
+          "n": 89,
+          "min": 168.0,
+          "q1": 2506.0,
+          "median": 6136.0,
+          "q3": 13983.0,
+          "iqr": 11477.0,
+          "max": 224875.0,
+          "mean": 18217.01
+        },
+        "missing_8": {
+          "n": 8,
+          "min": 8482.0,
+          "q1": 10932.25,
+          "median": 22161.0,
+          "q3": 42763.0,
+          "iqr": 31830.75,
+          "max": 109411.0,
+          "mean": 35861.0
+        },
+        "mann_whitney_u": {
+          "u_group1": 150.0,
+          "u_group2": 562.0,
+          "u_min": 150.0,
+          "z": 2.695,
+          "p_value_two_sided": 0.00704,
+          "cliffs_delta_missing_minus_analysed": 0.5787
+        }
+      }
+    },
+    "attrition_89_vs_6_annotation_failures": {
+      "stars": {
+        "analysed_89": {
+          "n": 89,
+          "min": 10.0,
+          "q1": 15.0,
+          "median": 33.0,
+          "q3": 111.0,
+          "iqr": 96.0,
+          "max": 8829.0,
+          "mean": 196.28
+        },
+        "missing_6_annotation": {
+          "n": 6,
+          "min": 10.0,
+          "q1": 25.75,
+          "median": 73.5,
+          "q3": 175.25,
+          "iqr": 149.5,
+          "max": 9056.0,
+          "mean": 1572.0
+        },
+        "mann_whitney_u": {
+          "u_group1": 245.0,
+          "u_group2": 289.0,
+          "u_min": 245.0,
+          "z": 0.3291,
+          "p_value_two_sided": 0.742065,
+          "cliffs_delta_missing_minus_analysed": 0.0824
+        }
+      },
+      "size_kb": {
+        "analysed_89": {
+          "n": 89,
+          "min": 40.0,
+          "q1": 360.0,
+          "median": 3199.0,
+          "q3": 26261.0,
+          "iqr": 25901.0,
+          "max": 976811.0,
+          "mean": 42991.02
+        },
+        "missing_6_annotation": {
+          "n": 6,
+          "min": 1492.0,
+          "q1": 4394.25,
+          "median": 5294.0,
+          "q3": 6591.25,
+          "iqr": 2197.0,
+          "max": 99086.0,
+          "mean": 20380.67
+        },
+        "mann_whitney_u": {
+          "u_group1": 228.0,
+          "u_group2": 306.0,
+          "u_min": 228.0,
+          "z": 0.589,
+          "p_value_two_sided": 0.555834,
+          "cliffs_delta_missing_minus_analysed": 0.1461
+        }
+      },
+      "commits": {
+        "analysed_89": {
+          "n": 89,
+          "min": 1.0,
+          "q1": 12.0,
+          "median": 38.0,
+          "q3": 147.0,
+          "iqr": 135.0,
+          "max": 5793.0,
+          "mean": 201.06
+        },
+        "missing_6_annotation": {
+          "n": 6,
+          "min": 4.0,
+          "q1": 24.25,
+          "median": 26.0,
+          "q3": 278.25,
+          "iqr": 254.0,
+          "max": 522.0,
+          "mean": 160.67
+        },
+        "mann_whitney_u": {
+          "u_group1": 269.0,
+          "u_group2": 265.0,
+          "u_min": 265.0,
+          "z": 0.023,
+          "p_value_two_sided": 0.981688,
+          "cliffs_delta_missing_minus_analysed": -0.0075
+        }
+      },
+      "contributors": {
+        "analysed_89": {
+          "n": 89,
+          "min": 0.0,
+          "q1": 1.0,
+          "median": 2.0,
+          "q3": 3.0,
+          "iqr": 2.0,
+          "max": 158.0,
+          "mean": 5.0
+        },
+        "missing_6_annotation": {
+          "n": 6,
+          "min": 1.0,
+          "q1": 1.25,
+          "median": 2.5,
+          "q3": 3.0,
+          "iqr": 1.75,
+          "max": 17.0,
+          "mean": 4.5
+        },
+        "mann_whitney_u": {
+          "u_group1": 224.5,
+          "u_group2": 309.5,
+          "u_min": 224.5,
+          "z": 0.6695,
+          "p_value_two_sided": 0.503182,
+          "cliffs_delta_missing_minus_analysed": 0.1592
+        }
+      },
+      "seart_code_lines": {
+        "analysed_89": {
+          "n": 89,
+          "min": 234.0,
+          "q1": 3083.0,
+          "median": 6735.0,
+          "q3": 18205.0,
+          "iqr": 15122.0,
+          "max": 583819.0,
+          "mean": 42448.22
+        },
+        "missing_6_annotation": {
+          "n": 6,
+          "min": 8387.0,
+          "q1": 21017.75,
+          "median": 38046.5,
+          "q3": 55497.5,
+          "iqr": 34479.75,
+          "max": 332026.0,
+          "mean": 82193.67
+        },
+        "mann_whitney_u": {
+          "u_group1": 107.0,
+          "u_group2": 427.0,
+          "u_min": 107.0,
+          "z": 2.4403,
+          "p_value_two_sided": 0.014675,
+          "cliffs_delta_missing_minus_analysed": 0.5993
+        }
+      },
+      "seart_py_code_lines": {
+        "analysed_89": {
+          "n": 89,
+          "min": 141.0,
+          "q1": 1978.0,
+          "median": 4996.0,
+          "q3": 13394.0,
+          "iqr": 11416.0,
+          "max": 201267.0,
+          "mean": 14998.4
+        },
+        "missing_6_annotation": {
+          "n": 6,
+          "min": 7859.0,
+          "q1": 8523.75,
+          "median": 15759.0,
+          "q3": 25623.75,
+          "iqr": 17100.0,
+          "max": 58669.0,
+          "mean": 22178.33
+        },
+        "mann_whitney_u": {
+          "u_group1": 116.0,
+          "u_group2": 418.0,
+          "u_min": 116.0,
+          "z": 2.3026,
+          "p_value_two_sided": 0.021301,
+          "cliffs_delta_missing_minus_analysed": 0.5655
+        }
+      },
+      "tracked_files": {
+        "analysed_89": {
+          "n": 89,
+          "min": 1.0,
+          "q1": 15.0,
+          "median": 39.0,
+          "q3": 88.0,
+          "iqr": 73.0,
+          "max": 2146.0,
+          "mean": 117.65
+        },
+        "missing_6_annotation": {
+          "n": 6,
+          "min": 29.0,
+          "q1": 45.0,
+          "median": 71.0,
+          "q3": 137.5,
+          "iqr": 92.5,
+          "max": 256.0,
+          "mean": 103.83
+        },
+        "mann_whitney_u": {
+          "u_group1": 173.0,
+          "u_group2": 361.0,
+          "u_min": 173.0,
+          "z": 1.4308,
+          "p_value_two_sided": 0.152491,
+          "cliffs_delta_missing_minus_analysed": 0.3521
+        }
+      },
+      "tracked_py_files": {
+        "analysed_89": {
+          "n": 89,
+          "min": 1.0,
+          "q1": 15.0,
+          "median": 39.0,
+          "q3": 88.0,
+          "iqr": 73.0,
+          "max": 2145.0,
+          "mean": 116.47
+        },
+        "missing_6_annotation": {
+          "n": 6,
+          "min": 29.0,
+          "q1": 45.0,
+          "median": 70.0,
+          "q3": 133.25,
+          "iqr": 88.25,
+          "max": 256.0,
+          "mean": 102.67
+        },
+        "mann_whitney_u": {
+          "u_group1": 173.0,
+          "u_group2": 361.0,
+          "u_min": 173.0,
+          "z": 1.4307,
+          "p_value_two_sided": 0.152511,
+          "cliffs_delta_missing_minus_analysed": 0.3521
+        }
+      },
+      "tracked_bytes": {
+        "analysed_89": {
+          "n": 89,
+          "min": 23582.0,
+          "q1": 694864.0,
+          "median": 3170209.0,
+          "q3": 12827335.0,
+          "iqr": 12132471.0,
+          "max": 240827562.0,
+          "mean": 18594903.38
+        },
+        "missing_6_annotation": {
+          "n": 6,
+          "min": 486593.0,
+          "q1": 4149938.5,
+          "median": 9357783.0,
+          "q3": 14148557.75,
+          "iqr": 9998619.25,
+          "max": 24681453.0,
+          "mean": 10340514.17
+        },
+        "mann_whitney_u": {
+          "u_group1": 200.0,
+          "u_group2": 334.0,
+          "u_min": 200.0,
+          "z": 1.0174,
+          "p_value_two_sided": 0.308947,
+          "cliffs_delta_missing_minus_analysed": 0.2509
+        }
+      },
+      "checkout_py_nonempty_loc": {
+        "analysed_89": {
+          "n": 89,
+          "min": 168.0,
+          "q1": 2506.0,
+          "median": 6136.0,
+          "q3": 13983.0,
+          "iqr": 11477.0,
+          "max": 224875.0,
+          "mean": 18217.01
+        },
+        "missing_6_annotation": {
+          "n": 6,
+          "min": 8482.0,
+          "q1": 10818.75,
+          "median": 21386.0,
+          "q3": 33494.5,
+          "iqr": 22675.75,
+          "max": 68857.0,
+          "mean": 27489.67
+        },
+        "mann_whitney_u": {
+          "u_group1": 120.0,
+          "u_group2": 414.0,
+          "u_min": 120.0,
+          "z": 2.2414,
+          "p_value_two_sided": 0.024999,
+          "cliffs_delta_missing_minus_analysed": 0.5506
+        }
+      }
+    },
+    "missing_8_detail": [
+      {
+        "repo": "bdambrosio__Cognitive_workbench",
+        "loss_kind": "apfs_materialisation_failure",
+        "loss_reason": "source-materialisation failure (case-colliding tracked paths on APFS; terminal at discovery)",
+        "stars": 10,
+        "size_kb": 133758,
+        "commits": 1533,
+        "seart_code_lines": 200634,
+        "seart_py_code_lines": 78681,
+        "tracked_files": 474,
+        "tracked_py_files": 474,
+        "tracked_bytes": 17322702,
+        "checkout_py_nonempty_loc": 109411
+      },
+      {
+        "repo": "AMD-AGI__Instella-MoE",
+        "loss_kind": "annotation_failure",
+        "loss_reason": "annotation-stage failure (no locked adjudication; r5 closed by owner 2026-11-29)",
+        "stars": 77,
+        "size_kb": 4809,
+        "commits": 25,
+        "seart_code_lines": 332026,
+        "seart_py_code_lines": 58669,
+        "tracked_files": 256,
+        "tracked_py_files": 256,
+        "tracked_bytes": 14241147,
+        "checkout_py_nonempty_loc": 68857
+      },
+      {
+        "repo": "vox-serve__vox-serve",
+        "loss_kind": "annotation_failure",
+        "loss_reason": "annotation-stage failure (no locked adjudication; r5 closed by owner 2026-11-29)",
+        "stars": 70,
+        "size_kb": 5779,
+        "commits": 362,
+        "seart_code_lines": 30689,
+        "seart_py_code_lines": 26876,
+        "tracked_files": 54,
+        "tracked_py_files": 54,
+        "tracked_bytes": 4844776,
+        "checkout_py_nonempty_loc": 34065
+      },
+      {
+        "repo": "mingruWang__Yolov8-IST",
+        "loss_kind": "annotation_failure",
+        "loss_reason": "annotation-stage failure (no locked adjudication; r5 closed by owner 2026-11-29)",
+        "stars": 10,
+        "size_kb": 1492,
+        "commits": 4,
+        "seart_code_lines": 45404,
+        "seart_py_code_lines": 21867,
+        "tracked_files": 154,
+        "tracked_py_files": 149,
+        "tracked_bytes": 3918326,
+        "checkout_py_nonempty_loc": 31783
+      },
+      {
+        "repo": "mila-ai4h__ai4h_aims-au",
+        "loss_kind": "checkout_failure",
+        "loss_reason": "source-checkout failure (terminal at discovery)",
+        "stars": 13,
+        "size_kb": 3663,
+        "commits": 100,
+        "seart_code_lines": 36395,
+        "seart_py_code_lines": 9989,
+        "tracked_files": 130,
+        "tracked_py_files": 108,
+        "tracked_bytes": 8439190,
+        "checkout_py_nonempty_loc": 12539
+      },
+      {
+        "repo": "OrangeSodahub__SceneCraft",
+        "loss_kind": "annotation_failure",
+        "loss_reason": "annotation-stage failure (no locked adjudication; r5 closed by owner 2026-11-29)",
+        "stars": 208,
+        "size_kb": 99086,
+        "commits": 27,
+        "seart_code_lines": 17794,
+        "seart_py_code_lines": 9651,
+        "tracked_files": 29,
+        "tracked_py_files": 29,
+        "tracked_bytes": 13870790,
+        "checkout_py_nonempty_loc": 10989
+      },
+      {
+        "repo": "hggzjx__RewardAuditor",
+        "loss_kind": "annotation_failure",
+        "loss_reason": "annotation-stage failure (no locked adjudication; r5 closed by owner 2026-11-29)",
+        "stars": 11,
+        "size_kb": 6862,
+        "commits": 24,
+        "seart_code_lines": 58862,
+        "seart_py_code_lines": 8148,
+        "tracked_files": 42,
+        "tracked_py_files": 42,
+        "tracked_bytes": 24681453,
+        "checkout_py_nonempty_loc": 10762
+      },
+      {
+        "repo": "bigscience-workshop__petals",
+        "loss_kind": "annotation_failure",
+        "loss_reason": "annotation-stage failure (no locked adjudication; r5 closed by owner 2026-11-29)",
+        "stars": 9056,
+        "size_kb": 4256,
+        "commits": 522,
+        "seart_code_lines": 8387,
+        "seart_py_code_lines": 7859,
+        "tracked_files": 88,
+        "tracked_py_files": 86,
+        "tracked_bytes": 486593,
+        "checkout_py_nonempty_loc": 8482
+      }
+    ],
+    "archetypes_89": {
+      "research_paper_code": {
+        "label": "Research / Training / Paper Code",
+        "n_repos": 44,
+        "share_of_89_repos": 0.4944,
+        "n_eligible_repos": 36,
+        "n_repos_with_determined_site": 17,
+        "eligible_sites": 488,
+        "determined_sites": 68,
+        "undetermined_sites": 420,
+        "external_input_sites": 356,
+        "legacy_alias_sites": 57,
+        "codebook_ambiguity_sites": 2,
+        "other_undetermined_sites": 5,
+        "pooled_undetermined_share": 0.8607,
+        "pooled_external_input_share": 0.7295,
+        "pooled_legacy_alias_share": 0.1168,
+        "repo_macro_undetermined_share": 0.7798,
+        "repo_macro_external_input_share": 0.5979,
+        "repos": [
+          "AMAP-ML__Tree-GRPO",
+          "CzzzzH__FreeArt3D",
+          "HelloWorldLTY__BAITSAO",
+          "LOG-postech__Sassha",
+          "LiewFeng__TeaCache",
+          "MaverickRen__PixelLM",
+          "NEUIR__Uncode",
+          "Rapisurazurite__CamoDiffusion",
+          "ShineChen1024__oms-Diffusion",
+          "SonyResearch__Woosh",
+          "THUDM__GLM-Edge",
+          "VLR-CVC__vlm-training",
+          "ZJU-REAL__TTPO",
+          "alinlab__s-clip",
+          "cnyvfang__CORUN-Colabator",
+          "ctrl-z-9000-times__htm_experiments",
+          "dccuchile__lightweight-spanish-language-models",
+          "declare-lab__HyperTTS",
+          "etetteh__sota-data-augmentation-and-optimizers",
+          "evelynfan__faceformer",
+          "facebookresearch__cmr",
+          "fenhua__detdak",
+          "flowersteam__LLM-Culture",
+          "hscspring__multi-label-text-classification-for-chinese",
+          "jmhb0__view_neti",
+          "kibok90__iccv2019-inc",
+          "kimgeonung__bigcolor",
+          "machengcheng2016__Subspace-Prompt-Learning",
+          "pengfei-luo__ImageScope",
+          "pyvandenbussche__transformers-ner",
+          "shunzh__code-ai-tree-search",
+          "sjm1992st__simple-cnn",
+          "slp-rl__sc-phase",
+          "tencent-ailab__trinet",
+          "tencentarc__masactrl",
+          "thedavehogue__glassdoor-analysis",
+          "uclaml__SPPO",
+          "viczong__extract_covid19_events_from_twitter",
+          "wang-research-lab__agentinstruct",
+          "yukkai__UrFound",
+          "yws-wxs__Vim-F",
+          "zhengyushan__kat",
+          "zhizdev__mvdfusion",
+          "zhoujx4__nlp-series-sentence-embeddings"
+        ]
+      },
+      "library_framework": {
+        "label": "Library / SDK / Framework / Runtime",
+        "n_repos": 21,
+        "share_of_89_repos": 0.236,
+        "n_eligible_repos": 16,
+        "n_repos_with_determined_site": 8,
+        "eligible_sites": 230,
+        "determined_sites": 77,
+        "undetermined_sites": 153,
+        "external_input_sites": 96,
+        "legacy_alias_sites": 48,
+        "codebook_ambiguity_sites": 4,
+        "other_undetermined_sites": 5,
+        "pooled_undetermined_share": 0.6652,
+        "pooled_external_input_share": 0.4174,
+        "pooled_legacy_alias_share": 0.2087,
+        "repo_macro_undetermined_share": 0.7998,
+        "repo_macro_external_input_share": 0.4624,
+        "repos": [
+          "AI4WA__Docs2KG",
+          "ChandanKSahu__MiRAGE",
+          "DeepWok__mase",
+          "DragonHPC__dragon",
+          "Sandrro__sloyka",
+          "Tractables__pyjuice",
+          "Xmaster6y__tdhook",
+          "ZHZisZZ__dllm-trainer",
+          "apenab__pyrlm-runtime",
+          "argonne-lcf__ChemGraph",
+          "diva-dia__deepdiva",
+          "dref360__spectral-metric",
+          "emanuega__merlin",
+          "facebookresearch__minihack",
+          "h9-tec__KV-planner",
+          "mage-ai__mage-ai",
+          "moona3k__mlx-qwen3-asr",
+          "nabeelxy__syara",
+          "reactive-systems__ml2",
+          "tianyic__only_train_once",
+          "up9inc__mockintosh"
+        ]
+      },
+      "app_ui_plugin": {
+        "label": "End-User App / UI / Plugin / Service",
+        "n_repos": 10,
+        "share_of_89_repos": 0.1124,
+        "n_eligible_repos": 10,
+        "n_repos_with_determined_site": 7,
+        "eligible_sites": 25,
+        "determined_sites": 13,
+        "undetermined_sites": 12,
+        "external_input_sites": 7,
+        "legacy_alias_sites": 3,
+        "codebook_ambiguity_sites": 2,
+        "other_undetermined_sites": 0,
+        "pooled_undetermined_share": 0.48,
+        "pooled_external_input_share": 0.28,
+        "pooled_legacy_alias_share": 0.12,
+        "repo_macro_undetermined_share": 0.4208,
+        "repo_macro_external_input_share": 0.1083,
+        "repos": [
+          "Anikethh__IRIS-Interactive-Research-Ideation-System",
+          "PkmX__orpheus-chat-webui",
+          "boatbomber__Roblox-Docs-AI-Search",
+          "borhen68__TokenTamer",
+          "explosion__spacy-services",
+          "jax-explorer__ComfyUI-DreamO",
+          "jeankassio__ComfyUI-AceStep_SFT",
+          "kabushPasha__HTools",
+          "renswickd__rag-master-repo",
+          "rootLocalGhost__ArtTic-LAB"
+        ]
+      },
+      "benchmark_dataset_tutorial": {
+        "label": "Benchmark / Dataset / Tutorial / Collection",
+        "n_repos": 14,
+        "share_of_89_repos": 0.1573,
+        "n_eligible_repos": 13,
+        "n_repos_with_determined_site": 6,
+        "eligible_sites": 140,
+        "determined_sites": 15,
+        "undetermined_sites": 125,
+        "external_input_sites": 68,
+        "legacy_alias_sites": 47,
+        "codebook_ambiguity_sites": 9,
+        "other_undetermined_sites": 1,
+        "pooled_undetermined_share": 0.8929,
+        "pooled_external_input_share": 0.4857,
+        "pooled_legacy_alias_share": 0.3357,
+        "repo_macro_undetermined_share": 0.7664,
+        "repo_macro_external_input_share": 0.505,
+        "repos": [
+          "AKSW__LLM-KG-Bench",
+          "ChartGalaxy__ChartGalaxy",
+          "ContextualAI__bird-sql",
+          "GPBench__TinyverseGP",
+          "benchopt__benchmark_tsfm",
+          "charlie-chann__ai-agent-langgraph-main",
+          "dhyaneesh__awesome-jax-flax-llms",
+          "fitzpchao__RSEvalKit",
+          "huggingface__picotron_tutorial",
+          "picovoice__speech-to-text-benchmark",
+          "r0b0tlab__r0b0bench",
+          "scu-zjz__IMDLBenCo",
+          "xfhelen__MMBench",
+          "ydli-ai__RedNote-Vibe"
+        ]
+      }
+    }
+  },
+  "item2_provenance": {
+    "sources": [
+      "data/v2/seart_frame/fetch_receipt.json",
+      "data/v2/seart_frame/headers.txt",
+      "data/v2/seart_frame/frame_summary.json",
+      "data/v2/exp005_study/drand.json",
+      "experiments/EXP-2026-005/generators/local/ADAPTER_VALIDATION.md",
+      "experiments/EXP-2026-005/prep/generator_m0_decisions.md",
+      "data/v2/exp005_study_analysis/inputs/adapters.json",
+      "data/v2/exp005_local/study-1/cdxgen_t-ai/ShineChen1024__oms-Diffusion/record.json",
+      "data/v2/exp005_local/study-1/deltacodec-aibom-cli_default/hscspring__multi-label-text-classification-for-chinese/record.json",
+      "data/v2/exp005_local/study-1/cdxgen_default/mage-ai__mage-ai/record.json",
+      "data/v2/exp005_study_analysis/release/runs.json"
+    ],
+    "seart_ghs": {
+      "url": "https://seart-ghs.si.usi.ch/api/r/download/csv?language=Python&starsMin=10",
+      "download_start_utc": "2026-10-16T03:56:20Z",
+      "download_end_utc": "2026-10-16T04:16:57Z",
+      "http_date_header": "Fri, 16 Oct 2026 03:56:23 GMT",
+      "content_disposition": "attachment;filename=results.csv.gz",
+      "local_raw_file": "data/v2/seart_frame/seart_python_stars10.raw",
+      "bytes": 87936508,
+      "sha256": "2ab044e00b151bade494bf8efc197fd17c1e969fa0e3fe50dc365479c3895a32",
+      "records_total": 434007,
+      "forks_excluded": 11881,
+      "non_fork_records": 422126,
+      "archived_in_export": 11708,
+      "development_v_exclusions": 13,
+      "final_frame_size": 422113
+    },
+    "drand": {
+      "chain_hash": "8990e7a9aaed2ffed73dbd7092123d6f289930540d7651336225dc172e51b2ce",
+      "round": 6564236,
+      "url": "https://api.drand.sh/public/6564236",
+      "registration_timestamp_utc": "2026-10-18T21:14:31Z",
+      "scheduled_time_utc": "2026-10-18T21:15:00+00:00",
+      "fetch_time_utc": "2026-10-18T21:15:22.632700+00:00",
+      "randomness_hex": "26c7e4c9ac233ecfe7d5f1a4d723264884771f99bb3e4c1bfaf3dad1dff3a168",
+      "derived_seed_hex": "1137bfdd8eace8e08ee44bc2570ad49aa6458680dc2a0f777074f603318faad0",
+      "seed_encoding": "SHA-256 of UTF-8 prefix plus lowercase randomness hex text; lowercase hex digest, no newline"
+    },
+    "adapter_validation_models": {
+      "independent_reimplementation_model": "Codex (gpt-6.1-sol, reasoning effort high)",
+      "independent_reimplementation_evidence": "experiments/EXP-2026-005/generators/local/ADAPTER_VALIDATION.md:9 and prep/generator_m0_decisions.md:7",
+      "sample_20pct_hand_check_model": "Claude Opus 5.5 (main session; Co-Authored-By on freeze commit b5d49a141d5b7f1957920c291eb6ce1560331dd8)",
+      "frozen_commit": "b5d49a141d5b7f1957920c291eb6ce1560331dd8",
+      "development_cells_checked": "150/150 identical G (278 triples before airom concludedValue fix; 280 triples after fix)",
+      "sample_cells_checked": "30/150 (20%, SHA-256 seeded draw)",
+      "verified_in_docs": true
+    },
+    "failed_generator_runs_in_89": {
+      "summary_by_tool": {
+        "T06 (cdxgen_default.json)": 1,
+        "T07 (cdxgen_t-ai.json)": 1,
+        "T08 (deltacodec-aibom-cli_default.json)": 1,
+        "T11 (pip-audit_default.json)": 89
+      },
+      "aibom_failed_runs": [
+        {
+          "tool_code": "T07",
+          "configuration": "cdxgen, T-AI mode (cdxgen_t-ai.json)",
+          "repo": "ShineChen1024__oms-Diffusion",
+          "repo_url": "https://github.com/ShineChen1024/oms-Diffusion",
+          "sha": "5bc482d20fbaa7fb19685352cba5c9d3be5f149e",
+          "outcome": "fetch-target_failed",
+          "failed_phase": "fetch-target",
+          "exit_code": 5,
+          "wall_s": 1.8,
+          "oom_kill": 0,
+          "remote_refused_exact_sha": false,
+          "exact_error": "git fetch: error: failed to read delta-pack base object 0e6c2e22b192f486645b1d3e8d9224bc1400ce2b\nfatal: unpack-objects failed",
+          "other_recipes_completed_on_same_repo": 13,
+          "diagnosis": "Transient GitHub shallow git-fetch pack corruption (failed to read delta-pack base object / unpack-objects failed) before generator invocation; 13 other recipes (all except pip-audit) fetched and completed on the exact same commit."
+        },
+        {
+          "tool_code": "T08",
+          "configuration": "deltacodec-aibom-cli, default (deltacodec-aibom-cli_default.json)",
+          "repo": "hscspring__multi-label-text-classification-for-chinese",
+          "repo_url": "https://github.com/hscspring/multi-label-text-classification-for-chinese",
+          "sha": "f0ae98bfffea2bc13fd948a4053ac1a6e91597ad",
+          "outcome": "fetch-target_failed",
+          "failed_phase": "fetch-target",
+          "exit_code": 5,
+          "wall_s": 2.0,
+          "oom_kill": 0,
+          "remote_refused_exact_sha": false,
+          "exact_error": "git fetch: fatal: bad tree object 69beb5d47d60ee78b2e9a0a1f1cb33216b97e83c\nerror: remote did not send all necessary objects",
+          "other_recipes_completed_on_same_repo": 13,
+          "diagnosis": "Transient GitHub shallow git-fetch transport error (bad tree object / remote did not send all necessary objects) before generator invocation; 13 other recipes (all except pip-audit) fetched and completed on the exact same commit."
+        }
+      ],
+      "control_failures": {
+        "T06_cdxgen_default_oom": {
+          "repo": "mage-ai__mage-ai",
+          "outcome": "oom",
+          "memory_limit_mb": 4096,
+          "run_phase": {
+            "phase": "run",
+            "exit": 137,
+            "timeout": false,
+            "wall_s": 17.4,
+            "peak_mb": 4096.0,
+            "oom_kill": 1,
+            "last_json": null
+          }
+        },
+        "T11_pip_audit_default": "89/89 tool_failed (offline container with --network none; pip-audit requires network PyPI/OSV access)."
+      }
+    }
+  },
+  "item3_dual_definition_and_rq2_sensitivity": {
+    "sources": [
+      "data/v2/exp005_study_analysis/reference/sites.json",
+      "data/v2/exp005_study_analysis/reference/site_provenance.json",
+      "data/v2/exp005_study_analysis/bundle/outputs.json",
+      "data/v2/exp005_study_analysis/analysis/inventory_T01..T15.json",
+      "data/v2/exp005_study_analysis/audit_summary.json",
+      "experiments/EXP-2026-005/human_check/sample.json",
+      "experiments/EXP-2026-005/human_check/results/sensitivity.json",
+      "experiments/EXP-2026-005/human_check/results/review_sheet_filled.csv",
+      "experiments/EXP-2026-005/human_check/results/reference_error_rate.json"
+    ],
+    "rq1_dual_definition": {
+      "eligible_total": 883,
+      "breakdown": {
+        "determined": {
+          "count": 173,
+          "share": 0.1959
+        },
+        "legacy_alias": {
+          "count": 155,
+          "share": 0.1755
+        },
+        "external_input": {
+          "count": 527,
+          "share": 0.5968
+        },
+        "codebook_ambiguity": {
+          "count": 17,
+          "share": 0.0193
+        },
+        "other": {
+          "count": 11,
+          "share": 0.0125
+        }
+      },
+      "legacy_alias_detail": {
+        "total": 155,
+        "by_type": {
+          "model": 99,
+          "unknown": 7,
+          "dataset": 49
+        },
+        "pure_literal_or_constant": 149,
+        "pure_literal_or_constant_share": 0.9613,
+        "routed_via_config_or_cli_bounded_set": 6,
+        "by_route_channels": {
+          "literal": 121,
+          "constant": 26,
+          "cli+config+external": 3,
+          "constant+literal": 2,
+          "config": 2,
+          "cli+config": 1
+        },
+        "non_literal_sites_note": "All 6 non-literal/constant legacy-alias sites still resolve to finite source-fixed alias sets (4 in SonyResearch/Woosh restricted by MODELS lookup to {roberta-base, roberta-large}, 1 in LOG-postech/Sassha restricted to {gpt2, gpt2-medium, gpt2-large, gpt2-xl}, 1 in dhyaneesh/awesome-jax-flax-llms config supplying 'wikitext')."
+      },
+      "external_input_detail": {
+        "total": 527,
+        "by_type": {
+          "model": 487,
+          "dataset": 31,
+          "unknown": 9
+        },
+        "with_literal_or_constant_route_static_default": 72,
+        "with_literal_or_constant_route_share_of_527": 0.1366,
+        "with_any_annotator_recorded_identity_in_original_A_or_B": 65,
+        "channel_presence_counts": {
+          "cli": 313,
+          "config": 153,
+          "external": 151,
+          "environment": 35,
+          "literal": 55,
+          "constant": 20
+        }
+      },
+      "dual_definition_undetermined_shares": {
+        "strict_canonical_primary": {
+          "determined": 173,
+          "undetermined": 710,
+          "undetermined_share": 0.8041
+        },
+        "relaxed_all_155_legacy_aliases_as_determined": {
+          "determined": 328,
+          "undetermined": 555,
+          "undetermined_share": 0.6285,
+          "delta_pp": -17.55
+        },
+        "relaxed_149_pure_literal_constant_legacy_aliases_as_determined": {
+          "determined": 322,
+          "undetermined": 561,
+          "undetermined_share": 0.6353,
+          "delta_pp": -16.87
+        },
+        "hypothetical_legacy_aliases_plus_72_static_default_routes_as_determined": {
+          "determined": 400,
+          "undetermined": 483,
+          "undetermined_share": 0.547
+        }
+      }
+    },
+    "rq2_human_check_sensitivity": {
+      "human_check_extrapolation": {
+        "reference_determined_sites": 173,
+        "corrected_determined_sites": 209.9,
+        "extra_determined_sites_estimated": 36.89,
+        "from_disputed_stratum": 18.75,
+        "from_und_stratum": 18.14,
+        "reference_undetermined_share": 0.8041,
+        "corrected_undetermined_share": 0.7614,
+        "sample_corrected_sites_count": 6,
+        "sample_corrected_sites_all_models": true,
+        "sample_corrected_new_unique_model_relations": 5,
+        "sample_corrected_new_model_repos": 1,
+        "locked_ref_determined_model_sites": 120,
+        "locked_ref_determined_dataset_sites": 53,
+        "locked_ref_model_rels_per_site": 0.525,
+        "sample_new_rels_per_site": 0.8333,
+        "und_dataset_site_share": 0.1141,
+        "weighted_site_error_rate": 0.0875
+      },
+      "sample_verified_correction_details": [
+        {
+          "repo": "Xmaster6y__tdhook",
+          "model_id": "mwhanna/gemma-scope-transcoders",
+          "tools_emitting_exact_canonical": []
+        },
+        {
+          "repo": "LiewFeng__TeaCache",
+          "model_id": "hpcai-tech/OpenSora-VAE-v1.2",
+          "tools_emitting_exact_canonical": []
+        },
+        {
+          "repo": "LiewFeng__TeaCache",
+          "model_id": "THUDM/CogVideoX-2b",
+          "tools_emitting_exact_canonical": []
+        },
+        {
+          "repo": "LiewFeng__TeaCache",
+          "model_id": "maxin-cn/Latte-1",
+          "tools_emitting_exact_canonical": []
+        },
+        {
+          "repo": "CzzzzH__FreeArt3D",
+          "model_id": "JeffreyXiang/TRELLIS-image-large",
+          "tools_emitting_exact_canonical": [
+            "T01",
+            "T02",
+            "T05",
+            "T07",
+            "T08",
+            "T14",
+            "T15"
+          ]
+        }
+      ],
+      "sample_verified_model_recall": {
+        "T01": {
+          "label": "aibomgen-cli, default",
+          "baseline_macro": 0.5558,
+          "sample_corrected_macro": 0.553,
+          "delta_macro": -0.0028,
+          "baseline_micro": 0.5238,
+          "sample_corrected_micro": 0.5,
+          "baseline_found_over_total": "33/63",
+          "sample_corrected_found_over_total": "34/68"
+        },
+        "T02": {
+          "label": "airom, pinned rules",
+          "baseline_macro": 0.321,
+          "sample_corrected_macro": 0.3362,
+          "delta_macro": 0.0152,
+          "baseline_micro": 0.3492,
+          "sample_corrected_micro": 0.3382,
+          "baseline_found_over_total": "22/63",
+          "sample_corrected_found_over_total": "23/68"
+        },
+        "T05": {
+          "label": "cdxgen, AIBOM mode",
+          "baseline_macro": 0.4475,
+          "sample_corrected_macro": 0.4566,
+          "delta_macro": 0.0092,
+          "baseline_micro": 0.4286,
+          "sample_corrected_micro": 0.4118,
+          "baseline_found_over_total": "27/63",
+          "sample_corrected_found_over_total": "28/68"
+        },
+        "T07": {
+          "label": "cdxgen, T-AI mode",
+          "baseline_macro": 0.4187,
+          "sample_corrected_macro": 0.4288,
+          "delta_macro": 0.0101,
+          "baseline_micro": 0.3492,
+          "sample_corrected_micro": 0.3382,
+          "baseline_found_over_total": "22/63",
+          "sample_corrected_found_over_total": "23/68"
+        },
+        "T08": {
+          "label": "deltacodec-aibom-cli, default",
+          "baseline_macro": 0.3498,
+          "sample_corrected_macro": 0.3594,
+          "delta_macro": 0.0096,
+          "baseline_micro": 0.381,
+          "sample_corrected_micro": 0.3676,
+          "baseline_found_over_total": "24/63",
+          "sample_corrected_found_over_total": "25/68"
+        },
+        "T09": {
+          "label": "hts-aibom, default",
+          "baseline_macro": 0.0,
+          "sample_corrected_macro": 0.0,
+          "delta_macro": 0.0,
+          "baseline_micro": 0.0,
+          "sample_corrected_micro": 0.0,
+          "baseline_found_over_total": "0/63",
+          "sample_corrected_found_over_total": "0/68"
+        },
+        "T10": {
+          "label": "operational-aibom, default",
+          "baseline_macro": 0.0,
+          "sample_corrected_macro": 0.0,
+          "delta_macro": 0.0,
+          "baseline_micro": 0.0,
+          "sample_corrected_micro": 0.0,
+          "baseline_found_over_total": "0/63",
+          "sample_corrected_found_over_total": "0/68"
+        },
+        "T15": {
+          "label": "trusera-ai-bom, default",
+          "baseline_macro": 0.2923,
+          "sample_corrected_macro": 0.3057,
+          "delta_macro": 0.0134,
+          "baseline_micro": 0.3333,
+          "sample_corrected_micro": 0.3235,
+          "baseline_found_over_total": "21/63",
+          "sample_corrected_found_over_total": "22/68"
+        },
+        "T14": {
+          "label": "trusera-ai-bom, --deep",
+          "baseline_macro": 0.2923,
+          "sample_corrected_macro": 0.3057,
+          "delta_macro": 0.0134,
+          "baseline_micro": 0.3333,
+          "sample_corrected_micro": 0.3235,
+          "baseline_found_over_total": "21/63",
+          "sample_corrected_found_over_total": "22/68"
+        }
+      },
+      "sample_verified_ranking_unchanged": true,
+      "baseline_model_ranking": [
+        "aibomgen-cli, default",
+        "cdxgen, AIBOM mode",
+        "cdxgen, T-AI mode",
+        "deltacodec-aibom-cli, default",
+        "airom, pinned rules",
+        "trusera-ai-bom, --deep",
+        "trusera-ai-bom, default",
+        "hts-aibom, default",
+        "operational-aibom, default"
+      ],
+      "sample_corrected_model_ranking": [
+        "aibomgen-cli, default",
+        "cdxgen, AIBOM mode",
+        "cdxgen, T-AI mode",
+        "deltacodec-aibom-cli, default",
+        "airom, pinned rules",
+        "trusera-ai-bom, --deep",
+        "trusera-ai-bom, default",
+        "hts-aibom, default",
+        "operational-aibom, default"
+      ],
+      "population_extrapolated_model_bounds": {
+        "T01": {
+          "label": "aibomgen-cli, default",
+          "baseline_macro_29repos": 0.5558,
+          "baseline_micro_63rels": 0.5238,
+          "micro_plus37_all_missed": 0.33,
+          "micro_plus37_all_found": 0.7,
+          "micro_plus19_all_missed": 0.4024,
+          "micro_plus19_all_found": 0.6341,
+          "macro_plus6repos_all_missed": 0.4605,
+          "macro_plus6repos_all_found": 0.632,
+          "macro_plus12repos_all_missed": 0.3931,
+          "macro_plus12repos_all_found": 0.6858
+        },
+        "T02": {
+          "label": "airom, pinned rules",
+          "baseline_macro_29repos": 0.321,
+          "baseline_micro_63rels": 0.3492,
+          "micro_plus37_all_missed": 0.22,
+          "micro_plus37_all_found": 0.59,
+          "micro_plus19_all_missed": 0.2683,
+          "micro_plus19_all_found": 0.5,
+          "macro_plus6repos_all_missed": 0.266,
+          "macro_plus6repos_all_found": 0.4374,
+          "macro_plus12repos_all_missed": 0.2271,
+          "macro_plus12repos_all_found": 0.5197
+        },
+        "T05": {
+          "label": "cdxgen, AIBOM mode",
+          "baseline_macro_29repos": 0.4475,
+          "baseline_micro_63rels": 0.4286,
+          "micro_plus37_all_missed": 0.27,
+          "micro_plus37_all_found": 0.64,
+          "micro_plus19_all_missed": 0.3293,
+          "micro_plus19_all_found": 0.561,
+          "macro_plus6repos_all_missed": 0.3707,
+          "macro_plus6repos_all_found": 0.5422,
+          "macro_plus12repos_all_missed": 0.3165,
+          "macro_plus12repos_all_found": 0.6092
+        },
+        "T07": {
+          "label": "cdxgen, T-AI mode",
+          "baseline_macro_29repos": 0.4187,
+          "baseline_micro_63rels": 0.3492,
+          "micro_plus37_all_missed": 0.22,
+          "micro_plus37_all_found": 0.59,
+          "micro_plus19_all_missed": 0.2683,
+          "micro_plus19_all_found": 0.5,
+          "macro_plus6repos_all_missed": 0.3469,
+          "macro_plus6repos_all_found": 0.5184,
+          "macro_plus12repos_all_missed": 0.2962,
+          "macro_plus12repos_all_found": 0.5889
+        },
+        "T08": {
+          "label": "deltacodec-aibom-cli, default",
+          "baseline_macro_29repos": 0.3498,
+          "baseline_micro_63rels": 0.381,
+          "micro_plus37_all_missed": 0.24,
+          "micro_plus37_all_found": 0.61,
+          "micro_plus19_all_missed": 0.2927,
+          "micro_plus19_all_found": 0.5244,
+          "macro_plus6repos_all_missed": 0.2898,
+          "macro_plus6repos_all_found": 0.4612,
+          "macro_plus12repos_all_missed": 0.2474,
+          "macro_plus12repos_all_found": 0.5401
+        },
+        "T09": {
+          "label": "hts-aibom, default",
+          "baseline_macro_29repos": 0.0,
+          "baseline_micro_63rels": 0.0,
+          "micro_plus37_all_missed": 0.0,
+          "micro_plus37_all_found": 0.37,
+          "micro_plus19_all_missed": 0.0,
+          "micro_plus19_all_found": 0.2317,
+          "macro_plus6repos_all_missed": 0.0,
+          "macro_plus6repos_all_found": 0.1714,
+          "macro_plus12repos_all_missed": 0.0,
+          "macro_plus12repos_all_found": 0.2927
+        },
+        "T10": {
+          "label": "operational-aibom, default",
+          "baseline_macro_29repos": 0.0,
+          "baseline_micro_63rels": 0.0,
+          "micro_plus37_all_missed": 0.0,
+          "micro_plus37_all_found": 0.37,
+          "micro_plus19_all_missed": 0.0,
+          "micro_plus19_all_found": 0.2317,
+          "macro_plus6repos_all_missed": 0.0,
+          "macro_plus6repos_all_found": 0.1714,
+          "macro_plus12repos_all_missed": 0.0,
+          "macro_plus12repos_all_found": 0.2927
+        },
+        "T15": {
+          "label": "trusera-ai-bom, default",
+          "baseline_macro_29repos": 0.2923,
+          "baseline_micro_63rels": 0.3333,
+          "micro_plus37_all_missed": 0.21,
+          "micro_plus37_all_found": 0.58,
+          "micro_plus19_all_missed": 0.2561,
+          "micro_plus19_all_found": 0.4878,
+          "macro_plus6repos_all_missed": 0.2422,
+          "macro_plus6repos_all_found": 0.4136,
+          "macro_plus12repos_all_missed": 0.2067,
+          "macro_plus12repos_all_found": 0.4994
+        },
+        "T14": {
+          "label": "trusera-ai-bom, --deep",
+          "baseline_macro_29repos": 0.2923,
+          "baseline_micro_63rels": 0.3333,
+          "micro_plus37_all_missed": 0.21,
+          "micro_plus37_all_found": 0.58,
+          "micro_plus19_all_missed": 0.2561,
+          "micro_plus19_all_found": 0.4878,
+          "macro_plus6repos_all_missed": 0.2422,
+          "macro_plus6repos_all_found": 0.4136,
+          "macro_plus12repos_all_missed": 0.2067,
+          "macro_plus12repos_all_found": 0.4994
+        }
+      },
+      "population_extrapolated_model_ranking_unchanged_uniform": true,
+      "population_extrapolated_dataset_bounds": {
+        "T01": {
+          "label": "aibomgen-cli, default",
+          "baseline_macro_14repos": 0.0,
+          "baseline_micro_32rels": 0.0,
+          "micro_plus4_all_missed": 0.0,
+          "micro_plus4_all_found": 0.1111,
+          "macro_plus2repos_all_missed": 0.0,
+          "macro_plus2repos_all_found": 0.1429
+        },
+        "T02": {
+          "label": "airom, pinned rules",
+          "baseline_macro_14repos": 0.5556,
+          "baseline_micro_32rels": 0.625,
+          "micro_plus4_all_missed": 0.5556,
+          "micro_plus4_all_found": 0.6667,
+          "macro_plus2repos_all_missed": 0.4762,
+          "macro_plus2repos_all_found": 0.619
+        },
+        "T05": {
+          "label": "cdxgen, AIBOM mode",
+          "baseline_macro_14repos": 0.0417,
+          "baseline_micro_32rels": 0.0312,
+          "micro_plus4_all_missed": 0.0278,
+          "micro_plus4_all_found": 0.1389,
+          "macro_plus2repos_all_missed": 0.0357,
+          "macro_plus2repos_all_found": 0.1786
+        },
+        "T07": {
+          "label": "cdxgen, T-AI mode",
+          "baseline_macro_14repos": 0.0417,
+          "baseline_micro_32rels": 0.0312,
+          "micro_plus4_all_missed": 0.0278,
+          "micro_plus4_all_found": 0.1389,
+          "macro_plus2repos_all_missed": 0.0357,
+          "macro_plus2repos_all_found": 0.1786
+        },
+        "T08": {
+          "label": "deltacodec-aibom-cli, default",
+          "baseline_macro_14repos": 0.6111,
+          "baseline_micro_32rels": 0.6875,
+          "micro_plus4_all_missed": 0.6111,
+          "micro_plus4_all_found": 0.7222,
+          "macro_plus2repos_all_missed": 0.5238,
+          "macro_plus2repos_all_found": 0.6667
+        },
+        "T09": {
+          "label": "hts-aibom, default",
+          "baseline_macro_14repos": 0.0,
+          "baseline_micro_32rels": 0.0,
+          "micro_plus4_all_missed": 0.0,
+          "micro_plus4_all_found": 0.1111,
+          "macro_plus2repos_all_missed": 0.0,
+          "macro_plus2repos_all_found": 0.1429
+        },
+        "T10": {
+          "label": "operational-aibom, default",
+          "baseline_macro_14repos": 0.0,
+          "baseline_micro_32rels": 0.0,
+          "micro_plus4_all_missed": 0.0,
+          "micro_plus4_all_found": 0.1111,
+          "macro_plus2repos_all_missed": 0.0,
+          "macro_plus2repos_all_found": 0.1429
+        },
+        "T15": {
+          "label": "trusera-ai-bom, default",
+          "baseline_macro_14repos": 0.0,
+          "baseline_micro_32rels": 0.0,
+          "micro_plus4_all_missed": 0.0,
+          "micro_plus4_all_found": 0.1111,
+          "macro_plus2repos_all_missed": 0.0,
+          "macro_plus2repos_all_found": 0.1429
+        },
+        "T14": {
+          "label": "trusera-ai-bom, --deep",
+          "baseline_macro_14repos": 0.0,
+          "baseline_micro_32rels": 0.0,
+          "micro_plus4_all_missed": 0.0,
+          "micro_plus4_all_found": 0.1111,
+          "macro_plus2repos_all_missed": 0.0,
+          "macro_plus2repos_all_found": 0.1429
+        }
+      },
+      "empirical_confirmed_outside_ref_by_tool": {
+        "aibomgen-cli, default": {
+          "all_confirmed_outside_ref": 22,
+          "at_eligible_undetermined_site": 18
+        },
+        "airom, pinned rules": {
+          "all_confirmed_outside_ref": 2,
+          "at_eligible_undetermined_site": 2
+        },
+        "cdxgen, AIBOM mode": {
+          "all_confirmed_outside_ref": 13,
+          "at_eligible_undetermined_site": 12
+        },
+        "cdxgen, T-AI mode": {
+          "all_confirmed_outside_ref": 13,
+          "at_eligible_undetermined_site": 12
+        },
+        "deltacodec-aibom-cli, default": {
+          "all_confirmed_outside_ref": 2,
+          "at_eligible_undetermined_site": 2
+        },
+        "hts-aibom, default": {
+          "all_confirmed_outside_ref": 0,
+          "at_eligible_undetermined_site": 0
+        },
+        "operational-aibom, default": {
+          "all_confirmed_outside_ref": 0,
+          "at_eligible_undetermined_site": 0
+        },
+        "trusera-ai-bom, default": {
+          "all_confirmed_outside_ref": 2,
+          "at_eligible_undetermined_site": 2
+        },
+        "trusera-ai-bom, --deep": {
+          "all_confirmed_outside_ref": 2,
+          "at_eligible_undetermined_site": 2
+        }
+      }
+    }
+  },
+  "item4_rq3_audit_breakdown": {
+    "sources": [
+      "data/v2/exp005_study_analysis/bundle/outputs.json",
+      "data/v2/exp005_study_analysis/bundle/sites.json",
+      "data/v2/exp005_study_analysis/audit_decisions.jsonl",
+      "data/v2/exp005_study_analysis/audit_summary.json",
+      "data/v2/exp005_local/study-1/aibomgen-cli_default/<repo>/src (o1/o3 context verification)"
+    ],
+    "classification_rules_note": "Out-of-scope AI component = valid AI entity outside canonical Hugging Face Hub namespace/name scope: (1) hosted/commercial API or bare non-Hub model identifiers (excluding verified non-AI short tokens o1/o3 in declare-lab/HyperTTS [pinyin] and reactive-systems/ml2 [LTL propositions]), (2) AI libraries/SDKs/frameworks/hosted providers (excluding aibomgen-cli's huggingface.co/datasets URL fragment), (3) local model weight files (.pth/.pt/.gguf/.onnx/.safetensors/.ckpt). True noise = detection rule names, non-Hub URLs/paths/Markdown tokens, Python code identifiers/types, hyperparameters/config keys, scripts/generic non-weight files, mis-recorded Hub entities (wrong_type/case-altered), and other false positives.",
+    "totals_by_group": {
+      "aibom_9": {
+        "total": 12294,
+        "confirmed": 270,
+        "unsubstantiated": 215,
+        "invalid": 11741,
+        "legacy_alias": 68,
+        "invalid_out_of_scope_ai": 1525,
+        "invalid_true_noise": 10216,
+        "model_total": 11532,
+        "model_confirmed": 226,
+        "model_unsubstantiated": 214,
+        "model_invalid": 11043,
+        "model_legacy_alias": 49,
+        "dataset_total": 762,
+        "dataset_confirmed": 44,
+        "dataset_unsubstantiated": 1,
+        "dataset_invalid": 698,
+        "dataset_legacy_alias": 19
+      },
+      "paper_14": {
+        "total": 12337,
+        "confirmed": 270,
+        "unsubstantiated": 215,
+        "invalid": 11784,
+        "legacy_alias": 68,
+        "invalid_out_of_scope_ai": 1540,
+        "invalid_true_noise": 10244,
+        "model_total": 11575,
+        "model_confirmed": 226,
+        "model_unsubstantiated": 214,
+        "model_invalid": 11086,
+        "model_legacy_alias": 49,
+        "dataset_total": 762,
+        "dataset_confirmed": 44,
+        "dataset_unsubstantiated": 1,
+        "dataset_invalid": 698,
+        "dataset_legacy_alias": 19
+      },
+      "paper_13_excl_t01": {
+        "total": 3865,
+        "confirmed": 215,
+        "unsubstantiated": 122,
+        "invalid": 3469,
+        "legacy_alias": 59,
+        "invalid_out_of_scope_ai": 1476,
+        "invalid_true_noise": 1993,
+        "model_total": 3125,
+        "model_confirmed": 171,
+        "model_unsubstantiated": 121,
+        "model_invalid": 2793,
+        "model_legacy_alias": 40,
+        "dataset_total": 740,
+        "dataset_confirmed": 44,
+        "dataset_unsubstantiated": 1,
+        "dataset_invalid": 676,
+        "dataset_legacy_alias": 19
+      },
+      "all_15": {
+        "total": 12391,
+        "confirmed": 276,
+        "unsubstantiated": 216,
+        "invalid": 11830,
+        "legacy_alias": 69,
+        "invalid_out_of_scope_ai": 1545,
+        "invalid_true_noise": 10285,
+        "model_total": 11629,
+        "model_confirmed": 232,
+        "model_unsubstantiated": 215,
+        "model_invalid": 11132,
+        "model_legacy_alias": 50,
+        "dataset_total": 762,
+        "dataset_confirmed": 44,
+        "dataset_unsubstantiated": 1,
+        "dataset_invalid": 698,
+        "dataset_legacy_alias": 19
+      }
+    },
+    "per_tool": {
+      "T01": {
+        "label": "aibomgen-cli, default",
+        "role": "aibom",
+        "total": 8472,
+        "confirmed": 55,
+        "unsubstantiated": 93,
+        "invalid": 8315,
+        "legacy_alias": 9,
+        "invalid_out_of_scope_ai": 64,
+        "invalid_out_of_scope_ai_pct_of_total": 0.8,
+        "invalid_out_of_scope_ai_pct_of_invalid": 0.8,
+        "invalid_true_noise": 8251,
+        "invalid_true_noise_pct_of_total": 97.4,
+        "invalid_true_noise_pct_of_invalid": 99.2,
+        "invalid_subcategories": {
+          "non_hub_url_path_or_markdown": 8183,
+          "misrecorded_hub_entity": 45,
+          "hosted_or_nonhub_model": 33,
+          "local_weight_file": 28,
+          "script_or_generic_file": 13,
+          "code_identifier_or_type": 10,
+          "ai_library_or_provider": 3
+        },
+        "by_type": {
+          "model": {
+            "total": 8450,
+            "confirmed": 55,
+            "unsubstantiated": 93,
+            "invalid": 8293,
+            "legacy_alias": 9,
+            "invalid_out_of_scope_ai": 64,
+            "invalid_true_noise": 8229
+          },
+          "dataset": {
+            "total": 22,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 22,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 22
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "efficientnet-b0",
+            4
+          ],
+          [
+            "bert-base-uncased",
+            4
+          ],
+          [
+            "bert-base-cased",
+            2
+          ],
+          [
+            "gpt2-large",
+            2
+          ],
+          [
+            "transformers",
+            2
+          ],
+          [
+            "efficientnet-b4",
+            1
+          ],
+          [
+            "text-embedding-004",
+            1
+          ],
+          [
+            "openai/gpt-3.5-turbo-0301",
+            1
+          ],
+          [
+            "openai/text-curie-001",
+            1
+          ],
+          [
+            "gemini/gemini-2.0-flash",
+            1
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "arxiv.org/abs",
+            50
+          ],
+          [
+            "img.shields.io/badge",
+            29
+          ],
+          [
+            "path/to",
+            18
+          ],
+          [
+            "and/or",
+            13
+          ],
+          [
+            "arxiv.org/pdf",
+            12
+          ],
+          [
+            "venv/bin",
+            12
+          ],
+          [
+            "img.shields.io/github",
+            12
+          ],
+          [
+            "pypi.org/project",
+            12
+          ],
+          [
+            "github.com/huggingface",
+            12
+          ],
+          [
+            "drive.google.com/file",
+            12
+          ]
+        ]
+      },
+      "T02": {
+        "label": "airom, pinned rules",
+        "role": "aibom",
+        "total": 323,
+        "confirmed": 44,
+        "unsubstantiated": 0,
+        "invalid": 270,
+        "legacy_alias": 9,
+        "invalid_out_of_scope_ai": 87,
+        "invalid_out_of_scope_ai_pct_of_total": 26.9,
+        "invalid_out_of_scope_ai_pct_of_invalid": 32.2,
+        "invalid_true_noise": 183,
+        "invalid_true_noise_pct_of_total": 56.7,
+        "invalid_true_noise_pct_of_invalid": 67.8,
+        "invalid_subcategories": {
+          "hyperparameter_or_config": 116,
+          "hosted_or_nonhub_model": 72,
+          "script_or_generic_file": 33,
+          "local_weight_file": 15,
+          "misrecorded_hub_entity": 10,
+          "other_false_positive": 10,
+          "code_identifier_or_type": 7,
+          "non_hub_url_path_or_markdown": 7
+        },
+        "by_type": {
+          "model": {
+            "total": 123,
+            "confirmed": 24,
+            "unsubstantiated": 0,
+            "invalid": 98,
+            "legacy_alias": 1,
+            "invalid_out_of_scope_ai": 87,
+            "invalid_true_noise": 11
+          },
+          "dataset": {
+            "total": 200,
+            "confirmed": 20,
+            "unsubstantiated": 0,
+            "invalid": 172,
+            "legacy_alias": 8,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 172
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "gpt-4o",
+            6
+          ],
+          [
+            "all-minilm-l6-v2",
+            5
+          ],
+          [
+            "all-MiniLM-L6-v2",
+            4
+          ],
+          [
+            "gemini-2.5-flash",
+            4
+          ],
+          [
+            "gemini-2.5-pro",
+            4
+          ],
+          [
+            "gemini-2.0-flash",
+            3
+          ],
+          [
+            "gpt-4o-mini",
+            3
+          ],
+          [
+            "text-embedding-3-small",
+            3
+          ],
+          [
+            "gpt-3.5-turbo",
+            2
+          ],
+          [
+            "claude-sonnet-4-20250514",
+            2
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "temperature",
+            25
+          ],
+          [
+            "weight_decay",
+            17
+          ],
+          [
+            "top_p",
+            11
+          ],
+          [
+            "max_tokens",
+            10
+          ],
+          [
+            "system-prompt",
+            9
+          ],
+          [
+            "top_k",
+            8
+          ],
+          [
+            "learning_rate",
+            7
+          ],
+          [
+            "max_new_tokens",
+            7
+          ],
+          [
+            "prompt-template",
+            4
+          ],
+          [
+            "json",
+            3
+          ]
+        ]
+      },
+      "T05": {
+        "label": "cdxgen, AIBOM mode",
+        "role": "aibom",
+        "total": 760,
+        "confirmed": 41,
+        "unsubstantiated": 48,
+        "invalid": 663,
+        "legacy_alias": 8,
+        "invalid_out_of_scope_ai": 98,
+        "invalid_out_of_scope_ai_pct_of_total": 12.9,
+        "invalid_out_of_scope_ai_pct_of_invalid": 14.8,
+        "invalid_true_noise": 565,
+        "invalid_true_noise_pct_of_total": 74.3,
+        "invalid_true_noise_pct_of_invalid": 85.2,
+        "invalid_subcategories": {
+          "code_identifier_or_type": 482,
+          "hosted_or_nonhub_model": 85,
+          "non_hub_url_path_or_markdown": 57,
+          "other_false_positive": 19,
+          "ai_library_or_provider": 11,
+          "misrecorded_hub_entity": 6,
+          "local_weight_file": 2,
+          "script_or_generic_file": 1
+        },
+        "by_type": {
+          "model": {
+            "total": 756,
+            "confirmed": 40,
+            "unsubstantiated": 48,
+            "invalid": 660,
+            "legacy_alias": 8,
+            "invalid_out_of_scope_ai": 98,
+            "invalid_true_noise": 562
+          },
+          "dataset": {
+            "total": 4,
+            "confirmed": 1,
+            "unsubstantiated": 0,
+            "invalid": 3,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 3
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "transformers",
+            6
+          ],
+          [
+            "efficientnet-b0",
+            4
+          ],
+          [
+            "gpt-4o",
+            4
+          ],
+          [
+            "bert-base-uncased",
+            4
+          ],
+          [
+            "clip-vit-base-patch32",
+            3
+          ],
+          [
+            "datasets",
+            3
+          ],
+          [
+            "gemini-2.0-flash",
+            2
+          ],
+          [
+            "gpt-3.5-turbo",
+            2
+          ],
+          [
+            "gemini-2.5-pro",
+            2
+          ],
+          [
+            "gpt-4.1",
+            2
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "str",
+            28
+          ],
+          [
+            "nn.Module",
+            15
+          ],
+          [
+            "Optional",
+            10
+          ],
+          [
+            "torch.nn.Module",
+            9
+          ],
+          [
+            "return",
+            7
+          ],
+          [
+            "model",
+            7
+          ],
+          [
+            "The",
+            6
+          ],
+          [
+            "Model",
+            6
+          ],
+          [
+            "docs/transformers",
+            6
+          ],
+          [
+            "Any",
+            6
+          ]
+        ]
+      },
+      "T07": {
+        "label": "cdxgen, T-AI mode",
+        "role": "aibom",
+        "total": 750,
+        "confirmed": 36,
+        "unsubstantiated": 48,
+        "invalid": 658,
+        "legacy_alias": 8,
+        "invalid_out_of_scope_ai": 98,
+        "invalid_out_of_scope_ai_pct_of_total": 13.1,
+        "invalid_out_of_scope_ai_pct_of_invalid": 14.9,
+        "invalid_true_noise": 560,
+        "invalid_true_noise_pct_of_total": 74.7,
+        "invalid_true_noise_pct_of_invalid": 85.1,
+        "invalid_subcategories": {
+          "code_identifier_or_type": 477,
+          "hosted_or_nonhub_model": 85,
+          "non_hub_url_path_or_markdown": 57,
+          "other_false_positive": 19,
+          "ai_library_or_provider": 11,
+          "misrecorded_hub_entity": 6,
+          "local_weight_file": 2,
+          "script_or_generic_file": 1
+        },
+        "by_type": {
+          "model": {
+            "total": 746,
+            "confirmed": 35,
+            "unsubstantiated": 48,
+            "invalid": 655,
+            "legacy_alias": 8,
+            "invalid_out_of_scope_ai": 98,
+            "invalid_true_noise": 557
+          },
+          "dataset": {
+            "total": 4,
+            "confirmed": 1,
+            "unsubstantiated": 0,
+            "invalid": 3,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 3
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "transformers",
+            6
+          ],
+          [
+            "efficientnet-b0",
+            4
+          ],
+          [
+            "gpt-4o",
+            4
+          ],
+          [
+            "bert-base-uncased",
+            4
+          ],
+          [
+            "clip-vit-base-patch32",
+            3
+          ],
+          [
+            "datasets",
+            3
+          ],
+          [
+            "gemini-2.0-flash",
+            2
+          ],
+          [
+            "gpt-3.5-turbo",
+            2
+          ],
+          [
+            "gemini-2.5-pro",
+            2
+          ],
+          [
+            "gpt-4.1",
+            2
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "str",
+            28
+          ],
+          [
+            "nn.Module",
+            15
+          ],
+          [
+            "Optional",
+            10
+          ],
+          [
+            "torch.nn.Module",
+            9
+          ],
+          [
+            "return",
+            7
+          ],
+          [
+            "model",
+            7
+          ],
+          [
+            "The",
+            6
+          ],
+          [
+            "Model",
+            6
+          ],
+          [
+            "docs/transformers",
+            6
+          ],
+          [
+            "Any",
+            6
+          ]
+        ]
+      },
+      "T08": {
+        "label": "deltacodec-aibom-cli, default",
+        "role": "aibom",
+        "total": 393,
+        "confirmed": 48,
+        "unsubstantiated": 10,
+        "invalid": 317,
+        "legacy_alias": 18,
+        "invalid_out_of_scope_ai": 29,
+        "invalid_out_of_scope_ai_pct_of_total": 7.4,
+        "invalid_out_of_scope_ai_pct_of_invalid": 9.1,
+        "invalid_true_noise": 288,
+        "invalid_true_noise_pct_of_total": 73.3,
+        "invalid_true_noise_pct_of_invalid": 90.9,
+        "invalid_subcategories": {
+          "other_false_positive": 130,
+          "script_or_generic_file": 124,
+          "code_identifier_or_type": 22,
+          "local_weight_file": 15,
+          "hosted_or_nonhub_model": 13,
+          "non_hub_url_path_or_markdown": 12,
+          "ai_library_or_provider": 1
+        },
+        "by_type": {
+          "model": {
+            "total": 149,
+            "confirmed": 26,
+            "unsubstantiated": 9,
+            "invalid": 107,
+            "legacy_alias": 7,
+            "invalid_out_of_scope_ai": 28,
+            "invalid_true_noise": 79
+          },
+          "dataset": {
+            "total": 244,
+            "confirmed": 22,
+            "unsubstantiated": 1,
+            "invalid": 210,
+            "legacy_alias": 11,
+            "invalid_out_of_scope_ai": 1,
+            "invalid_true_noise": 209
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "efficientnet-b0",
+            4
+          ],
+          [
+            "bert-base-uncased",
+            3
+          ],
+          [
+            "bert-base-cased",
+            2
+          ],
+          [
+            "efficientnet-b4",
+            1
+          ],
+          [
+            "albert-base-v2",
+            1
+          ],
+          [
+            "1000-shuffle-order.pth",
+            1
+          ],
+          [
+            "caltech101.pth",
+            1
+          ],
+          [
+            "dtd.pth",
+            1
+          ],
+          [
+            "eurosat.pth",
+            1
+          ],
+          [
+            "fgvc_aircraft.pth",
+            1
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "train.py",
+            21
+          ],
+          [
+            "Wikipedia",
+            8
+          ],
+          [
+            "trainer.py",
+            7
+          ],
+          [
+            "WebText",
+            6
+          ],
+          [
+            "data",
+            6
+          ],
+          [
+            "BooksCorpus",
+            6
+          ],
+          [
+            "load_dataset",
+            4
+          ],
+          [
+            "CommonCrawl",
+            4
+          ],
+          [
+            "GitHub",
+            4
+          ],
+          [
+            "LAION-2B",
+            3
+          ]
+        ]
+      },
+      "T09": {
+        "label": "hts-aibom, default",
+        "role": "aibom",
+        "total": 354,
+        "confirmed": 0,
+        "unsubstantiated": 0,
+        "invalid": 354,
+        "legacy_alias": 0,
+        "invalid_out_of_scope_ai": 32,
+        "invalid_out_of_scope_ai_pct_of_total": 9.0,
+        "invalid_out_of_scope_ai_pct_of_invalid": 9.0,
+        "invalid_true_noise": 322,
+        "invalid_true_noise_pct_of_total": 91.0,
+        "invalid_true_noise_pct_of_invalid": 91.0,
+        "invalid_subcategories": {
+          "detection_rule_name": 313,
+          "hosted_or_nonhub_model": 17,
+          "local_weight_file": 15,
+          "script_or_generic_file": 9
+        },
+        "by_type": {
+          "model": {
+            "total": 76,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 76,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 32,
+            "invalid_true_noise": 44
+          },
+          "dataset": {
+            "total": 278,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 278,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 278
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "gpt-4o",
+            6
+          ],
+          [
+            "gpt-4.1",
+            2
+          ],
+          [
+            "gemini-2.0-flash",
+            1
+          ],
+          [
+            "claude-v1.3",
+            1
+          ],
+          [
+            "gemini-2.0-flash-lite",
+            1
+          ],
+          [
+            "Mistral-7B-v0.1",
+            1
+          ],
+          [
+            "Mixtral-8x7B",
+            1
+          ],
+          [
+            "mistral-7b-instruct-v0.1",
+            1
+          ],
+          [
+            "gemini-2.5-pro",
+            1
+          ],
+          [
+            "mistral-7b-sft-constitutional-ai",
+            1
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "<RAW:BigQuery table reference>",
+            78
+          ],
+          [
+            "<RAW:Possible business data sent to AI flow>",
+            39
+          ],
+          [
+            "<RAW:Transformers dependency>",
+            34
+          ],
+          [
+            "<RAW:Prompt template or system prompt>",
+            32
+          ],
+          [
+            "<RAW:Hugging Face dataset load>",
+            29
+          ],
+          [
+            "<RAW:Delta Lake reference>",
+            28
+          ],
+          [
+            "<RAW:Hugging Face dataset path>",
+            23
+          ],
+          [
+            "<RAW:RAG pipeline usage>",
+            17
+          ],
+          [
+            "<RAW:Secret-named template variable in prompt>",
+            11
+          ],
+          [
+            "<RAW:Parquet dataset read>",
+            5
+          ]
+        ]
+      },
+      "T10": {
+        "label": "operational-aibom, default",
+        "role": "aibom",
+        "total": 207,
+        "confirmed": 0,
+        "unsubstantiated": 0,
+        "invalid": 207,
+        "legacy_alias": 0,
+        "invalid_out_of_scope_ai": 189,
+        "invalid_out_of_scope_ai_pct_of_total": 91.3,
+        "invalid_out_of_scope_ai_pct_of_invalid": 91.3,
+        "invalid_true_noise": 18,
+        "invalid_true_noise_pct_of_total": 8.7,
+        "invalid_true_noise_pct_of_invalid": 8.7,
+        "invalid_subcategories": {
+          "hosted_or_nonhub_model": 174,
+          "script_or_generic_file": 16,
+          "local_weight_file": 15,
+          "short_token_false_positive": 2
+        },
+        "by_type": {
+          "model": {
+            "total": 197,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 197,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 189,
+            "invalid_true_noise": 8
+          },
+          "dataset": {
+            "total": 10,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 10,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 10
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "gpt-4o",
+            11
+          ],
+          [
+            "gpt-4o-mini",
+            6
+          ],
+          [
+            "gpt-3.5-turbo",
+            6
+          ],
+          [
+            "gpt-4",
+            6
+          ],
+          [
+            "gemini-2.0-flash",
+            5
+          ],
+          [
+            "claude-3-opus-20240229",
+            4
+          ],
+          [
+            "gemini-2.5-flash",
+            4
+          ],
+          [
+            "gemini-2.5-pro",
+            4
+          ],
+          [
+            "gpt-4-turbo",
+            3
+          ],
+          [
+            "text-embedding-3-small",
+            3
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "o3",
+            2
+          ],
+          [
+            "countdown.jsonl",
+            1
+          ],
+          [
+            "gpqa.jsonl",
+            1
+          ],
+          [
+            "gsm8k.jsonl",
+            1
+          ],
+          [
+            "humaneval.jsonl",
+            1
+          ],
+          [
+            "math500.jsonl",
+            1
+          ],
+          [
+            "sudoku.csv",
+            1
+          ],
+          [
+            "templates.pkl",
+            1
+          ],
+          [
+            "tiles.pkl",
+            1
+          ],
+          [
+            "links.csv",
+            1
+          ]
+        ]
+      },
+      "T15": {
+        "label": "trusera-ai-bom, default",
+        "role": "aibom",
+        "total": 312,
+        "confirmed": 23,
+        "unsubstantiated": 8,
+        "invalid": 273,
+        "legacy_alias": 8,
+        "invalid_out_of_scope_ai": 263,
+        "invalid_out_of_scope_ai_pct_of_total": 84.3,
+        "invalid_out_of_scope_ai_pct_of_invalid": 96.3,
+        "invalid_true_noise": 10,
+        "invalid_true_noise_pct_of_total": 3.2,
+        "invalid_true_noise_pct_of_invalid": 3.7,
+        "invalid_subcategories": {
+          "ai_library_or_provider": 234,
+          "local_weight_file": 15,
+          "hosted_or_nonhub_model": 14,
+          "non_hub_url_path_or_markdown": 9,
+          "code_identifier_or_type": 1
+        },
+        "by_type": {
+          "model": {
+            "total": 312,
+            "confirmed": 23,
+            "unsubstantiated": 8,
+            "invalid": 273,
+            "legacy_alias": 8,
+            "invalid_out_of_scope_ai": 263,
+            "invalid_true_noise": 10
+          },
+          "dataset": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "<RAW:HuggingFace Transformers>",
+            66
+          ],
+          [
+            "transformers",
+            36
+          ],
+          [
+            "<RAW:HuggingFace Transformers Model>",
+            21
+          ],
+          [
+            "openai",
+            13
+          ],
+          [
+            "OpenAI",
+            13
+          ],
+          [
+            "vLLM",
+            12
+          ],
+          [
+            "huggingface-hub",
+            10
+          ],
+          [
+            "huggingface_hub",
+            7
+          ],
+          [
+            "sentence-transformers",
+            7
+          ],
+          [
+            "boto3",
+            6
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "<RAW:path/to/LLaDAMoE>",
+            1
+          ],
+          [
+            "<RAW:JeffreyXiang/TRELLIS-image-large/ckpts/ss_enc_conv3d_16l8_fp16>",
+            1
+          ],
+          [
+            "pretrained",
+            1
+          ],
+          [
+            "<RAW:applications/Customization/distilbert-base-uncased>",
+            1
+          ],
+          [
+            "<RAW:applications/Customization/gpt2>",
+            1
+          ],
+          [
+            "<RAW:applications/Customization/roberta-base>",
+            1
+          ],
+          [
+            "<RAW:applications/Customization/wav2vec2-base-960h>",
+            1
+          ],
+          [
+            "<RAW:HuggingFace API Key>",
+            1
+          ],
+          [
+            "<RAW:efficientnet-{}>",
+            1
+          ],
+          [
+            "<RAW:{MODEL_NAME}>",
+            1
+          ]
+        ]
+      },
+      "T14": {
+        "label": "trusera-ai-bom, --deep",
+        "role": "aibom",
+        "total": 723,
+        "confirmed": 23,
+        "unsubstantiated": 8,
+        "invalid": 684,
+        "legacy_alias": 8,
+        "invalid_out_of_scope_ai": 665,
+        "invalid_out_of_scope_ai_pct_of_total": 92.0,
+        "invalid_out_of_scope_ai_pct_of_invalid": 97.2,
+        "invalid_true_noise": 19,
+        "invalid_true_noise_pct_of_total": 2.6,
+        "invalid_true_noise_pct_of_invalid": 2.8,
+        "invalid_subcategories": {
+          "ai_library_or_provider": 403,
+          "hosted_or_nonhub_model": 247,
+          "local_weight_file": 15,
+          "non_hub_url_path_or_markdown": 9,
+          "short_token_false_positive": 8,
+          "other_false_positive": 1,
+          "code_identifier_or_type": 1
+        },
+        "by_type": {
+          "model": {
+            "total": 723,
+            "confirmed": 23,
+            "unsubstantiated": 8,
+            "invalid": 684,
+            "legacy_alias": 8,
+            "invalid_out_of_scope_ai": 665,
+            "invalid_true_noise": 19
+          },
+          "dataset": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "<RAW:HuggingFace Transformers>",
+            66
+          ],
+          [
+            "<RAW:HuggingFace (import: transformers)>",
+            50
+          ],
+          [
+            "transformers",
+            36
+          ],
+          [
+            "<RAW:HuggingFace (import: huggingface_hub)>",
+            24
+          ],
+          [
+            "<RAW:HuggingFace Transformers Model>",
+            21
+          ],
+          [
+            "openai",
+            13
+          ],
+          [
+            "OpenAI",
+            13
+          ],
+          [
+            "<RAW:OpenAI (import: openai)>",
+            13
+          ],
+          [
+            "vLLM",
+            12
+          ],
+          [
+            "huggingface-hub",
+            10
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "o1",
+            2
+          ],
+          [
+            "o3",
+            2
+          ],
+          [
+            "<RAW:Model reference: o1>",
+            2
+          ],
+          [
+            "<RAW:Model reference: o3>",
+            2
+          ],
+          [
+            "qwen",
+            1
+          ],
+          [
+            "<RAW:path/to/LLaDAMoE>",
+            1
+          ],
+          [
+            "<RAW:JeffreyXiang/TRELLIS-image-large/ckpts/ss_enc_conv3d_16l8_fp16>",
+            1
+          ],
+          [
+            "pretrained",
+            1
+          ],
+          [
+            "<RAW:applications/Customization/distilbert-base-uncased>",
+            1
+          ],
+          [
+            "<RAW:applications/Customization/gpt2>",
+            1
+          ]
+        ]
+      },
+      "T03": {
+        "label": "aisbom (control)",
+        "role": "control",
+        "total": 43,
+        "confirmed": 0,
+        "unsubstantiated": 0,
+        "invalid": 43,
+        "legacy_alias": 0,
+        "invalid_out_of_scope_ai": 15,
+        "invalid_out_of_scope_ai_pct_of_total": 34.9,
+        "invalid_out_of_scope_ai_pct_of_invalid": 34.9,
+        "invalid_true_noise": 28,
+        "invalid_true_noise_pct_of_total": 65.1,
+        "invalid_true_noise_pct_of_invalid": 65.1,
+        "invalid_subcategories": {
+          "script_or_generic_file": 26,
+          "local_weight_file": 15,
+          "code_identifier_or_type": 2
+        },
+        "by_type": {
+          "model": {
+            "total": 43,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 43,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 15,
+            "invalid_true_noise": 28
+          },
+          "dataset": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "1000-shuffle-order.pth",
+            1
+          ],
+          [
+            "caltech101.pth",
+            1
+          ],
+          [
+            "dtd.pth",
+            1
+          ],
+          [
+            "eurosat.pth",
+            1
+          ],
+          [
+            "fgvc_aircraft.pth",
+            1
+          ],
+          [
+            "food101.pth",
+            1
+          ],
+          [
+            "imagenet.pth",
+            1
+          ],
+          [
+            "imagenet_100.pth",
+            1
+          ],
+          [
+            "oxford_flowers.pth",
+            1
+          ],
+          [
+            "oxford_pets.pth",
+            1
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "constants.py",
+            2
+          ],
+          [
+            "class_order_100.npy",
+            1
+          ],
+          [
+            "imagenet_split_100.npy",
+            1
+          ],
+          [
+            "templates.pkl",
+            1
+          ],
+          [
+            "start_server.bat",
+            1
+          ],
+          [
+            "tiles.pkl",
+            1
+          ],
+          [
+            "20190408_183047_triangle_0_journal_0_1_1000.h5",
+            1
+          ],
+          [
+            "20190408_183047_triangle_0_journal_0_2_1000.h5",
+            1
+          ],
+          [
+            "20190409_124450_triangle_0_journal_2_0_1000.h5",
+            1
+          ],
+          [
+            "imdb_res.npy",
+            1
+          ]
+        ]
+      },
+      "T06": {
+        "label": "cdxgen, default SBOM (control)",
+        "role": "control",
+        "total": 0,
+        "confirmed": 0,
+        "unsubstantiated": 0,
+        "invalid": 0,
+        "legacy_alias": 0,
+        "invalid_out_of_scope_ai": 0,
+        "invalid_out_of_scope_ai_pct_of_total": 0.0,
+        "invalid_out_of_scope_ai_pct_of_invalid": 0.0,
+        "invalid_true_noise": 0,
+        "invalid_true_noise_pct_of_total": 0.0,
+        "invalid_true_noise_pct_of_invalid": 0.0,
+        "invalid_subcategories": {},
+        "by_type": {
+          "model": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          },
+          "dataset": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          }
+        },
+        "top_out_of_scope_ai_strings": [],
+        "top_true_noise_strings": []
+      },
+      "T11": {
+        "label": "pip-audit (control)",
+        "role": "control",
+        "total": 0,
+        "confirmed": 0,
+        "unsubstantiated": 0,
+        "invalid": 0,
+        "legacy_alias": 0,
+        "invalid_out_of_scope_ai": 0,
+        "invalid_out_of_scope_ai_pct_of_total": 0.0,
+        "invalid_out_of_scope_ai_pct_of_invalid": 0.0,
+        "invalid_true_noise": 0,
+        "invalid_true_noise_pct_of_total": 0.0,
+        "invalid_true_noise_pct_of_invalid": 0.0,
+        "invalid_subcategories": {},
+        "by_type": {
+          "model": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          },
+          "dataset": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          }
+        },
+        "top_out_of_scope_ai_strings": [],
+        "top_true_noise_strings": []
+      },
+      "T12": {
+        "label": "syft (control)",
+        "role": "control",
+        "total": 0,
+        "confirmed": 0,
+        "unsubstantiated": 0,
+        "invalid": 0,
+        "legacy_alias": 0,
+        "invalid_out_of_scope_ai": 0,
+        "invalid_out_of_scope_ai_pct_of_total": 0.0,
+        "invalid_out_of_scope_ai_pct_of_invalid": 0.0,
+        "invalid_true_noise": 0,
+        "invalid_true_noise_pct_of_total": 0.0,
+        "invalid_true_noise_pct_of_invalid": 0.0,
+        "invalid_subcategories": {},
+        "by_type": {
+          "model": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          },
+          "dataset": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          }
+        },
+        "top_out_of_scope_ai_strings": [],
+        "top_true_noise_strings": []
+      },
+      "T13": {
+        "label": "trivy (control)",
+        "role": "control",
+        "total": 0,
+        "confirmed": 0,
+        "unsubstantiated": 0,
+        "invalid": 0,
+        "legacy_alias": 0,
+        "invalid_out_of_scope_ai": 0,
+        "invalid_out_of_scope_ai_pct_of_total": 0.0,
+        "invalid_out_of_scope_ai_pct_of_invalid": 0.0,
+        "invalid_true_noise": 0,
+        "invalid_true_noise_pct_of_total": 0.0,
+        "invalid_true_noise_pct_of_invalid": 0.0,
+        "invalid_subcategories": {},
+        "by_type": {
+          "model": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          },
+          "dataset": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          }
+        },
+        "top_out_of_scope_ai_strings": [],
+        "top_true_noise_strings": []
+      },
+      "T04": {
+        "label": "akumar-aibom, source run (supplementary)",
+        "role": "supplementary",
+        "total": 54,
+        "confirmed": 6,
+        "unsubstantiated": 1,
+        "invalid": 46,
+        "legacy_alias": 1,
+        "invalid_out_of_scope_ai": 5,
+        "invalid_out_of_scope_ai_pct_of_total": 9.3,
+        "invalid_out_of_scope_ai_pct_of_invalid": 10.9,
+        "invalid_true_noise": 41,
+        "invalid_true_noise_pct_of_total": 75.9,
+        "invalid_true_noise_pct_of_invalid": 89.1,
+        "invalid_subcategories": {
+          "other_false_positive": 22,
+          "code_identifier_or_type": 12,
+          "non_hub_url_path_or_markdown": 7,
+          "hosted_or_nonhub_model": 5
+        },
+        "by_type": {
+          "model": {
+            "total": 54,
+            "confirmed": 6,
+            "unsubstantiated": 1,
+            "invalid": 46,
+            "legacy_alias": 1,
+            "invalid_out_of_scope_ai": 5,
+            "invalid_true_noise": 41
+          },
+          "dataset": {
+            "total": 0,
+            "confirmed": 0,
+            "unsubstantiated": 0,
+            "invalid": 0,
+            "legacy_alias": 0,
+            "invalid_out_of_scope_ai": 0,
+            "invalid_true_noise": 0
+          }
+        },
+        "top_out_of_scope_ai_strings": [
+          [
+            "gpt-4-0613",
+            1
+          ],
+          [
+            "GPT-5.4",
+            1
+          ],
+          [
+            "gemini/gemini-2.0-flash-lite",
+            1
+          ],
+          [
+            "gpt-3.5-turbo",
+            1
+          ],
+          [
+            "gpt-4-turbo-preview",
+            1
+          ]
+        ],
+        "top_true_noise_strings": [
+          [
+            "unknown",
+            12
+          ],
+          [
+            "phonetic_aware_demucs",
+            1
+          ],
+          [
+            "<RAW:phonetic_aware_demucs # either demucs or dwave>",
+            1
+          ],
+          [
+            "<RAW:HiFi-GAN\" # support 'HiFi-GAN', 'MelGAN>",
+            1
+          ],
+          [
+            "<RAW:speechbrain-hifigan\" # support 'HiFi-GAN', 'MelGAN>",
+            1
+          ],
+          [
+            "<RAW:speechbrain-hifigan\" # support 'HiFi-GAN', 'MelGAN', 'speechbrain-hifigan>",
+            1
+          ],
+          [
+            "<RAW:#model>",
+            1
+          ],
+          [
+            "<RAW:baseline    # random, baseline, rnd, ride>",
+            1
+          ],
+          [
+            "<RAW:lt_cnn            # character model? none, lt_cnn*, cnn, gru, lstm>",
+            1
+          ],
+          [
+            "<RAW:none              # character model? none, lt_cnn*, cnn, gru, lstm>",
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "item5_generator_funnel": {
+    "sources": [
+      "experiments/EXP-2026-002/census_documentation.jsonl",
+      "experiments/EXP-2026-002/analysis/eligibility.json",
+      "experiments/EXP-2026-002/analysis/eligibility.md",
+      "experiments/EXP-2026-005/prep/generator_inclusion.md"
+    ],
+    "census_date_utc": "2026-10-02T08:02:47Z",
+    "census_revision2_utc": "2026-10-02T08:18:05Z",
+    "funnel_summary": {
+      "total_census_entries": 25,
+      "unique_tool_urls": 23,
+      "role_counts": {
+        "counted": 7,
+        "diagnostic": 1,
+        "excluded: criterion 4": 1,
+        "excluded: criterion 1": 1,
+        "control": 7,
+        "excluded: commercial": 1,
+        "excluded: other_contract": 5,
+        "excluded: runtime_track": 1,
+        "excluded: criterion 2": 1
+      },
+      "study_included_aibom_tools": 7,
+      "study_included_aibom_configurations": 9,
+      "study_included_controls": 5,
+      "study_supplementary_not_counted": "akumar0205/AIBOM (source-run adaptation; failed C2 documented install)",
+      "study_diagnostic_excluded": "Cisco AI Defense aibom (1.10.0; requires mandatory LLM, self-hosted Ollama failed/timed out with 0/15 agentic verdicts)",
+      "excluded_repository_input_candidates": [
+        "Drako Agent-BOM (excluded C1: Business Source License 1.1, not open source)",
+        "safedep xbom (excluded C4: emits only CycloneDX library/application components)",
+        "Snyk snyk aibom (excluded C1/C2: commercial product)",
+        "akumar0205/AIBOM default install (excluded C2: 20/20 build_failed through documented install; kept as supplementary source-run only)",
+        "Cisco AI Defense aibom (diagnostic only: mandatory LLM, self-hosted path produced 0/15 agentic verdicts)"
+      ],
+      "excluded_non_repo_input_contracts": [
+        "ALOHA (Hub model ID input)",
+        "OWASP AIBOM Generator (Hub model ID input)",
+        "Google k8s-aibom (Kubernetes cluster input)",
+        "AIGen (MLflow tracking server + remote sources)",
+        "AIBoMGen platform v1 (managed training platform)",
+        "roar / treqs (runtime track candidate, blocked by hosted-service dependency)",
+        "kriskimmerle/aibom (model weight/manifest inspection only, C4 unclear; not counted)"
+      ]
+    },
+    "entries": [
+      {
+        "tool": "cdxgen (AI/ML BOM mode: `aibom` / `-t ai`)",
+        "group": "repository-input candidate",
+        "repo_url": "https://github.com/cdxgen/cdxgen",
+        "stars_at_census": 1082,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v13.2.0 @ 3cf97ae6c10b",
+        "release": "v13.2.0 (published 2026-09-22T16:14:44Z); a v12.8.5 maintenance release was published 2026-09-29",
+        "head_sha": "98377ec0c795",
+        "track": "repository-input",
+        "role": "counted",
+        "c1_open_source": "MET",
+        "c2_installable": "MET",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"Generate CycloneDX AI/ML BOMs from source, Hugging Face URLs/purls, Modelfiles, or GGUF artifacts (`-t ai` defaults)\" (README L164); `aibom .` (docs/AI_BOM.md L40).",
+        "output_formats": "CycloneDX 1.7 by default, 1.6 and 2.0 selectable; SPDX 3.0.1 JSON-LD export (README L15, L487).",
+        "detection_method": "Regular expressions over JS/TS, Python, notebook, shell and prompt-config text (model assignments, from_pretrained / pipeline / InferenceClient, huggingface.co URLs), import classification against a package table, host and URL matching; header parsing of GGUF, safetensors, ONNX; Modelfile parsing; local Hugging Face repo metadata. The method class is read from code; the docs do not name it."
+      },
+      {
+        "tool": "Cisco AI Defense `aibom` (cisco-aibom)",
+        "group": "repository-input candidate",
+        "repo_url": "https://github.com/cisco-ai-defense/aibom",
+        "stars_at_census": 113,
+        "licence_spdx": "Apache-2.0",
+        "pin": "1.10.0 @ 5e4bd8faeaec",
+        "release": "1.10.0 (published 2026-08-17T19:00:03Z)",
+        "head_sha": "8d7bec099d5d",
+        "track": "repository-input, conditional on accepting a mandatory LLM at analysis time",
+        "role": "diagnostic",
+        "c1_open_source": "MET",
+        "c2_installable": "MET for installation; UNCLEAR for the criterion's intent",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"Cisco AI BOM scans codebases, container images, and cloud environments to produce an AI Bill of Materials\" (README L7); `cisco-aibom analyze /path/to/project -o json -O report.json` (README L178-179).",
+        "output_formats": "JSON (own schema), CycloneDX 1.6 \"(ML-BOM profile)\", SPDX 3.0 \"with AI and Dataset profiles\", SARIF 2.1.0, HTML, Markdown, CSV, JUnit, API (README L400-411).",
+        "detection_method": "\"Tier 1 (deterministic high-confidence), Tier 2 (cross-reference resolution), Tier 3 (agentic LLM reasoning). Tier 1 code-level detection is deepest for Python (LibCST); other languages extract imports and literal patterns via tree-sitter\" (README L35). Also manifest parsing, a DuckDB symbol catalogue, env-var cross-referencing, and regular expressions in the model detector."
+      },
+      {
+        "tool": "Trusera `ai-bom`",
+        "group": "repository-input candidate",
+        "repo_url": "https://github.com/Trusera/ai-bom",
+        "stars_at_census": 340,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v3.6.0 (tag, no GitHub release) @ 00992649c9ef",
+        "release": "Latest GitHub release v3.1.0 (2026-02-12, tag commit ce5539845a74c0318273d582bd1f35d507dd7f1b); newest version tag v3.6.0 has no GitHub release",
+        "head_sha": "012d53d389ca",
+        "track": "repository-input, two configurations: default (class i) and `--deep` (class ii)",
+        "role": "counted",
+        "c1_open_source": "MET",
+        "c2_installable": "MET",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "`ai-bom scan .` (README L47); \"**L1 — File System** | Read-only file access | Source code imports, configs, IaC, n8n JSON, notebooks\" (README L536).",
+        "output_formats": "CycloneDX 1.6, SARIF 2.1.0, SPDX 3.0, HTML, Markdown, CSV, JUnit, table (README L382-391); a reporter for \"Cisco AIBOM-compatible JSON\" exists (src/ai_bom/reporters/cisco_aibom.py L13-14).",
+        "detection_method": "Two configurations. Default: per-line regular expressions for imports, usage and model names (src/ai_bom/scanners/code_scanner.py L229-235; table in src/ai_bom/detectors/llm_patterns.py) plus dependency-file comparison. `--deep`: a Python `ast` scanner is switched on in addition (src/ai_bom/scanners/ast_scanner.py L10, L76, L90; src/ai_bom/cli.py L315-318, L529-533). Revision 1 called the tool a pattern scanner with an optional AST mode; revision 2 records `--deep` as a second configuration of class (ii), per ruling 8."
+      },
+      {
+        "tool": "AIBoMGen CLI (aibomgen-cli)",
+        "group": "repository-input candidate",
+        "repo_url": "https://github.com/idlab-discover/aibomgen-cli",
+        "stars_at_census": 9,
+        "licence_spdx": "AGPL-3.0",
+        "pin": "v0.2.1 @ 9093c3b90bf6",
+        "release": "v0.2.1 (published 2026-04-23T11:37:15Z)",
+        "head_sha": "a61b9582d4c8",
+        "track": "repository-input",
+        "role": "counted",
+        "c1_open_source": "MET",
+        "c2_installable": "MET",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"Walks a directory for AI-related imports across Python, YAML, JSON, Markdown, shell, Dockerfile, and JavaScript/TypeScript files. Writes one AIBOM per detected model.\" (README L93).",
+        "output_formats": "CycloneDX JSON or XML, `--spec` \"(e.g., `1.4`, `1.5`, `1.6`)\" (README L110-111); the parser accepts 1.0 to 1.6 and falls back to 1.6 (pkg/aibomgen/bomio/io.go L163-183). One BOM file per detected model.",
+        "detection_method": "Regular expressions for Hugging Face repository IDs inside known call and key patterns (from_pretrained, pipeline, hf_hub_download, snapshot_download, InferenceClient, SentenceTransformer, YAML and JSON keys, huggingface-cli, env assignments), per file class; then Hub API and model-card fetch for attributes."
+      },
+      {
+        "tool": "safedep `xbom`",
+        "group": "repository-input candidate",
+        "repo_url": "https://github.com/safedep/xbom",
+        "stars_at_census": 38,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v0.0.3 @ 4d76ed06a777",
+        "release": "v0.0.3 (published 2025-08-22T12:21:53Z)",
+        "head_sha": "2b092b7740c3",
+        "track": "excluded from the repository-input track on criterion 4",
+        "role": "excluded: criterion 4",
+        "c1_open_source": "MET",
+        "c2_installable": "MET",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "NOT MET",
+        "input_contract": "`xbom generate --dir /path/to/code --bom /path/to/bom.cdx.json` (README L52).",
+        "output_formats": "\"This will generate a CycloneDX v1.6 SBOM with AI components detected in the code base.\" (README L55); HTML report.",
+        "detection_method": "\"It uses static code analysis to identify AI products used in the code base.\" (README L128). YAML signatures of call patterns (`type: call`, `value: \"openai.*\"`) matched on a call graph built by safedep/code (tree-sitter) for Python and Java."
+      },
+      {
+        "tool": "airom",
+        "group": "repository-input candidate",
+        "repo_url": "https://github.com/airomhq/airom",
+        "stars_at_census": 16,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v0.4.7 @ 8b2e2fd299a3",
+        "release": "v0.4.7 (published 2026-09-28T09:30:32Z)",
+        "head_sha": "d9da8a4b8179",
+        "track": "repository-input",
+        "role": "counted",
+        "c1_open_source": "MET",
+        "c2_installable": "MET",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"AIROM scans a filesystem, git repo, container image, or Kubernetes workload and generates an **AI Bill of Materials**\" (README L5-6); `airom scan .` (README L23).",
+        "output_formats": "CycloneDX 1.6 (1.7 with `--cdx-version 1.7`), SPDX 3.0.1 JSON-LD, SARIF 2.1.0, native JSON (docs/mapping.md L55-56, L66).",
+        "detection_method": "\"rule engine: region lexer → Aho–Corasick → gated regex → Findings\" (docs/ARCHITECTURE.md L83); \"Per-language **region lexers** ... Not parsers, not ASTs.\" (L561-562); \"**Go source** uses stdlib `go/parser`\" (L563); manifests, lockfiles and installed metadata (README L72-74); weights \"Identified by magic bytes and header parse, and **never loaded or run**\" (README L65)."
+      },
+      {
+        "tool": "Drako Agent-BOM (`drako bom`)",
+        "group": "repository-input candidate",
+        "repo_url": "https://github.com/DrakoLabs/drako",
+        "stars_at_census": 8,
+        "licence_spdx": "NOASSERTION (GitHub); pyproject L10 `license = \"BUSL-1.1\"`",
+        "pin": "v3.0.0 @ a702ced2daac",
+        "release": "v3.0.0 (published 2026-04-10T23:33:26Z)",
+        "head_sha": "23c9b6431804",
+        "track": "excluded (licence is not open source; criterion 4 JSON undocumented)",
+        "role": "excluded: criterion 1",
+        "c1_open_source": "NOT MET",
+        "c2_installable": "MET",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "UNCLEAR",
+        "input_contract": "`drako bom .` (README L76).",
+        "output_formats": "\"Output formats: `--format text` (default) · `json` · `markdown`\" (README L83). No CycloneDX or SPDX.",
+        "detection_method": "Python `ast` walk for agents, tools and string constants matching a model-name pattern (src/drako/cli/bom.py L73, L164-363); tree-sitter for TypeScript/JavaScript with the `typescript` extra (README L384)."
+      },
+      {
+        "tool": "DeltaCodec AIBOM-CLI (`ai-bom`)",
+        "group": "repository-input candidate",
+        "repo_url": "https://github.com/DeltaCodec/AIBOM-CLI",
+        "stars_at_census": 0,
+        "licence_spdx": "MIT",
+        "pin": "no release; HEAD @ e5eebb4911b4",
+        "release": "no release, no tag",
+        "head_sha": "e5eebb4911b4",
+        "track": "repository-input (source install at commit e5eebb49)",
+        "role": "counted",
+        "c1_open_source": "MET",
+        "c2_installable": "MET at a pinned commit from source; the documented registry install resolves to another project",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"`ai-bom` scans your machine learning project and produces a structured, auditable inventory of everything it contains\" (README L12); `ai-bom scan ./my-ml-project --output bom.json` (L62).",
+        "output_formats": "\"`ai-bom` produces **SPDX 3.0 JSON**\" (README L163). The emitter writes `\"spdxVersion\": \"SPDX-3.0\"` with element types `software_package`, `dataset`, `ai_model` (aibom/output/spdx.py L33, L47, L128, L161), which are not SPDX 3 JSON-LD class names; conformance not tested.",
+        "detection_method": "Regular expressions over .py and .ipynb for from_pretrained, load_dataset, hf_hub_download / snapshot_download, torchvision / tfds / sklearn / keras dataset constructors (aibom/scanner/code_scanner.py L13-53); model files by extension with inspection (aibom/scanner/models.py L8-12); Hugging Face cache scan; `pip freeze --all` of the running interpreter scoped by requirements files (aibom/scanner/deps.py L18-47, L123-126); Hub API enrichment."
+      },
+      {
+        "tool": "Hts-Public-Fork `aibom` (AiBOM)",
+        "group": "repository-input candidate",
+        "repo_url": "https://github.com/Hts-Public-Fork/aibom",
+        "stars_at_census": 1,
+        "licence_spdx": "Apache-2.0",
+        "pin": "no release; HEAD @ b41a770b40a1 (pyproject 0.2.0)",
+        "release": "no release; one tag v0.1.0 on the root commit; pyproject at HEAD says 0.2.0",
+        "head_sha": "b41a770b40a1",
+        "track": "repository-input (source run at commit b41a770b)",
+        "role": "counted",
+        "c1_open_source": "MET",
+        "c2_installable": "MET at a pinned commit from source; registry install UNCLEAR",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"Point it at a repo, a GitHub / GitLab / Bitbucket / Gitea project, a cloud account, or a Hugging Face model and it returns a CycloneDX 1.6 ML-BOM\" (README L3-5); `python -m aibom scan .` (L44).",
+        "output_formats": "json, markdown, sarif (2.1.0), cyclonedx (1.6), HTML compliance reports (README L113-128).",
+        "detection_method": "Line-by-line keyword regular expressions per provider, framework and model-name family (src/aibom/scanner.py L107-300 RULES); manifest parsing for requirements, package.json, go.mod, pyproject (L592-700); Terraform and Helm/K8s parsers; GitHub Actions and on-disk MLflow run folders; model-artifact and dataset detectors."
+      },
+      {
+        "tool": "Syft (AI cataloguers: gguf-cataloger, safetensors-cataloger)",
+        "group": "repository-input candidate",
+        "repo_url": "https://github.com/anchore/syft",
+        "stars_at_census": 9632,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v1.54.0 @ cc326e45a621",
+        "release": "v1.54.0 (published 2026-10-01T20:54:29Z)",
+        "head_sha": "c33fa32cf100",
+        "track": "repository-input (model-file inspection)",
+        "role": "control",
+        "c1_open_source": "MET",
+        "c2_installable": "MET",
+        "c3_local_source_tree": "MET by the letter of the contract",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"Generates SBOMs for **container images**, **filesystems**, **archives**\" (README L22).",
+        "output_formats": "\"Multiple output formats (**CycloneDX**, **SPDX**, **Syft JSON**, and more)\" (README L26). Versions not read.",
+        "detection_method": "Model-file inspection only: glob `**/*.gguf` and `**/*.safetensors`, header parse; for safetensors a sibling `config.json` and the YAML front matter of a sibling README.md (`license`, `base_model`). No source-code analysis."
+      },
+      {
+        "tool": "Snyk `snyk aibom`",
+        "group": "repository-input candidate (commercial; contract only)",
+        "repo_url": "https://docs.snyk.io/developer-tools/snyk-cli/commands/aibom",
+        "stars_at_census": null,
+        "licence_spdx": "UNVERIFIED (commercial product; licence of the CLI not read)",
+        "pin": "—",
+        "release": null,
+        "head_sha": "",
+        "track": "excluded (commercial)",
+        "role": "excluded: commercial",
+        "c1_open_source": "NOT MET",
+        "c2_installable": "UNCLEAR",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"generates an AI-BOM for a local software Project written in Python, Java, JavaScript, or Go.\"",
+        "output_formats": "\"The supported format is CycloneDX v1.6 (JSON).\"; `--html` visualisation.",
+        "detection_method": "Not stated on the page."
+      },
+      {
+        "tool": "ALOHA",
+        "group": "other contract",
+        "repo_url": "https://github.com/MSR4SBOM/ALOHA",
+        "stars_at_census": 7,
+        "licence_spdx": "NOASSERTION (GitHub)",
+        "pin": "no release; HEAD @ 19734725db03",
+        "release": "no release, no tag",
+        "head_sha": "19734725db03",
+        "track": "other contract: Hub model ID",
+        "role": "excluded: other_contract",
+        "c1_open_source": "MET",
+        "c2_installable": "MET",
+        "c3_local_source_tree": "NOT MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "`python ALOHA.py <model_ID> -o <output_dir_path>`; \"**<model_ID>**: The model ID from Hugging Face in the format author/model.\" (README L22-24).",
+        "output_formats": "\"outputs a JSON file compliant with the **CycloneDX v1.6** standard\" (README L3, link markup removed).",
+        "detection_method": "Model card and Hub metadata."
+      },
+      {
+        "tool": "OWASP AIBOM Generator",
+        "group": "other contract",
+        "repo_url": "https://github.com/GenAI-Security-Project/aibom-generator",
+        "stars_at_census": 101,
+        "licence_spdx": "NOASSERTION (GitHub); pyproject `license = { text = \"Apache-2.0\" }`",
+        "pin": "no release; HEAD @ 9b8056a66c03 (pyproject 1.0.2)",
+        "release": "no release, no tag; pyproject version 1.0.2",
+        "head_sha": "9b8056a66c03",
+        "track": "other contract: Hub model ID",
+        "role": "excluded: other_contract",
+        "c1_open_source": "MET",
+        "c2_installable": "MET",
+        "c3_local_source_tree": "NOT MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"Generate an AIBOM for a Hugging Face model directly from your terminal\": `python3 -m src.cli google-bert/bert-base-uncased` (README L57-61).",
+        "output_formats": "\"Generates an **AIBOM** (AI Bill of Materials) in CycloneDX 1.6 JSON format\" (README L20).",
+        "detection_method": "\"Supports metadata extraction from model cards, configurations, and repository files\" (README L22)."
+      },
+      {
+        "tool": "Lab700xOrg `aisbom` (aisbom-cli)",
+        "group": "other contract (design); accepts a directory by its own documentation",
+        "repo_url": "https://github.com/Lab700xOrg/aisbom",
+        "stars_at_census": 80,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v1.6.0 @ 5ba631977b56",
+        "release": "v1.6.0 (published 2026-09-14T02:09:46Z)",
+        "head_sha": "75234b5752e6",
+        "track": "other contract in design.md (model files); by documentation it also meets the four repository-input criteria, the same position as Syft",
+        "role": "control",
+        "c1_open_source": "MET",
+        "c2_installable": "MET",
+        "c3_local_source_tree": "MET by the letter of the contract",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"`scan` accepts a directory, a single model file, a `hf://` repo, or an HTTPS URL. A directory is walked recursively; a single file is scanned on its own.\" (README L125).",
+        "output_formats": "\"A compliant `sbom.json` (CycloneDX v1.7 / ECMA-424) ... SPDX export is one flag away (`--format spdx`) — 2.3 by default, or 3.0 with the AI Profile via `--spdx-version 3.0`.\" (README L70); `--schema-version 1.6` or `1.5` (L74).",
+        "detection_method": "Model-file inspection by extension and format (pickle opcode disassembly, Keras config, GGUF, ONNX, safetensors headers) plus \"**Dependencies** | `requirements.txt` | Pinned packages, emitted as SBOM components.\" (README L78-88). No source-code analysis."
+      },
+      {
+        "tool": "Google `k8s-aibom`",
+        "group": "other contract",
+        "repo_url": "https://github.com/GoogleCloudPlatform/k8s-aibom",
+        "stars_at_census": 52,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v1.5.1 @ 7193c15191a3",
+        "release": "v1.5.1 (published 2026-09-28T15:02:07Z)",
+        "head_sha": "2811108a3f80",
+        "track": "other contract: Kubernetes cluster",
+        "role": "excluded: other_contract",
+        "c1_open_source": "MET",
+        "c2_installable": "NOT MET for our sandbox",
+        "c3_local_source_tree": "NOT MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"A Kubernetes controller that generates CycloneDX 1.6 ML-BOM documents for AI workloads at runtime\" (README L3, link markup removed).",
+        "output_formats": "CycloneDX 1.6 ML-BOM (README L3).",
+        "detection_method": "Workload spec and pod status scraping with category-specific heuristics (README L70)."
+      },
+      {
+        "tool": "`roar` (treqs)",
+        "group": "other contract",
+        "repo_url": "https://github.com/treqs/roar",
+        "stars_at_census": 5,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v0.4.7 @ af8160de1d84",
+        "release": "v0.4.7 (published 2026-09-10T17:58:03Z)",
+        "head_sha": "61e5e98ca823",
+        "track": "runtime candidate, blocked by the hosted-service dependency (UNCLEAR)",
+        "role": "excluded: runtime_track",
+        "c1_open_source": "MET",
+        "c2_installable": "UNCLEAR",
+        "c3_local_source_tree": "NOT MET",
+        "c4_distinguishable_ai_bom": "UNCLEAR",
+        "input_contract": "\"`roar` tracking happens automagically by observing your commands as they run\" (README L13); `roar run <command>` captures \"Files read and written\", \"Git commit and branch\", \"Execution time and exit code\", \"Command arguments\" (README L187-1",
+        "output_formats": "Local lineage store; no CycloneDX or SPDX emitter found in the repository (code search on the default branch: `aibom` 0 hits, `spdx` 0 hits, `cyclonedx` 1 hit, the template sentence quoted above).",
+        "detection_method": "File and process observation through a tracer backend (\"prefer eBPF, then preload, then ptrace\", README L137)."
+      },
+      {
+        "tool": "AIGen",
+        "group": "other contract",
+        "repo_url": "https://github.com/danielebifolco/AIGen",
+        "stars_at_census": 0,
+        "licence_spdx": "Apache-2.0",
+        "pin": "no release; HEAD @ c18d276abab9",
+        "release": "no release, no tag",
+        "head_sha": "c18d276abab9",
+        "track": "other contract: MLflow tracking server plus remote sources",
+        "role": "excluded: other_contract",
+        "c1_open_source": "MET",
+        "c2_installable": "UNCLEAR",
+        "c3_local_source_tree": "NOT MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "Configured builders: MLflow registered model (`modelName`, `mlFlowServerIP`, README L195-209), GitHub `owner/repository` and branch, Hugging Face Hub, Kaggle; \"`trainingScriptsPath`: optional local directory containing training scripts asso",
+        "output_formats": "\"generating AI Bills of Materials (AIBOMs) using the SPDX 3.0.1 JSON-LD format\" (README L5-6).",
+        "detection_method": "Metadata collection from MLflow, Hub and Kaggle APIs; LLM reading of training scripts."
+      },
+      {
+        "tool": "AIBoMGen platform (v1)",
+        "group": "other contract",
+        "repo_url": "https://github.com/idlab-discover/AIBoMGen",
+        "stars_at_census": 3,
+        "licence_spdx": "AGPL-3.0",
+        "pin": "v1.0 @ b4f176d2e6a3 (read at HEAD dcf8a23aba44)",
+        "release": "v1.0 'v1.0-stable' (published 2025-05-28T14:15:42Z)",
+        "head_sha": "dcf8a23aba44",
+        "track": "other contract: managed training platform",
+        "role": "excluded: other_contract",
+        "c1_open_source": "MET",
+        "c2_installable": "NOT MET",
+        "c3_local_source_tree": "NOT MET",
+        "c4_distinguishable_ai_bom": "UNCLEAR",
+        "input_contract": "\"The original AIBoMGen platform is a proof-of-concept system that generates AIBOMs while training AI models.\" (README L23); the developer submits a model file, dataset and dataset definition to the platform API (aibomgen-platform/README.md ",
+        "output_formats": "CycloneDX (section 'AIBOM Generation (CycloneDX format)', aibomgen-platform/README.md L30); version not read.",
+        "detection_method": "Capture during platform-run training with in-toto link files (aibomgen-platform/README.md L43-44)."
+      },
+      {
+        "tool": "syft (default)",
+        "group": "negative control",
+        "repo_url": "https://github.com/anchore/syft",
+        "stars_at_census": null,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v1.54.0 @ cc326e45a621",
+        "release": "v1.54.0",
+        "head_sha": "",
+        "track": "negative control",
+        "role": "control",
+        "c1_open_source": "",
+        "c2_installable": "",
+        "c3_local_source_tree": "",
+        "c4_distinguishable_ai_bom": "",
+        "input_contract": "",
+        "output_formats": null,
+        "detection_method": null
+      },
+      {
+        "tool": "trivy",
+        "group": "negative control",
+        "repo_url": "https://github.com/aquasecurity/trivy",
+        "stars_at_census": null,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v0.75.0 @ 591e9799316a",
+        "release": "v0.75.0",
+        "head_sha": "",
+        "track": "negative control",
+        "role": "control",
+        "c1_open_source": "",
+        "c2_installable": "",
+        "c3_local_source_tree": "",
+        "c4_distinguishable_ai_bom": "",
+        "input_contract": "",
+        "output_formats": null,
+        "detection_method": null
+      },
+      {
+        "tool": "cdxgen (default, no AI mode)",
+        "group": "negative control",
+        "repo_url": "https://github.com/cdxgen/cdxgen",
+        "stars_at_census": null,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v13.2.0 @ 3cf97ae6c10b",
+        "release": "v13.2.0",
+        "head_sha": "",
+        "track": "negative control",
+        "role": "control",
+        "c1_open_source": "",
+        "c2_installable": "",
+        "c3_local_source_tree": "",
+        "c4_distinguishable_ai_bom": "",
+        "input_contract": "",
+        "output_formats": null,
+        "detection_method": null
+      },
+      {
+        "tool": "pip-audit",
+        "group": "negative control",
+        "repo_url": "https://github.com/pypa/pip-audit",
+        "stars_at_census": null,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v2.10.1 @ 8894eb8cee03",
+        "release": "v2.10.1",
+        "head_sha": "",
+        "track": "negative control",
+        "role": "control",
+        "c1_open_source": "",
+        "c2_installable": "",
+        "c3_local_source_tree": "",
+        "c4_distinguishable_ai_bom": "",
+        "input_contract": "",
+        "output_formats": null,
+        "detection_method": null
+      },
+      {
+        "tool": "akumar0205/AIBOM",
+        "group": "added during census (complete record, revision 2)",
+        "repo_url": "https://github.com/akumar0205/AIBOM",
+        "stars_at_census": 3,
+        "licence_spdx": "MIT",
+        "pin": "no release, no tag; HEAD @ 71764ba2334e",
+        "release": "no release, no tag",
+        "head_sha": "71764ba2334e",
+        "track": "repository-input; class (ii) for Python, class (i) for the other languages",
+        "role": "excluded: criterion 2",
+        "c1_open_source": "MET",
+        "c2_installable": "MET at a pinned commit from source",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "MET for the canonical JSON; weaker for the CycloneDX export",
+        "input_contract": "\"Generate canonical AIBOM JSON from a source tree.\" (aibom/cli.py L355); `aibom generate . -o AI_BOM.json` (README L15).",
+        "output_formats": "Canonical `AI_BOM.json` with schema `$id` https://aibom.dev/schema/aibom_v1.json, `models` and `datasets` required (aibom/schema/aibom_v1.json L3-11); `export --format spdx-json|cyclonedx-json|sarif-json|vex-json` (cli.py L468-471); CycloneDX `specVersion` 1.5 (aibom/exporters.py L476), SPDX 2.3 (L346).",
+        "detection_method": "Python: `class AIBOMVisitor(ast.NodeVisitor)` (analyzer.py L174) over `ast.parse` trees of `.py` files and notebook code cells (L506, L595), with import-alias and assignment binding (L193-234, L369-383) and literal dataflow into `model=` / `model_name=` arguments (L385-422). JavaScript/TypeScript, Java, Go and .NET detectors live in files named `*_ast.py` but are regular expressions (`import re` and compiled patterns: aibom/detectors/js_ts_ast.py L3, L35-46; go_ast.py L20-23; java_ast.py L22-25; dotnet_ast.py L21-24). Config files by key hints (analyzer.py L36-45)."
+      },
+      {
+        "tool": "kriskimmerle/aibom",
+        "group": "added during census (complete record, revision 2)",
+        "repo_url": "https://github.com/kriskimmerle/aibom",
+        "stars_at_census": 1,
+        "licence_spdx": "MIT",
+        "pin": "no release, no tag; HEAD @ 92f9c04c60c8",
+        "release": "no release, no tag",
+        "head_sha": "92f9c04c60c8",
+        "track": "class (iv) with class (v); a control at most under ruling 3, not a counted repository-input tool",
+        "role": "control",
+        "c1_open_source": "MET",
+        "c2_installable": "MET at a pinned commit",
+        "c3_local_source_tree": "MET by the letter of the contract",
+        "c4_distinguishable_ai_bom": "UNCLEAR",
+        "input_contract": "`python aibom.py ./my-model/` (README L32); argparse positional `path`, help \"Directory to scan\" (aibom.py L629).",
+        "output_formats": "Markdown by default, `--json` for a JSON dump of the data classes (aibom.py L593-606, L630-631). No CycloneDX or SPDX.",
+        "detection_method": "No source-code analysis. Files are classified by extension or name: model weights (`MODEL_EXTENSIONS`, aibom.py L42-56), dataset files (`DATASET_EXTENSIONS`, L59-66), dependency files (`DEPENDENCY_FILES`, L69-79), a `README.md` front matter read as a model card (L497-500); safetensors and GGUF headers are parsed (L177-229). Dispatch in `scan_directory` (L458-500)."
+      },
+      {
+        "tool": "Jason-Doyle/operational-aibom",
+        "group": "added during census (complete record, revision 2)",
+        "repo_url": "https://github.com/Jason-Doyle/operational-aibom",
+        "stars_at_census": 2,
+        "licence_spdx": "Apache-2.0",
+        "pin": "v1.0.0 @ eea2513180df",
+        "release": "v1.0.0 (published 2026-09-09T03:18:50Z); a moving tag `v1` points to the same commit",
+        "head_sha": "4326595b3339",
+        "track": "repository-input; class (i) (hosted-model identifier patterns), with classes (iv) and (v)",
+        "role": "counted",
+        "c1_open_source": "MET",
+        "c2_installable": "MET at the release tag from source",
+        "c3_local_source_tree": "MET",
+        "c4_distinguishable_ai_bom": "MET",
+        "input_contract": "\"Generate an evidence-classified, deployment-aware AI Bill of Materials from a version-controlled manifest, conservative repository discovery and CI context.\" (README L3); `node dist\\cli.js generate C:\\path\\to\\project` (L81).",
+        "output_formats": "Own JSON graph; CycloneDX `specVersion: \"1.7\"` (src/export/cyclonedx.ts L162); \"Produces a schema-valid SPDX 3.0.1 JSON-LD compatibility view.\" (README L24).",
+        "detection_method": "Regular expressions for hosted model identifier families of four providers over source and configuration files (`MODEL_PATTERNS`, src/discovery.ts L53-71; file types L73-90); model files by extension (L92-103) and dataset files by extension when the path suggests data (L105, L317-331); `package.json` and `requirements*.txt` parsed against a package catalogue (L107, L491-530). \"Discovery is conservative and produces evidence about what was found.\" (README L140)."
+      }
+    ]
+  },
+  "item6_execution_pilot_provenance": {
+    "sources": [
+      "experiments/EXP-2026-004/design.md",
+      "experiments/EXP-2026-004/results.md",
+      "experiments/EXP-2026-004/walk/walk_order_meta.json",
+      "experiments/EXP-2026-004/analysis/prefix-pooled.tsv",
+      "experiments/EXP-2026-004/analysis/prefix-level-pooled.tsv",
+      "experiments/EXP-2026-004/analysis/prefix-cells.tsv"
+    ],
+    "nomination_pool": {
+      "source_file": "EXP-2026-003/pilot/pool.jsonl (after 20 calibration + 24 pilot exclusions)",
+      "pool_size": 54836,
+      "composition_note": "Nomination set (not the SEART-GHS frame): union of top 2,000 starred repos with a loading sink and GitHub code-search drains in a 3,139-3,438 byte file-size window.",
+      "stratification": "12 cells = 4 library families (diffusers, sentence-transformers/peft, datasets, transformers) x 3 star bands ([0,10), [10,100), [100,inf))",
+      "walk_order_meta": {
+        "seed": "81f734b56fdc435665d1531e5f7fd643a2956088fed4f20d8f87d7afd8c2b046",
+        "pool_sha256": "c4f554ec6dd51c1fc91eb675623beb6d263e01936774d0e2f530ddcd6ab6f658",
+        "pilot_draw_sha256": "7dd050b15b145e88c06c5f44785f0ee2b76cf5e7442b68a1f5a8673b2fa97fd4",
+        "total": 54836,
+        "cells": [
+          {
+            "family": "diffusers",
+            "band": "[0, 10)",
+            "N_c": 1576,
+            "W_c": 0.028740243635567875
+          },
+          {
+            "family": "diffusers",
+            "band": "[10, 100)",
+            "N_c": 306,
+            "W_c": 0.005580275731271428
+          },
+          {
+            "family": "diffusers",
+            "band": "[100, ∞)",
+            "N_c": 195,
+            "W_c": 0.0035560580640455175
+          },
+          {
+            "family": "sentence-transformers/peft",
+            "band": "[0, 10)",
+            "N_c": 11011,
+            "W_c": 0.2007987453497702
+          },
+          {
+            "family": "sentence-transformers/peft",
+            "band": "[10, 100)",
+            "N_c": 603,
+            "W_c": 0.010996425705740755
+          },
+          {
+            "family": "sentence-transformers/peft",
+            "band": "[100, ∞)",
+            "N_c": 229,
+            "W_c": 0.004176088700853454
+          },
+          {
+            "family": "datasets",
+            "band": "[0, 10)",
+            "N_c": 15136,
+            "W_c": 0.2760230505507331
+          },
+          {
+            "family": "datasets",
+            "band": "[10, 100)",
+            "N_c": 1955,
+            "W_c": 0.03565176161645634
+          },
+          {
+            "family": "datasets",
+            "band": "[100, ∞)",
+            "N_c": 770,
+            "W_c": 0.014041870304179737
+          },
+          {
+            "family": "transformers",
+            "band": "[0, 10)",
+            "N_c": 19739,
+            "W_c": 0.35996425705740753
+          },
+          {
+            "family": "transformers",
+            "band": "[10, 100)",
+            "N_c": 2397,
+            "W_c": 0.04371215989495952
+          },
+          {
+            "family": "transformers",
+            "band": "[100, ∞)",
+            "N_c": 919,
+            "W_c": 0.016759063389014516
+          }
+        ],
+        "calibration_check": {
+          "sha256": "59ff2c9fab408a19ffb5e1e62e987ac820adc5c4a6c16ffc6e4e626754c02b86",
+          "status_fields_found": [],
+          "acceptance_status": "missing: no unambiguous accepted-status field; all candidates checked",
+          "candidate_repos_checked": [
+            "DaoyuanLi2816/can-i-finetune-this",
+            "hulohot/tiny-npu",
+            "tsilva/sandbox-transformers",
+            "Aduwoayooluwa/transformers-sentiment-analysis",
+            "octaviusp/semantic-merkle-tree",
+            "Rafae1Torosyan/news-classification-ml",
+            "sumanthsprabhu/model_optimizations",
+            "maddoxk/aiml-llm-finetune-research",
+            "dawon-ds/gpt2-amazon-language-modeling",
+            "InezOk/SLM_Debate_decisions",
+            "codesue/dystopedia",
+            "mdsaad360/autoops-ai",
+            "thealper2/smollm2-android-control",
+            "Davee02/HSLU.MLOPS.Containerization",
+            "EbiAraz/SENTIMENT-NLP-",
+            "Sheng-J/GAPO",
+            "facebookresearch/factual_reasoning",
+            "OnePunchMonk/phaseq",
+            "leeroopedia/workflow-huggingface-datasets-dataset-streaming",
+            "ruanchaves/hashformers",
+            "Alpaczyk/PipelineEvaluationRAG",
+            "mayuka-c/ai-sessions",
+            "Bhavesh-Verma-git/AI_RPG_WORLD_GENERATOR",
+            "mgosal/tagzeit-gemma-2b",
+            "shaing04/structured-instability",
+            "chadalanlester/showcase",
+            "musabgultekin/youtube-tldw",
+            "jeonginp/Ko-Radiology-GPT",
+            "OpenROAD-Assistant/OpenROAD-Assistant",
+            "abhishuoza/GRPO_Qwen"
+          ],
+          "pool_overlaps": []
+        }
+      }
+    },
+    "estimation_prefix": {
+      "size": 120,
+      "allocation": "10 repositories per cell across 12 cells, uniformly permuted with drand public randomness",
+      "screening_funnel": {
+        "S1_retrievable": {
+          "count": "120/120",
+          "weighted_share": "100.00%"
+        },
+        "S2_qualifying_complete_command": {
+          "count": "51/120",
+          "weighted_share": "41.16%",
+          "ci95": "[26.62%, 55.70%]",
+          "losses": 69
+        },
+        "S3_no_documented_blocker": {
+          "count": "30/120",
+          "weighted_share": "22.92%",
+          "ci95": "[10.95%, 34.88%]",
+          "losses": 21,
+          "blocker_types": "credentials/gated artifacts, GPU/memory exceeding sandbox, or non-public data"
+        },
+        "interpreter_scope_loss": 1
+      },
+      "execution_protocol": {
+        "environment": "Sandboxed CPU-only HPC containers (CETUS): 4 CPUs, 2048 MB scenario memory (extended for PyTorch rule), 3600 s build + 3600 s run wall-clock caps, 8 GB download cap",
+        "levels": "L0 = documented install/command as-is (A1-A5 adaptations only); L1 = closed-list environment-only repairs (undeclared imports, yanked pins; Hub libraries never altered)"
+      },
+      "execution_funnel": {
+        "L0_E1_env_built": {
+          "count": "10-12/120",
+          "weighted_share": "8.76%-11.69%"
+        },
+        "L0_E2_scenario_started": {
+          "count": "10-12/120",
+          "weighted_share": "8.76%-11.69%"
+        },
+        "L0_E3_hub_resolved_load": {
+          "count": "1-3/120 (1 confirmed: ritabratamaiti/AnyModal; 2 unresolved: a015 capture defect, a030 unestablished env translation)",
+          "weighted_share": "0.04%-2.97%",
+          "ci95_envelope": "[0.00%, 8.11%]"
+        },
+        "L1_E1_env_built": {
+          "count": "2/120",
+          "weighted_share": "0.72%"
+        },
+        "L1_E2_scenario_started": {
+          "count": "2/120",
+          "weighted_share": "0.72%"
+        },
+        "L1_E3_hub_resolved_load": {
+          "count": "0/120",
+          "weighted_share": "0.00%"
+        },
+        "closed_execution_outcomes": {
+          "static_exclusions": 90,
+          "interpreter_scope_loss_py36": 1,
+          "execution_losses": 24,
+          "build_tmp_store_censor": 1,
+          "completed_zero_hub_loads_E2": 1,
+          "confirmed_E3": 1,
+          "unresolved": 2
+        },
+        "execution_loss_causes": "Missing native system libraries (libGL, libxcb), missing C/CUDA compilers (llama-cpp-python, flash-attn, pytrec_eval), unresolvable/conflicting version pins (timm, torch, autoawq, sklearn stub), unavailable GPU/Triton/Docker, and missing local inputs/datasets or script-path mismatches."
+      },
+      "source_b_external_benchmarks": {
+        "SUPER": "45 repos -> 28 S2 -> 21 S3 -> 0 confirmed E3 (bounds 0-4 L0, 0-3 L1)",
+        "ML_Bench": "18 repos -> 8 S2 -> 5 S3 -> 0 confirmed E3 (bounds 0 L0, 0-1 L1)"
+      },
+      "raw_tsv_rows": {
+        "prefix_pooled_count": 12,
+        "prefix_level_pooled_count": 24,
+        "prefix_cells_count": 36
+      }
+    }
+  }
+}

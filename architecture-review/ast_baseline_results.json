@@ -1,0 +1,1641 @@
+{
+  "script": "paper/tosem/scripts/ast_local_baseline.py",
+  "parity_check": "PASS (reproduced T01/model and T05/dataset recall and 95% bootstrap CI to <1e-12)",
+  "repositories": 89,
+  "runtime": {
+    "wall_seconds_total": 17.742,
+    "per_repo_mean_ms": 199.35,
+    "per_repo_max_ms": 2011.05,
+    "py_files_scanned": 10366,
+    "ipynb_files_scanned": 105,
+    "py_parse_failures": 72
+  },
+  "site_counts": {
+    "dropped_bare": 177,
+    "undetermined": 711,
+    "determined": 141,
+    "rejected_path": 37
+  },
+  "counts": {
+    "strict_emitted_records": 93,
+    "strict_in_reference": 76,
+    "strict_non_reference": 17,
+    "strict_non_reference_with_prior_audit": 5,
+    "wrapper_only_extra_records": 0,
+    "replaceable_default_extra_records": 22,
+    "dropped_bare_name_records": 75
+  },
+  "output_audit_strict": {
+    "emitted": 93,
+    "confirmed": 77,
+    "confirmed_in_reference": 76,
+    "confirmed_outside_reference": 1,
+    "unsubstantiated": 12,
+    "invalid": 4,
+    "no_hub_form": 0,
+    "legacy_alias": 0,
+    "unaudited": 0,
+    "by_decision_reason_tag": {
+      "confirmed:code_load": 1,
+      "confirmed:matches_locked_reference": 76,
+      "invalid:non_hub_string": 4,
+      "unsubstantiated:other": 12
+    },
+    "confirmed_share": 0.8279569892473119,
+    "invalid_share": 0.043010752688172046,
+    "unsubstantiated_share": 0.12903225806451613
+  },
+  "recall": {
+    "strict": {
+      "model": {
+        "estimate": 0.8165024630541872,
+        "numerator": 23.678571428571427,
+        "denominator": 29,
+        "ci_95": [
+          0.6846818181818182,
+          0.928994568649741
+        ],
+        "bounds": [
+          0.38191244239631333,
+          0.9141705069124424
+        ],
+        "replicates": 2000
+      },
+      "dataset": {
+        "estimate": 0.875,
+        "numerator": 10.5,
+        "denominator": 12,
+        "ci_95": [
+          0.6666666666666666,
+          1.0
+        ],
+        "bounds": [
+          0.23333333333333334,
+          0.9666666666666667
+        ],
+        "replicates": 2000
+      }
+    },
+    "strict_plus_intrafile_wrapper": {
+      "model": {
+        "estimate": 0.8165024630541872,
+        "numerator": 23.678571428571427,
+        "denominator": 29,
+        "ci_95": [
+          0.6846818181818182,
+          0.928994568649741
+        ],
+        "bounds": [
+          0.38191244239631333,
+          0.9141705069124424
+        ],
+        "replicates": 2000
+      },
+      "dataset": {
+        "estimate": 0.875,
+        "numerator": 10.5,
+        "denominator": 12,
+        "ci_95": [
+          0.6666666666666666,
+          1.0
+        ],
+        "bounds": [
+          0.23333333333333334,
+          0.9666666666666667
+        ],
+        "replicates": 2000
+      }
+    },
+    "strict_plus_replaceable_defaults": {
+      "model": {
+        "estimate": 0.8739737274220033,
+        "numerator": 25.345238095238095,
+        "denominator": 29,
+        "ci_95": [
+          0.7568650793650793,
+          0.9638988095238095
+        ],
+        "bounds": [
+          0.4087941628264209,
+          0.9410522273425499
+        ],
+        "replicates": 2000
+      },
+      "dataset": {
+        "estimate": 0.875,
+        "numerator": 10.5,
+        "denominator": 12,
+        "ci_95": [
+          0.6666666666666666,
+          1.0
+        ],
+        "bounds": [
+          0.23333333333333334,
+          0.9666666666666667
+        ],
+        "replicates": 2000
+      }
+    }
+  },
+  "table5_breakdown": {
+    "strict": {
+      "where_written": {
+        "At the loading site": {
+          "relations": 58,
+          "found_by_baseline": 58,
+          "found_by_any_9": 53,
+          "found_by_union_with_9": 58,
+          "newly_found_missed_by_all_9": 5
+        },
+        "Elsewhere in a Python file": {
+          "relations": 32,
+          "found_by_baseline": 18,
+          "found_by_any_9": 4,
+          "found_by_union_with_9": 20,
+          "newly_found_missed_by_all_9": 16
+        },
+        "Only in a notebook": {
+          "relations": 1,
+          "found_by_baseline": 0,
+          "found_by_any_9": 1,
+          "found_by_union_with_9": 1,
+          "newly_found_missed_by_all_9": 0
+        },
+        "In no file of the source tree": {
+          "relations": 4,
+          "found_by_baseline": 0,
+          "found_by_any_9": 0,
+          "found_by_union_with_9": 0,
+          "newly_found_missed_by_all_9": 0
+        }
+      },
+      "loading_function": {
+        "from_pretrained": {
+          "relations": 48,
+          "found_by_baseline": 35,
+          "found_by_any_9": 25,
+          "found_by_union_with_9": 36,
+          "newly_found_missed_by_all_9": 11
+        },
+        "load_dataset": {
+          "relations": 23,
+          "found_by_baseline": 23,
+          "found_by_any_9": 23,
+          "found_by_union_with_9": 23,
+          "newly_found_missed_by_all_9": 0
+        },
+        "snapshot_download": {
+          "relations": 10,
+          "found_by_baseline": 6,
+          "found_by_any_9": 4,
+          "found_by_union_with_9": 8,
+          "newly_found_missed_by_all_9": 4
+        },
+        "hf_hub_download": {
+          "relations": 8,
+          "found_by_baseline": 7,
+          "found_by_any_9": 4,
+          "found_by_union_with_9": 7,
+          "newly_found_missed_by_all_9": 3
+        },
+        "Other": {
+          "relations": 6,
+          "found_by_baseline": 5,
+          "found_by_any_9": 2,
+          "found_by_union_with_9": 5,
+          "newly_found_missed_by_all_9": 3
+        }
+      },
+      "relation_type": {
+        "Model": {
+          "relations": 63,
+          "found_by_baseline": 47,
+          "found_by_any_9": 34,
+          "found_by_union_with_9": 49,
+          "newly_found_missed_by_all_9": 15
+        },
+        "Dataset": {
+          "relations": 32,
+          "found_by_baseline": 29,
+          "found_by_any_9": 24,
+          "found_by_union_with_9": 30,
+          "newly_found_missed_by_all_9": 6
+        }
+      },
+      "all_relations": {
+        "relations": 95,
+        "found_by_baseline": 76,
+        "found_by_any_9": 58,
+        "found_by_union_with_9": 79,
+        "newly_found_missed_by_all_9": 21
+      }
+    },
+    "strict_plus_intrafile_wrapper": {
+      "where_written": {
+        "At the loading site": {
+          "relations": 58,
+          "found_by_baseline": 58,
+          "found_by_any_9": 53,
+          "found_by_union_with_9": 58,
+          "newly_found_missed_by_all_9": 5
+        },
+        "Elsewhere in a Python file": {
+          "relations": 32,
+          "found_by_baseline": 18,
+          "found_by_any_9": 4,
+          "found_by_union_with_9": 20,
+          "newly_found_missed_by_all_9": 16
+        },
+        "Only in a notebook": {
+          "relations": 1,
+          "found_by_baseline": 0,
+          "found_by_any_9": 1,
+          "found_by_union_with_9": 1,
+          "newly_found_missed_by_all_9": 0
+        },
+        "In no file of the source tree": {
+          "relations": 4,
+          "found_by_baseline": 0,
+          "found_by_any_9": 0,
+          "found_by_union_with_9": 0,
+          "newly_found_missed_by_all_9": 0
+        }
+      },
+      "loading_function": {
+        "from_pretrained": {
+          "relations": 48,
+          "found_by_baseline": 35,
+          "found_by_any_9": 25,
+          "found_by_union_with_9": 36,
+          "newly_found_missed_by_all_9": 11
+        },
+        "load_dataset": {
+          "relations": 23,
+          "found_by_baseline": 23,
+          "found_by_any_9": 23,
+          "found_by_union_with_9": 23,
+          "newly_found_missed_by_all_9": 0
+        },
+        "snapshot_download": {
+          "relations": 10,
+          "found_by_baseline": 6,
+          "found_by_any_9": 4,
+          "found_by_union_with_9": 8,
+          "newly_found_missed_by_all_9": 4
+        },
+        "hf_hub_download": {
+          "relations": 8,
+          "found_by_baseline": 7,
+          "found_by_any_9": 4,
+          "found_by_union_with_9": 7,
+          "newly_found_missed_by_all_9": 3
+        },
+        "Other": {
+          "relations": 6,
+          "found_by_baseline": 5,
+          "found_by_any_9": 2,
+          "found_by_union_with_9": 5,
+          "newly_found_missed_by_all_9": 3
+        }
+      },
+      "relation_type": {
+        "Model": {
+          "relations": 63,
+          "found_by_baseline": 47,
+          "found_by_any_9": 34,
+          "found_by_union_with_9": 49,
+          "newly_found_missed_by_all_9": 15
+        },
+        "Dataset": {
+          "relations": 32,
+          "found_by_baseline": 29,
+          "found_by_any_9": 24,
+          "found_by_union_with_9": 30,
+          "newly_found_missed_by_all_9": 6
+        }
+      },
+      "all_relations": {
+        "relations": 95,
+        "found_by_baseline": 76,
+        "found_by_any_9": 58,
+        "found_by_union_with_9": 79,
+        "newly_found_missed_by_all_9": 21
+      }
+    },
+    "strict_plus_replaceable_defaults": {
+      "where_written": {
+        "At the loading site": {
+          "relations": 58,
+          "found_by_baseline": 58,
+          "found_by_any_9": 53,
+          "found_by_union_with_9": 58,
+          "newly_found_missed_by_all_9": 5
+        },
+        "Elsewhere in a Python file": {
+          "relations": 32,
+          "found_by_baseline": 23,
+          "found_by_any_9": 4,
+          "found_by_union_with_9": 25,
+          "newly_found_missed_by_all_9": 21
+        },
+        "Only in a notebook": {
+          "relations": 1,
+          "found_by_baseline": 0,
+          "found_by_any_9": 1,
+          "found_by_union_with_9": 1,
+          "newly_found_missed_by_all_9": 0
+        },
+        "In no file of the source tree": {
+          "relations": 4,
+          "found_by_baseline": 0,
+          "found_by_any_9": 0,
+          "found_by_union_with_9": 0,
+          "newly_found_missed_by_all_9": 0
+        }
+      },
+      "loading_function": {
+        "from_pretrained": {
+          "relations": 48,
+          "found_by_baseline": 39,
+          "found_by_any_9": 25,
+          "found_by_union_with_9": 40,
+          "newly_found_missed_by_all_9": 15
+        },
+        "load_dataset": {
+          "relations": 23,
+          "found_by_baseline": 23,
+          "found_by_any_9": 23,
+          "found_by_union_with_9": 23,
+          "newly_found_missed_by_all_9": 0
+        },
+        "snapshot_download": {
+          "relations": 10,
+          "found_by_baseline": 6,
+          "found_by_any_9": 4,
+          "found_by_union_with_9": 8,
+          "newly_found_missed_by_all_9": 4
+        },
+        "hf_hub_download": {
+          "relations": 8,
+          "found_by_baseline": 7,
+          "found_by_any_9": 4,
+          "found_by_union_with_9": 7,
+          "newly_found_missed_by_all_9": 3
+        },
+        "Other": {
+          "relations": 6,
+          "found_by_baseline": 6,
+          "found_by_any_9": 2,
+          "found_by_union_with_9": 6,
+          "newly_found_missed_by_all_9": 4
+        }
+      },
+      "relation_type": {
+        "Model": {
+          "relations": 63,
+          "found_by_baseline": 52,
+          "found_by_any_9": 34,
+          "found_by_union_with_9": 54,
+          "newly_found_missed_by_all_9": 20
+        },
+        "Dataset": {
+          "relations": 32,
+          "found_by_baseline": 29,
+          "found_by_any_9": 24,
+          "found_by_union_with_9": 30,
+          "newly_found_missed_by_all_9": 6
+        }
+      },
+      "all_relations": {
+        "relations": 95,
+        "found_by_baseline": 81,
+        "found_by_any_9": 58,
+        "found_by_union_with_9": 84,
+        "newly_found_missed_by_all_9": 26
+      }
+    }
+  },
+  "existing_9_comparison": [
+    {
+      "configuration": "aibomgen-cli, default",
+      "tool_code": "T01",
+      "model_recall": 0.5558292282430214,
+      "model_ci95": [
+        0.380952380952381,
+        0.7222222222222222
+      ],
+      "dataset_recall": 0.0,
+      "dataset_ci95": [
+        0.0,
+        0.4592581264399005
+      ],
+      "emitted": 8472,
+      "confirmed": 55,
+      "unsubstantiated": 93,
+      "invalid": 8315,
+      "legacy_alias": 9
+    },
+    {
+      "configuration": "airom, pinned rules",
+      "tool_code": "T02",
+      "model_recall": 0.32101806239737274,
+      "model_ci95": [
+        0.1608661499790532,
+        0.48611492673992673
+      ],
+      "dataset_recall": 0.5555555555555556,
+      "dataset_ci95": [
+        0.24986111111111112,
+        0.8333333333333334
+      ],
+      "emitted": 323,
+      "confirmed": 44,
+      "unsubstantiated": 0,
+      "invalid": 270,
+      "legacy_alias": 9
+    },
+    {
+      "configuration": "cdxgen, AIBOM mode",
+      "tool_code": "T05",
+      "model_recall": 0.44745484400656815,
+      "model_ci95": [
+        0.2727186147186147,
+        0.6155462749615972
+      ],
+      "dataset_recall": 0.041666666666666664,
+      "dataset_ci95": [
+        0.0,
+        0.14285714285714285
+      ],
+      "emitted": 760,
+      "confirmed": 41,
+      "unsubstantiated": 48,
+      "invalid": 663,
+      "legacy_alias": 8
+    },
+    {
+      "configuration": "cdxgen, T-AI mode",
+      "tool_code": "T07",
+      "model_recall": 0.4187192118226601,
+      "model_ci95": [
+        0.25096590909090916,
+        0.5894972843248705
+      ],
+      "dataset_recall": 0.041666666666666664,
+      "dataset_ci95": [
+        0.0,
+        0.14285714285714285
+      ],
+      "emitted": 750,
+      "confirmed": 36,
+      "unsubstantiated": 48,
+      "invalid": 658,
+      "legacy_alias": 8
+    },
+    {
+      "configuration": "deltacodec-aibom-cli, default",
+      "tool_code": "T08",
+      "model_recall": 0.34975369458128075,
+      "model_ci95": [
+        0.19117965367965367,
+        0.5176525778269964
+      ],
+      "dataset_recall": 0.611111111111111,
+      "dataset_ci95": [
+        0.3333333333333333,
+        0.8571428571428571
+      ],
+      "emitted": 393,
+      "confirmed": 48,
+      "unsubstantiated": 10,
+      "invalid": 317,
+      "legacy_alias": 18
+    },
+    {
+      "configuration": "hts-aibom, default",
+      "tool_code": "T09",
+      "model_recall": 0.0,
+      "model_ci95": [
+        0.0,
+        0.2316357616501165
+      ],
+      "dataset_recall": 0.0,
+      "dataset_ci95": [
+        0.0,
+        0.4592581264399005
+      ],
+      "emitted": 354,
+      "confirmed": 0,
+      "unsubstantiated": 0,
+      "invalid": 354,
+      "legacy_alias": 0
+    },
+    {
+      "configuration": "operational-aibom, default",
+      "tool_code": "T10",
+      "model_recall": 0.0,
+      "model_ci95": [
+        0.0,
+        0.2316357616501165
+      ],
+      "dataset_recall": 0.0,
+      "dataset_ci95": [
+        0.0,
+        0.4592581264399005
+      ],
+      "emitted": 207,
+      "confirmed": 0,
+      "unsubstantiated": 0,
+      "invalid": 207,
+      "legacy_alias": 0
+    },
+    {
+      "configuration": "trusera-ai-bom, default",
+      "tool_code": "T15",
+      "model_recall": 0.2922824302134647,
+      "model_ci95": [
+        0.1410383597883598,
+        0.456861181972789
+      ],
+      "dataset_recall": 0.0,
+      "dataset_ci95": [
+        0.0,
+        0.4592581264399005
+      ],
+      "emitted": 312,
+      "confirmed": 23,
+      "unsubstantiated": 8,
+      "invalid": 273,
+      "legacy_alias": 8
+    },
+    {
+      "configuration": "trusera-ai-bom, --deep",
+      "tool_code": "T14",
+      "model_recall": 0.2922824302134647,
+      "model_ci95": [
+        0.1410383597883598,
+        0.456861181972789
+      ],
+      "dataset_recall": 0.0,
+      "dataset_ci95": [
+        0.0,
+        0.4592581264399005
+      ],
+      "emitted": 723,
+      "confirmed": 23,
+      "unsubstantiated": 8,
+      "invalid": 684,
+      "legacy_alias": 8
+    }
+  ],
+  "newly_recovered_relations_missed_by_all_9": [
+    {
+      "repo": "AMAP-ML__Tree-GRPO",
+      "type": "dataset",
+      "identity": "PeterJinGo/wiki-18-corpus",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "hf_hub_download",
+      "evidence": [
+        {
+          "file": "scripts/download.py",
+          "line": 20,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(\n        repo_id=repo_id,\n        filename=\"wiki-18.jsonl.gz\",\n        repo_type=\"dataset\",\n        local_dir=args.save_path,\n)",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "AMAP-ML__Tree-GRPO",
+      "type": "dataset",
+      "identity": "PeterJinGo/wiki-18-e5-index",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "hf_hub_download",
+      "evidence": [
+        {
+          "file": "scripts/download.py",
+          "line": 12,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(\n        repo_id=repo_id,\n        filename=file,  # e.g., \"e5_Flat.index\"\n        repo_type=\"dataset\",\n        local_dir=args.save_path,\n    )",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "DeepWok__mase",
+      "type": "model",
+      "identity": "DeepWokLab/bert-tiny",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "docs/source/modules/documentation/tutorials/tutorial_2_lora_finetune.ipynb#cell=8",
+          "line": 6,
+          "callee": "from_pretrained",
+          "call": "AutoModelForSequenceClassification.from_pretrained(checkpoint)",
+          "source_kind": "literal"
+        },
+        {
+          "file": "docs/source/modules/documentation/tutorials/tutorial_2_lora_finetune.py",
+          "line": 30,
+          "callee": "from_pretrained",
+          "call": "AutoModelForSequenceClassification.from_pretrained(checkpoint)",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "DragonHPC__dragon",
+      "type": "model",
+      "identity": "facebook/blenderbot-400M-distill",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "examples/jupyter/llm_backend.py",
+          "line": 84,
+          "callee": "from_pretrained",
+          "call": "BlenderbotForConditionalGeneration.from_pretrained(mname)",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/jupyter/llm_backend.py",
+          "line": 85,
+          "callee": "from_pretrained",
+          "call": "BlenderbotTokenizer.from_pretrained(mname)",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "apenab__pyrlm-runtime",
+      "type": "dataset",
+      "identity": "dianetc/OBLIQ-Bench",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "hf_hub_download+load_dataset",
+      "evidence": [
+        {
+          "file": "examples/oblique_agentic_bench.py",
+          "line": 81,
+          "callee": "load_dataset",
+          "call": "load_dataset(DATASET_REPO, subset)",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_agentic_bench.py",
+          "line": 86,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(DATASET_REPO, qrels_relpath, repo_type=\"dataset\")",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_agentic_bench.py",
+          "line": 100,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(DATASET_REPO, excl_relpath, repo_type=\"dataset\")",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_multiquery_bench.py",
+          "line": 84,
+          "callee": "load_dataset",
+          "call": "load_dataset(DATASET_REPO, subset)",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_multiquery_bench.py",
+          "line": 89,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(DATASET_REPO, qrels_relpath, repo_type=\"dataset\")",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_multiquery_bench.py",
+          "line": 103,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(DATASET_REPO, excl_relpath, repo_type=\"dataset\")",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_rerank_bench.py",
+          "line": 100,
+          "callee": "load_dataset",
+          "call": "load_dataset(DATASET_REPO, subset)",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_rerank_bench.py",
+          "line": 105,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(DATASET_REPO, qrels_relpath, repo_type=\"dataset\")",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_rerank_bench.py",
+          "line": 119,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(DATASET_REPO, excl_relpath, repo_type=\"dataset\")",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_rlm_bench.py",
+          "line": 100,
+          "callee": "load_dataset",
+          "call": "load_dataset(DATASET_REPO, subset)",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_rlm_bench.py",
+          "line": 105,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(DATASET_REPO, qrels_relpath, repo_type=\"dataset\")",
+          "source_kind": "literal"
+        },
+        {
+          "file": "examples/oblique_rlm_bench.py",
+          "line": 119,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(DATASET_REPO, excl_relpath, repo_type=\"dataset\")",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "declare-lab__HyperTTS",
+      "type": "model",
+      "identity": "speechbrain/tts-hifigan-libritts-16kHz",
+      "where_written": "literal written in the loading call",
+      "callee": "from_hparams",
+      "evidence": [
+        {
+          "file": "utils/model.py",
+          "line": 82,
+          "callee": "from_hparams",
+          "call": "HIFIGAN.from_hparams(source=\"speechbrain/tts-hifigan-libritts-16kHz\", savedir=\"tmpdir\")",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "facebookresearch__cmr",
+      "type": "model",
+      "identity": "facebook/bart-base",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "cmr/debug_algs/backup/test.ipynb#cell=0",
+          "line": 3,
+          "callee": "from_pretrained",
+          "call": "transformers.BartTokenizer.from_pretrained(memory_key_encoder)",
+          "source_kind": "literal"
+        },
+        {
+          "file": "cmr/debug_algs/backup/test.ipynb#cell=0",
+          "line": 4,
+          "callee": "from_pretrained",
+          "call": "transformers.BartModel.from_pretrained(memory_key_encoder)",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "jax-explorer__ComfyUI-DreamO",
+      "type": "model",
+      "identity": "black-forest-labs/FLUX.1-dev",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "nodes/comfy_nodes.py",
+          "line": 98,
+          "callee": "from_pretrained",
+          "call": "DreamOPipeline.from_pretrained(model_root, torch_dtype=torch.bfloat16, cache_dir=cache_dir)",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "ACE-Step/acestep-transcriber",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "snapshot_download",
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "Qwen/Qwen2-Audio-7B-Instruct",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "snapshot_download",
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "kabushPasha__HTools",
+      "type": "model",
+      "identity": "tencent/Hunyuan3D-2",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "batch/ML_PythonScripts/hu3d_folder.py",
+          "line": 13,
+          "callee": "from_pretrained",
+          "call": "Hunyuan3DPaintPipeline.from_pretrained(model_path)",
+          "source_kind": "literal"
+        },
+        {
+          "file": "batch/ML_PythonScripts/hu3d_folder.py",
+          "line": 14,
+          "callee": "from_pretrained",
+          "call": "Hunyuan3DDiTFlowMatchingPipeline.from_pretrained(model_path)",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "moona3k__mlx-qwen3-asr",
+      "type": "dataset",
+      "identity": "distil-whisper/earnings22",
+      "where_written": "literal written in the loading call",
+      "callee": "hf_hub_download",
+      "evidence": [
+        {
+          "file": "scripts/build_earnings22_longform_manifest.py",
+          "line": 72,
+          "callee": "hf_hub_download",
+          "call": "hf_hub_download(\n            repo_id=\"distil-whisper/earnings22\",\n            repo_type=\"dataset\",\n            filename=shard,\n        )",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "picovoice__speech-to-text-benchmark",
+      "type": "dataset",
+      "identity": "google/fleurs",
+      "where_written": "literal written in the loading call",
+      "callee": "snapshot_download",
+      "evidence": [
+        {
+          "file": "script/download_datasets.py",
+          "line": 40,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(\n        repo_id=\"google/fleurs\",\n        repo_type=\"dataset\",\n        local_dir=download_folder,\n        allow_patterns=[\n            f\"data/{code}/audio/test.tar.gz\",\n          ...",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "picovoice__speech-to-text-benchmark",
+      "type": "dataset",
+      "identity": "japanese-asr/ja_asr.jsut_basic5000",
+      "where_written": "literal written in the loading call",
+      "callee": "snapshot_download",
+      "evidence": [
+        {
+          "file": "script/download_datasets.py",
+          "line": 57,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(\n        repo_id=\"japanese-asr/ja_asr.jsut_basic5000\",\n        repo_type=\"dataset\",\n        local_dir=download_folder,\n    )",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "rootLocalGhost__ArtTic-LAB",
+      "type": "model",
+      "identity": "black-forest-labs/FLUX.1-dev",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "pipelines/flux_pipeline.py",
+          "line": 57,
+          "callee": "from_pretrained",
+          "call": "FluxPipeline.from_pretrained(\n            repo_id,\n            transformer=transformer,\n            torch_dtype=self.dtype,\n            use_safetensors=True,\n        )",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "rootLocalGhost__ArtTic-LAB",
+      "type": "model",
+      "identity": "black-forest-labs/FLUX.1-schnell",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "pipelines/flux_pipeline.py",
+          "line": 57,
+          "callee": "from_pretrained",
+          "call": "FluxPipeline.from_pretrained(\n            repo_id,\n            transformer=transformer,\n            torch_dtype=self.dtype,\n            use_safetensors=True,\n        )",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "rootLocalGhost__ArtTic-LAB",
+      "type": "model",
+      "identity": "stabilityai/stable-diffusion-3-medium-diffusers",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "pipelines/sd3_pipeline.py",
+          "line": 14,
+          "callee": "from_pretrained",
+          "call": "StableDiffusion3Pipeline.from_pretrained(\n            SD3_BASE_MODEL_REPO,\n            torch_dtype=self.dtype,\n            use_safetensors=True,\n            progress_bar_config={\"disable\": True},\n ...",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "slp-rl__sc-phase",
+      "type": "model",
+      "identity": "speechbrain/asr-crdnn-rnnlm-librispeech",
+      "where_written": "literal written in the loading call",
+      "callee": "from_hparams",
+      "evidence": [
+        {
+          "file": "models/representation_models/ASR_wrapper.py",
+          "line": 9,
+          "callee": "from_hparams",
+          "call": "EncoderDecoderASR.from_hparams(\n            source=\"speechbrain/asr-crdnn-rnnlm-librispeech\",\n            savedir=\"pretrained_models/asr-crdnn-rnnlm-librispeech\",\n            run_opts={'device': de...",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "tencentarc__masactrl",
+      "type": "model",
+      "identity": "CompVis/stable-diffusion-v1-4",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "playground_real.ipynb#cell=3",
+          "line": 7,
+          "callee": "from_pretrained",
+          "call": "MasaCtrlPipeline.from_pretrained(model_path, scheduler=scheduler)",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "tencentarc__masactrl",
+      "type": "model",
+      "identity": "stabilityai/stable-diffusion-xl-base-1.0",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "run_synthesis_sdxl.py",
+          "line": 31,
+          "callee": "from_pretrained",
+          "call": "DiffusionPipeline.from_pretrained(model_path, scheduler=scheduler)",
+          "source_kind": "literal"
+        },
+        {
+          "file": "run_synthesis_sdxl_processor.py",
+          "line": 31,
+          "callee": "from_pretrained",
+          "call": "DiffusionPipeline.from_pretrained(\n    model_path,\n    scheduler=scheduler,\n    torch_dtype=weight_dtype\n)",
+          "source_kind": "literal"
+        }
+      ]
+    },
+    {
+      "repo": "tencentarc__masactrl",
+      "type": "model",
+      "identity": "xyn-ai/anything-v4.0",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "evidence": [
+        {
+          "file": "gradio_app/app_utils.py",
+          "line": 22,
+          "callee": "from_pretrained",
+          "call": "MasaCtrlPipeline.from_pretrained(model_path,\n                                         scheduler=scheduler)",
+          "source_kind": "literal"
+        },
+        {
+          "file": "playground.ipynb#cell=3",
+          "line": 6,
+          "callee": "from_pretrained",
+          "call": "MasaCtrlPipeline.from_pretrained(model_path, scheduler=scheduler, cross_attention_kwargs={\"scale\": 0.5})",
+          "source_kind": "literal"
+        }
+      ]
+    }
+  ],
+  "missed_reference_relations_strict": [
+    {
+      "repo": "Anikethh__IRIS-Interactive-Research-Ideation-System",
+      "type": "model",
+      "identity": "mixedbread-ai/mxbai-rerank-large-v1",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "snapshot_download",
+      "channels": "constant",
+      "depths": "framework",
+      "found_by_9": []
+    },
+    {
+      "repo": "ChandanKSahu__MiRAGE",
+      "type": "model",
+      "identity": "BAAI/bge-large-en-v1.5",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "SentenceTransformer",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "ChandanKSahu__MiRAGE",
+      "type": "model",
+      "identity": "Qwen/Qwen2-VL-2B-Instruct",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "ChandanKSahu__MiRAGE",
+      "type": "model",
+      "identity": "Qwen/Qwen3-VL-Embedding-8B",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "ChandanKSahu__MiRAGE",
+      "type": "model",
+      "identity": "lightonai/MonoQwen2-VL-v0.1",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "ChandanKSahu__MiRAGE",
+      "type": "model",
+      "identity": "nomic-ai/nomic-embed-multimodal-7b",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "DeepWok__mase",
+      "type": "model",
+      "identity": "facebook/wav2vec2-base",
+      "where_written": "string not present literally in any in-scope file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "DeepWok__mase",
+      "type": "model",
+      "identity": "facebook/wav2vec2-large",
+      "where_written": "string not present literally in any in-scope file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "DeepWok__mase",
+      "type": "model",
+      "identity": "facebook/wav2vec2-large-960h",
+      "where_written": "string not present literally in any in-scope file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "DeepWok__mase",
+      "type": "model",
+      "identity": "facebook/wav2vec2-large-xlsr-53",
+      "where_written": "string not present literally in any in-scope file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "GPBench__TinyverseGP",
+      "type": "model",
+      "identity": "Qwen/Qwen2.5-Coder-1.5B",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": [
+        "aibomgen-cli, default"
+      ]
+    },
+    {
+      "repo": "LiewFeng__TeaCache",
+      "type": "model",
+      "identity": "PixArt-alpha/pixart_sigma_sdxlvae_T5_diffusers",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "ShineChen1024__oms-Diffusion",
+      "type": "model",
+      "identity": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "channels": "constant",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "Xmaster6y__tdhook",
+      "type": "model",
+      "identity": "google/gemma-2-2b",
+      "where_written": "literal only in notebooks (.ipynb)",
+      "callee": "snapshot_download",
+      "channels": "config",
+      "depths": "intraprocedural",
+      "found_by_9": [
+        "aibomgen-cli, default"
+      ]
+    },
+    {
+      "repo": "benchopt__benchmark_tsfm",
+      "type": "dataset",
+      "identity": "Salesforce/GiftEval",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "snapshot_download",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "benchopt__benchmark_tsfm",
+      "type": "dataset",
+      "identity": "autogluon/fev_datasets",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "snapshot_download",
+      "channels": "literal",
+      "depths": "interprocedural",
+      "found_by_9": [
+        "cdxgen, AIBOM mode",
+        "cdxgen, T-AI mode"
+      ]
+    },
+    {
+      "repo": "moona3k__mlx-qwen3-asr",
+      "type": "dataset",
+      "identity": "edinburghcstr/ami",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "hf_hub_download",
+      "channels": "cli",
+      "depths": "interprocedural",
+      "found_by_9": []
+    },
+    {
+      "repo": "tencentarc__masactrl",
+      "type": "model",
+      "identity": "runwayml/stable-diffusion-v1-5",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "channels": "external",
+      "depths": "framework",
+      "found_by_9": []
+    },
+    {
+      "repo": "zhizdev__mvdfusion",
+      "type": "model",
+      "identity": "openai/clip-vit-large-patch14",
+      "where_written": "literal elsewhere in a .py file",
+      "callee": "from_pretrained",
+      "channels": "literal",
+      "depths": "interprocedural+intraprocedural",
+      "found_by_9": []
+    }
+  ],
+  "non_reference_strict_records": [
+    {
+      "repo": "CzzzzH__FreeArt3D",
+      "type": "model",
+      "identity": "JeffreyXiang/TRELLIS-image-large",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": {
+        "decision": "confirmed",
+        "reason_tag": "code_load",
+        "note": "vendored TrellisImageTo3DPipeline.from_pretrained -> hf_hub_download(path, 'pipeline.json')"
+      },
+      "evidence": [
+        {
+          "file": "pipelines/recon.py",
+          "line": 24,
+          "callee": "from_pretrained",
+          "call": "TrellisImageTo3DPipeline.from_pretrained(\"JeffreyXiang/TRELLIS-image-large\")",
+          "source_kind": "literal"
+        },
+        {
+          "file": "pipelines/sds.py",
+          "line": 128,
+          "callee": "from_pretrained",
+          "call": "TrellisImageTo3DPipeline.from_pretrained(\"JeffreyXiang/TRELLIS-image-large\")",
+          "source_kind": "literal"
+        },
+        {
+          "file": "pipelines/sds.py",
+          "line": 387,
+          "callee": "from_pretrained",
+          "call": "TrellisImageTo3DPipeline.from_pretrained(\"JeffreyXiang/TRELLIS-image-large\")",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "confirmed",
+      "audit_reason_tag": "code_load",
+      "audit_basis": "prior_audit_decisions_jsonl",
+      "audit_note": "vendored TrellisImageTo3DPipeline.from_pretrained -> hf_hub_download(path, 'pipeline.json')"
+    },
+    {
+      "repo": "reactive-systems__ml2",
+      "type": "dataset",
+      "identity": "ltl-spec/jarvis-0",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": {
+        "decision": "invalid",
+        "reason_tag": "non_hub_string",
+        "note": "ml2.datasets.load_dataset fetches the repository's own bucket artifacts, not a Hub dataset"
+      },
+      "evidence": [
+        {
+          "file": "tests/ltl/ltl_spec/load_jarvis_test.py",
+          "line": 8,
+          "callee": "load_dataset",
+          "call": "load_dataset(\"ltl-spec/jarvis-0\")",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "invalid",
+      "audit_reason_tag": "non_hub_string",
+      "audit_basis": "prior_audit_decisions_jsonl",
+      "audit_note": "ml2.datasets.load_dataset fetches the repository's own bucket artifacts, not a Hub dataset"
+    },
+    {
+      "repo": "reactive-systems__ml2",
+      "type": "dataset",
+      "identity": "ltl-spec/sc-0",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": {
+        "decision": "invalid",
+        "reason_tag": "non_hub_string",
+        "note": "ml2 bucket artifact name, not a Hub dataset"
+      },
+      "evidence": [
+        {
+          "file": "tests/ltl/ltl_spec/load_sc_test.py",
+          "line": 8,
+          "callee": "load_dataset",
+          "call": "load_dataset(\"ltl-spec/sc-0\")",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "invalid",
+      "audit_reason_tag": "non_hub_string",
+      "audit_basis": "prior_audit_decisions_jsonl",
+      "audit_note": "ml2 bucket artifact name, not a Hub dataset"
+    },
+    {
+      "repo": "reactive-systems__ml2",
+      "type": "dataset",
+      "identity": "ltl-syn/scpa-2",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": {
+        "decision": "invalid",
+        "reason_tag": "non_hub_string",
+        "note": "ml2 bucket artifact name (with split suffix), not a Hub dataset"
+      },
+      "evidence": [
+        {
+          "file": "tests/ltl/ltl_syn/load_scpa_test.py",
+          "line": 10,
+          "callee": "load_dataset",
+          "call": "load_dataset(\"ltl-syn/scpa-2\")",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "invalid",
+      "audit_reason_tag": "non_hub_string",
+      "audit_basis": "prior_audit_decisions_jsonl",
+      "audit_note": "ml2 bucket artifact name (with split suffix), not a Hub dataset"
+    },
+    {
+      "repo": "reactive-systems__ml2",
+      "type": "dataset",
+      "identity": "test/t-1",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": {
+        "decision": "invalid",
+        "reason_tag": "non_hub_string",
+        "note": "ml2 test artifact name, not a Hub dataset"
+      },
+      "evidence": [
+        {
+          "file": "tests/datasets/csv_dataset_writer_test.py",
+          "line": 63,
+          "callee": "load_dataset",
+          "call": "load_dataset(\"test/t-1\")",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "invalid",
+      "audit_reason_tag": "non_hub_string",
+      "audit_basis": "prior_audit_decisions_jsonl",
+      "audit_note": "ml2 test artifact name, not a Hub dataset"
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "KE-Team/Ke-Omni-R-3B",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "MIT/ast-finetuned-audioset-10-10-0.4593",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "MU-NLPC/whisper-large-v2-audio-captioning",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "MU-NLPC/whisper-small-audio-captioning",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "MU-NLPC/whisper-tiny-audio-captioning",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "Qwen/Qwen2.5-Omni-3B",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "Qwen/Qwen2.5-Omni-7B",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "distil-whisper/distil-large-v3",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "distil-whisper/distil-large-v3.5",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "m-a-p/MERT-v1-330M",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "openai/whisper-large-v3",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    },
+    {
+      "repo": "jeankassio__ComfyUI-AceStep_SFT",
+      "type": "model",
+      "identity": "openai/whisper-large-v3-turbo",
+      "in_reference": false,
+      "in_reference_other_type": false,
+      "prior_llm_audit": null,
+      "evidence": [
+        {
+          "file": "nodes.py",
+          "line": 681,
+          "callee": "snapshot_download",
+          "call": "snapshot_download(repo_id, local_dir=model_dir)",
+          "source_kind": "literal"
+        }
+      ],
+      "audit_decision": "unsubstantiated",
+      "audit_reason_tag": "other",
+      "audit_basis": "manual_source_audit_against_site_provenance",
+      "audit_note": "Hub model entry in _ANALYSIS_MODELS (nodes.py:630-645) over-approximated by intraprocedural dict projection at snapshot_download(repo_id) (nodes.py:681); reference provenance confirms no selecting caller in frozen source (cause C6)."
+    }
+  ],
+  "wrapper_only_records": []
+}

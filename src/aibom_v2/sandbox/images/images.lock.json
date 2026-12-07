@@ -1,0 +1,192 @@
+{
+  "images": {
+    "aibom-capture:v1": {
+      "bases": {
+        "BASE": {
+          "digest": "sha256:a99cfc517144bc59b1978475ec53b46ecabec7e43635402ee5b77cc54cd1b20a",
+          "ref": "debian:trixie-slim"
+        }
+      },
+      "built_utc": "2026-10-02T07:50:01.998528+00:00",
+      "digests_resolved_utc": "2026-10-02T07:50:01.702766+00:00",
+      "id": "sha256:6bc95d214d2ef3aaf13c35477e91b23392110c3266035bc3d7c61d0e6c27b6eb"
+    },
+    "aibom-scenario-base:py3.10": {
+      "bases": {
+        "BASE": {
+          "digest": "sha256:c1aaf3d03e14944a039a1647e0b3f6f34c6bee517bac6ff380215ee099c4e808",
+          "ref": "python:3.10-slim-trixie"
+        },
+        "UV_IMAGE": {
+          "digest": "sha256:f513a91fc62fe7c17567eee97230dd198e43edb8a9fbecca843714a4358fe1bc",
+          "ref": "ghcr.io/astral-sh/uv:0.12.22"
+        }
+      },
+      "built_utc": "2026-10-02T11:27:41.033851+00:00",
+      "digests_resolved_utc": "2026-10-02T11:27:33.515455+00:00",
+      "id": "sha256:06e0383401092eadcf80ef32da9a21220186dd5ba6841e122d273a2b2882a348",
+      "tools": {
+        "curl": "8.14.1",
+        "debian": "13.7",
+        "git": "2.47.3",
+        "pip": "23.0.1",
+        "python": "3.10.22",
+        "strace": "6.13",
+        "uv": "0.12.22"
+      }
+    },
+    "aibom-scenario-base:py3.11": {
+      "bases": {
+        "BASE": {
+          "digest": "sha256:bab1b7ef4b450c81002278d035eff85ebe394ae94df904f7a3ba14f7e16e487b",
+          "ref": "python:3.11-slim-trixie"
+        },
+        "UV_IMAGE": {
+          "digest": "sha256:f513a91fc62fe7c17567eee97230dd198e43edb8a9fbecca843714a4358fe1bc",
+          "ref": "ghcr.io/astral-sh/uv:0.12.22"
+        }
+      },
+      "built_utc": "2026-10-02T07:50:10.432881+00:00",
+      "digests_resolved_utc": "2026-10-02T07:50:10.092034+00:00",
+      "id": "sha256:fd3bec0cfbd633ce3a2efb12c00250d122a17786a4d109ff7bcef1bdf37f1b0f",
+      "tools": {
+        "curl": "8.14.1",
+        "debian": "13.7",
+        "git": "2.47.3",
+        "pip": "24.0",
+        "python": "3.11.17",
+        "strace": "6.13",
+        "uv": "0.12.22"
+      }
+    },
+    "aibom-scenario-base:py3.12": {
+      "bases": {
+        "BASE": {
+          "digest": "sha256:dddfd7e07f9d15aeeca61529320492139d21cac7f0070c00609243e51e4e0016",
+          "ref": "python:3.12-slim-trixie"
+        },
+        "UV_IMAGE": {
+          "digest": "sha256:f513a91fc62fe7c17567eee97230dd198e43edb8a9fbecca843714a4358fe1bc",
+          "ref": "ghcr.io/astral-sh/uv:0.12.22"
+        }
+      },
+      "built_utc": "2026-10-02T11:27:26.111727+00:00",
+      "digests_resolved_utc": "2026-10-02T11:27:16.680201+00:00",
+      "id": "sha256:6ac280c26174e3de0639be9d98425e4e5bf2386de13da86cc409786edab7f398",
+      "tools": {
+        "curl": "8.14.1",
+        "debian": "13.7",
+        "git": "2.47.3",
+        "pip": "25.0.1",
+        "python": "3.12.15",
+        "strace": "6.13",
+        "uv": "0.12.22"
+      }
+    },
+    "aibom-scenario-base:py3.8": {
+      "bases": {
+        "BASE": {
+          "digest": "sha256:a29215f6a35e51e22adffa17f89e9d2ef06214e64a2bad10d765c46aea49f11f",
+          "ref": "debian:trixie-slim"
+        },
+        "UV_IMAGE": {
+          "digest": "sha256:f513a91fc62fe7c17567eee97230dd198e43edb8a9fbecca843714a4358fe1bc",
+          "ref": "ghcr.io/astral-sh/uv:0.12.22"
+        }
+      },
+      "built_utc": "2026-10-06T03:02:38.143827+00:00",
+      "digests_resolved_utc": "2026-10-06T03:02:37.747297+00:00",
+      "id": "sha256:e7e02ba40e68e8feab63d86a4f541c682863714f541fd89588880d9484123505",
+      "managed_python": {
+        "build": "20241002",
+        "downloads": {
+          "aarch64": {
+            "digest": "sha256:75a187ebfab81096e3f3d91d70c1349e64defbdfb0e8a067cb5233d017655e31",
+            "ref": "https://github.com/astral-sh/python-build-standalone/releases/download/20241002/cpython-3.8.20%2B20241002-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"
+          },
+          "x86_64": {
+            "digest": "sha256:a3a75094545912d4e9413673441b3f0d2e58ce9b264477f910800148801ccf11",
+            "ref": "https://github.com/astral-sh/python-build-standalone/releases/download/20241002/cpython-3.8.20%2B20241002-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+          }
+        },
+        "source": "https://github.com/astral-sh/python-build-standalone/releases/tag/20241002",
+        "version": "3.8.20"
+      },
+      "tools": {
+        "curl": "8.14.1",
+        "debian": "13.7",
+        "git": "2.47.3",
+        "pip": "24.1.2",
+        "python": "3.8.20",
+        "strace": "6.13",
+        "uv": "0.12.22"
+      }
+    },
+    "aibom-scenario-base:py3.9": {
+      "bases": {
+        "BASE": {
+          "digest": "sha256:2d97f6910b16bd338d3060f261f53f144965f755599aab1acda1e13cf1731b1b",
+          "ref": "python:3.9-slim-trixie"
+        },
+        "UV_IMAGE": {
+          "digest": "sha256:f513a91fc62fe7c17567eee97230dd198e43edb8a9fbecca843714a4358fe1bc",
+          "ref": "ghcr.io/astral-sh/uv:0.12.22"
+        }
+      },
+      "built_utc": "2026-10-02T11:27:58.597618+00:00",
+      "digests_resolved_utc": "2026-10-02T11:27:49.444551+00:00",
+      "id": "sha256:45d94389c98c14a09e57e11d440b977ee2466ccf7e5eb816b6998bef0860744d",
+      "tools": {
+        "curl": "8.14.1",
+        "debian": "13.1",
+        "git": "2.47.3",
+        "pip": "23.0.1",
+        "python": "3.9.25",
+        "strace": "6.13",
+        "uv": "0.12.22"
+      }
+    },
+    "aibom-sidecar:v1": {
+      "bases": {
+        "BASE": {
+          "digest": "sha256:00b77b5d8804c8ad18cb6caefbf9d5849e895e8986c5ce011f4ae30f4385962f",
+          "ref": "mitmproxy/mitmproxy:12.2.3"
+        }
+      },
+      "built_utc": "2026-10-02T07:49:58.769832+00:00",
+      "digests_resolved_utc": "2026-10-02T07:49:58.187545+00:00",
+      "id": "sha256:73956f558967e04c52c022972633aa902de6ed3c839f011613835122e0cf3664"
+    },
+    "aibom-tool-node:node24": {
+      "bases": {
+        "BASE": {
+          "digest": "sha256:bab1b7ef4b450c81002278d035eff85ebe394ae94df904f7a3ba14f7e16e487b",
+          "ref": "python:3.11-slim-trixie"
+        },
+        "NODE_IMAGE": {
+          "digest": "sha256:8ec5d7557396cfe32d21c3f9c13072355ceab22b584578ca4bb28af31120cffe",
+          "ref": "node:24-trixie-slim"
+        },
+        "UV_IMAGE": {
+          "digest": "sha256:f513a91fc62fe7c17567eee97230dd198e43edb8a9fbecca843714a4358fe1bc",
+          "ref": "ghcr.io/astral-sh/uv:0.12.22"
+        }
+      },
+      "built_utc": "2026-10-02T15:49:56.220035+00:00",
+      "digests_resolved_utc": "2026-10-02T15:49:48.126393+00:00",
+      "id": "sha256:7f31c770b84f54bc432325718b215b14b6729d04021b8e9ea7d66012a14b4489",
+      "tools": {
+        "curl": "8.14.1",
+        "debian": "13.7",
+        "git": "2.47.3",
+        "node": "24.21.0",
+        "npm": "11.19.0",
+        "pip": "24.0",
+        "python": "3.11.17",
+        "strace": "6.13",
+        "uv": "0.12.22"
+      }
+    }
+  },
+  "written_utc": "2026-10-06T03:02:38.459144+00:00"
+}

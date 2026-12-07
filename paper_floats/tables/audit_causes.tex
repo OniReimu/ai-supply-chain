@@ -1,0 +1,26 @@
+\begin{tabular}{@{}l@{\hspace{5pt}}r@{\hspace{5pt}}r@{\hspace{5pt}}r@{\hspace{7pt}}r@{\hspace{5pt}}r@{\hspace{5pt}}r@{\hspace{7pt}}r@{\hspace{5pt}}r@{\hspace{5pt}}r@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{Invalid} & \multicolumn{3}{c@{}}{Unsubstantiated} \\
+\cmidrule(lr){5-7}\cmidrule(l){8-10}
+ & & & Legacy & & Out-of- & True & & Docs & No \\
+Configuration & Emitted & Conf. & alias & All & scope AI & noise & All & only & site \\
+\midrule
+\texttt{aibomgen-cli}, default & 8{,}472 & 55 & 9 & 8{,}315 & 64 & 8{,}251 & 93 & 39 & 54 \\
+\texttt{airom}, pinned rules & 323 & 44 & 9 & 270 & 87 & 183 & 0 & 0 & 0 \\
+\texttt{cdxgen}, AIBOM mode & 760 & 41 & 8 & 663 & 98 & 565 & 48 & 28 & 20 \\
+\texttt{cdxgen}, T-AI mode & 750 & 36 & 8 & 658 & 98 & 560 & 48 & 28 & 20 \\
+\texttt{deltacodec-aibom-cli}, default & 393 & 48 & 18 & 317 & 29 & 288 & 10 & 8 & 2 \\
+\texttt{hts-aibom}, default & 354 & 0 & 0 & 354 & 32 & 322 & 0 & 0 & 0 \\
+\texttt{operational-aibom}, default & 207 & 0 & 0 & 207 & 189 & 18 & 0 & 0 & 0 \\
+\texttt{trusera-ai-bom}, default & 312 & 23 & 8 & 273 & 263 & 10 & 8 & 6 & 2 \\
+\texttt{trusera-ai-bom}, \texttt{--deep} & 723 & 23 & 8 & 684 & 665 & 19 & 8 & 6 & 2 \\
+\midrule
+\texttt{aisbom} & 43 & 0 & 0 & 43 & 15 & 28 & 0 & 0 & 0 \\
+\texttt{cdxgen}, default SBOM & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\texttt{pip-audit} & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\texttt{syft} & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\texttt{trivy} & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\midrule
+AST baseline (deterministic) & 93 & 77 & 0 & 4 & 0 & 4 & 12 & 0 & 12 \\
+\bottomrule
+\end{tabular}

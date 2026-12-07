@@ -1,0 +1,21 @@
+\begin{tabular}{@{}l@{\hspace{5pt}}l@{\hspace{5pt}}l@{\hspace{5pt}}r@{\hspace{5pt}}l@{\hspace{5pt}}l@{}}
+\toprule
+Role & Configuration & Pin & Stars & License & Scope / method \\
+\midrule
+\multirow{9}{*}{AIBOM} & \texttt{aibomgen-cli}, default & v0.2.1 & 9 & AGPL-3.0 & Regex (code, config, Markdown) \\
+ & \texttt{airom}, pinned rules & v0.4.7 & 16 & Apache-2.0 & Lexer + regex; auto-upd.\ off \\
+ & \texttt{cdxgen}, AIBOM mode & v13.2.0 & 1{,}082 & Apache-2.0 & Regex + pkg table (\texttt{aibom}) \\
+ & \texttt{cdxgen}, T-AI mode & v13.2.0 & 1{,}082 & Apache-2.0 & Regex + pkg table (\texttt{-t ai}) \\
+ & \texttt{deltacodec-aibom-cli} & v0.1.0 (src) & 0 & MIT & Regex (.py/.ipynb) + weights \\
+ & \texttt{hts-aibom}, default & v0.2.0 (src) & 1 & Apache-2.0 & Keyword rules + manifests \\
+ & \texttt{operational-aibom} & v1.0.0 & 2 & Apache-2.0 & Hosted-model regex + files \\
+ & \texttt{trusera-ai-bom}, default & v3.6.0 & 340 & Apache-2.0 & Line regex + dep.\ files \\
+ & \texttt{trusera-ai-bom}, \texttt{--deep} & v3.6.0 & 340 & Apache-2.0 & Default + Python AST scan \\
+\midrule
+\multirow{5}{*}{Control} & \texttt{aisbom} & v1.6.0 & 80 & Apache-2.0 & Model weight files + deps \\
+ & \texttt{cdxgen}, default SBOM & v13.2.0 & 1{,}082 & Apache-2.0 & Package SBOM (no AI mode) \\
+ & \texttt{pip-audit} & v2.10.1 & --- & Apache-2.0 & PyPI vuln.\ scan (needs net) \\
+ & \texttt{syft} & v1.54.0 & 9{,}632 & Apache-2.0 & Package SBOM + GGUF/safetensors \\
+ & \texttt{trivy} & v0.75.0 & --- & Apache-2.0 & Package SBOM scanner \\
+\bottomrule
+\end{tabular}

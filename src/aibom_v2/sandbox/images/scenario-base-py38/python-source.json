@@ -1,0 +1,15 @@
+{
+  "build": "20241002",
+  "downloads": {
+    "aarch64": {
+      "digest": "sha256:75a187ebfab81096e3f3d91d70c1349e64defbdfb0e8a067cb5233d017655e31",
+      "ref": "https://github.com/astral-sh/python-build-standalone/releases/download/20241002/cpython-3.8.20%2B20241002-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"
+    },
+    "x86_64": {
+      "digest": "sha256:a3a75094545912d4e9413673441b3f0d2e58ce9b264477f910800148801ccf11",
+      "ref": "https://github.com/astral-sh/python-build-standalone/releases/download/20241002/cpython-3.8.20%2B20241002-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz"
+    }
+  },
+  "source": "https://github.com/astral-sh/python-build-standalone/releases/tag/20241002",
+  "version": "3.8.20"
+}

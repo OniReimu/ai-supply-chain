@@ -1,0 +1,27 @@
+\begin{tabular}{@{}l@{\hspace{4pt}}r@{\hspace{4pt}}r@{\hspace{4.5pt}}r@{\hspace{4pt}}r@{\hspace{4pt}}r@{\hspace{4pt}}r@{\hspace{4pt}}r@{\hspace{4pt}}r@{\hspace{7pt}}r@{}}
+\toprule
+ & & & \multicolumn{6}{c}{Evaluated AIBOM configurations} & \multicolumn{1}{c@{}}{Ref.} \\
+\cmidrule(lr){4-9}\cmidrule(l){10-10}
+ & & \multicolumn{1}{@{\hspace{4pt}}c}{Found} & \multicolumn{1}{@{\hspace{4.5pt}}c}{\texttt{aibom-}} & \multicolumn{1}{@{\hspace{4pt}}c}{} & \multicolumn{1}{@{\hspace{4pt}}c}{\texttt{cdxgen}} & \multicolumn{1}{@{\hspace{4pt}}c}{\texttt{cdxgen}} & \multicolumn{1}{@{\hspace{4pt}}c}{\texttt{delta-}} & \multicolumn{1}{@{\hspace{4pt}}c}{} & \multicolumn{1}{@{\hspace{7pt}}c@{}}{AST} \\
+Relations grouped by & \multicolumn{1}{@{\hspace{4pt}}c}{Rels.} & \multicolumn{1}{@{\hspace{4pt}}c}{by any} & \multicolumn{1}{@{\hspace{4.5pt}}c}{\texttt{gen}} & \multicolumn{1}{@{\hspace{4pt}}c}{\texttt{airom}} & \multicolumn{1}{@{\hspace{4pt}}c}{AIBOM} & \multicolumn{1}{@{\hspace{4pt}}c}{T-AI} & \multicolumn{1}{@{\hspace{4pt}}c}{\texttt{codec}} & \multicolumn{1}{@{\hspace{4pt}}c}{\texttt{trusera}} & \multicolumn{1}{@{\hspace{7pt}}c@{}}{base.} \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{Where the identity string is written}} \\
+\quad At the loading site & 58 & 53 & 30 & 42 & 26 & 21 & 46 & 21 & 58 \\
+\quad Elsewhere in a Python file & 32 & 4 & 2 & 0 & 2 & 2 & 0 & 0 & 18 \\
+\quad Only in a notebook & 1 & 1 & 1 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\quad In no file of the source tree & 4 & 0 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{Loading function}} \\
+\quad \texttt{from\_pretrained} & 48 & 25 & 24 & 21 & 22 & 17 & 21 & 21 & 35 \\
+\quad \texttt{load\_dataset} & 23 & 23 & 0 & 20 & 0 & 0 & 22 & 0 & 23 \\
+\quad \texttt{snapshot\_download} & 10 & 4 & 3 & 0 & 3 & 3 & 1 & 0 & 6 \\
+\quad \texttt{hf\_hub\_download} & 8 & 4 & 4 & 0 & 1 & 1 & 2 & 0 & 7 \\
+\quad Other & 6 & 2 & 2 & 1 & 2 & 2 & 0 & 0 & 5 \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{Relation type}} \\
+\quad Model & 63 & 34 & 33 & 22 & 27 & 22 & 24 & 21 & 47 \\
+\quad Dataset & 32 & 24 & 0 & 20 & 1 & 1 & 22 & 0 & 29 \\
+\midrule
+All relations & 95 & 58 & 33 & 42 & 28 & 23 & 46 & 21 & 76 \\
+\bottomrule
+\end{tabular}

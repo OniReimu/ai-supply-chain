@@ -1,0 +1,25 @@
+% One verbatim record per cause. Sources: architecture-review/failure-analysis.md (Part B4) and the frozen checkouts.
+\newcommand{\exsrc}[2]{\multicolumn{4}{@{}p{\linewidth}@{}}{\raggedright\hspace{1.2em}\texttt{#1}\enspace{\color{black!62}#2}}\\}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Cause & Emitted record & Configuration & Repository \\
+\midrule
+No identity & \texttt{Hugging Face dataset load} & \texttt{hts-aibom} & \texttt{LOG-postech/Sassha} \\
+\exsrc{raw\_datasets = load\_dataset("nyu-mll/glue", args.task\_name)}{The record is the name of the matching rule.}
+\addlinespace[3pt]
+Bare name & \texttt{o3} & \texttt{operational-aibom} & \texttt{declare-lab/HyperTTS} \\
+\exsrc{"o3",}{An entry in a table of pinyin syllables, reported as a hosted model.}
+\addlinespace[3pt]
+Non-Hub string & \texttt{PWD/etc} & \texttt{aibomgen-cli} & \texttt{mage-ai/mage-ai} \\
+\exsrc{docker run -v \$PWD/etc:/etc/trino -p 8080:8080 trinodb/trino}{A shell command in a README file.}
+\addlinespace[3pt]
+Mis-recorded & \texttt{PeterJinGo/wiki-18-corpus}, as a model & \texttt{cdxgen}, AIBOM & \texttt{AMAP-ML/Tree-GRPO} \\
+\exsrc{hf\_hub\_download(repo\_id=repo\_id, ..., repo\_type="dataset", ...)}{A dataset download.}
+\addlinespace[3pt]
+Docs only & \texttt{ZhengPeng7/BiRefNet} & \texttt{cdxgen}, T-AI & \texttt{jax-explorer/ComfyUI-DreamO} \\
+\exsrc{\#\#\# Thanks to the source: https://huggingface.co/ZhengPeng7/BiRefNet/...}{A comment in a Python file.}
+\addlinespace[3pt]
+No loading site & \texttt{meta-llama/Llama-3-8b-hf} & \texttt{aibomgen-cli} & \texttt{h9-tec/KV-planner} \\
+\exsrc{model="meta-llama/Llama-3-8b-hf",}{An argument in an example script that reaches no loading site.}
+\bottomrule
+\end{tabular*}
